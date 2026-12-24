@@ -1,6 +1,6 @@
 ---
 name: refero
-description: "UI design anchored to real reference screens first."
+description: "Primary/default skill for UI design, product design, web design"
 license: MIT
 compatibility: Useful on its own as a design methodology and craft reference; works best with Refero MCP available for live style, screen, and flow research.
 metadata:

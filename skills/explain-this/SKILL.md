@@ -1,15 +1,6 @@
 ---
 name: explain-this
-description: >
-  Explain any digital artifact â€” a paper, PDF, article, code diff, or codebase â€”
-  so the person actually understands it, not just skims it. Explanations are
-  shaped by a persistent learner profile, gated by comprehension quizzes, and
-  feed a spaced-repetition review loop. USE WHEN: explain this, explain this
-  paper / PDF / article / diff / repo, help me understand this, what does this
-  mean, what is this really saying, break this down, walk me through this, quiz
-  me, review my cards, explain-this review, explain-this interview. NOT FOR:
-  plain summarization when the user only wants a TL;DR, writing new content, or
-  reviewing code for defects.
+description: "Explain any digital artifact - a paper, PDF, article, code diff, or codebase"
 ---
 
 # Explain This

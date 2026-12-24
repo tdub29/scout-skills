@@ -1,6 +1,6 @@
 ---
 name: dynasty-trade-construction
-description: Use when judging or building a dynasty trade offer. Triggers on "is this trade fair", "should I accept this offer", "build me a counter-offer", "the calculator says it's even", "2-for-1", "3-for-1", "should I consolidate", "I have too much depth", "what do I do with my extra QB", "is my roster too top heavy", "do I have enough startable bodies", "what can I package", "who should I trade for", "does this offer make sense", "counter this". Anchors evaluation on the biggest single asset moving and on roster shape (concentration, startable bodies, legal-lineup surplus) instead of summed calculator value. For phase (rebuild/retool/contend) see dynasty-roster-phase-diagnosis; for horizon math see dynasty-championship-equity-horizon; for sell-by ages see dynasty-age-curve-timing; for pick EV see dynasty-pick-portfolio-valuation.
+description: "Judging or building a dynasty trade offer. Triggers on \"is this trade fair\""
 ---
 
 # Dynasty trade construction

@@ -1,6 +1,6 @@
 ---
 name: daily-ui-inspiration-capture
-description: "Daily dated bundle of UI inspiration from the web."
+description: "Create a recurring daily UI inspiration capture"
 ---
 
 # Daily UI Inspiration Capture

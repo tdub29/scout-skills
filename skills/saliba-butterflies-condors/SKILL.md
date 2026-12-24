@@ -1,6 +1,6 @@
 ---
 name: saliba-butterflies-condors
-description: Express a trading-range or big-move view with defined risk using butterflies and condors â€” long when forecasting little movement and seeking time decay or falling implied volatility, short when forecasting a large move either way â€” including the 1-2-1 construction, the max profit formula (wing width minus debit), the two breakevens, and the call/put/iron equivalence. Use when asked "how do I trade a range with limited risk," "butterfly or condor," "what's an iron butterfly," "cheaper alternative to a short straddle," "how do I profit if nothing happens," or "where do I put the body of the fly." From Anthony J. Saliba, Option Spread Strategies, Chapter 5.
+description: "Express a trading-range or big-move view with defined risk using butterflies"
 ---
 
 # Saliba Butterflies and Condors

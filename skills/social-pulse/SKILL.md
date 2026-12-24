@@ -1,19 +1,6 @@
 ---
 name: social-pulse
-description: >
-  Route any "check Reddit and Twitter/X" request to the maximum-capability path on this
-  machine, and set the coverage floor an answer must clear before it is allowed to be
-  given. Use whenever the user asks what people are saying, what the chatter is, to check
-  or monitor or search Reddit / Twitter / X / LinkedIn, for social sentiment or buzz on a
-  ticker, product, company or person, whether anyone has argued the other side of a
-  thesis, or to pull a named account's recent posts. Triggers include: "check reddit",
-  "check twitter", "check X", "what's the chatter on", "what are people saying about",
-  "social sentiment", "is anyone talking about", "search X for", "what's WSB saying",
-  "pull @handle's recent posts", "any LinkedIn signal on", "use agent-reach for X/Reddit",
-  "why is the market dropping, check X and Reddit". Wins over agent-reach for X and Reddit
-  on this machine (agent-reach's doctor reports both wrongly). Also use before answering any
-  such question from memory, because the live channels below are all key-free and there is
-  no excuse for recall. Read-only; it never posts, replies, connects or messages.
+description: "Route any \"check Reddit and Twitter/X\" request to the maximum-capability path"
 ---
 
 # Social pulse

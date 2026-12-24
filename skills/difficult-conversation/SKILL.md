@@ -1,6 +1,6 @@
 ---
 name: difficult-conversation
-description: Router hub for conflict conversations, crucial conversations, difficult conversations, tactical empathy negotiation, adaptive/improvisational negotiation, nonviolent communication (NVC), supercommunicators, and classic interpersonal persuasion/feedback frameworks. Use when intent is explicitly conversation-conflict resolution, negotiation, feedback delivery, relationship repair, or emotionally charged dialogue. Also routes adaptive-negotiation cues: prepare a negotiation / negotiation strategy, improvise and adapt in a live negotiation, the negotiation dance / openings / anchoring / concessions, momentum and emotions at the table, breaking a deadlock / creating value / deal design (Michael Wheeler, *The Art of Negotiation* â€” wheeler-*). Load matching references from cc-*, stone-*, rosenberg-*, voss-*, duhigg-*, carnegie-*, wheeler-* families. Do NOT trigger for generic copywriting, marketing persuasion, legal/compliance drafting, therapy/clinical treatment, or unrelated strategy work unless the user explicitly asks for conflict-conversation help.
+description: "Conflict conversations, crucial conversations, difficult conversations"
 ---
 
 # difficult-conversation

@@ -1,9 +1,6 @@
 ---
 name: sports-visualization
-description: >
-  Create honest sports-analysis figures from user-owned data, including
-  distributions, rates, rating trajectories, calibration plots, and
-  walk-forward metric comparisons. Use for exploration and communication.
+description: "Create honest sports-analysis figures from user-owned data"
 license: MIT
 metadata:
   version: "0.12.0"

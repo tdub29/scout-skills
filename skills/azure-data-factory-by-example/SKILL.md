@@ -1,6 +1,6 @@
 ---
 name: azure-data-factory-by-example
-description: Apply Richard Swinbank's Azure Data Factory by Example implementation playbook to design, build, deploy, and operate ADF pipelines. Use when the user is working in Azure Data Factory, Synapse pipelines, or Fabric Data Factory and needs a practical pipeline design, copy activity configuration, linked service and dataset model, dynamic content expression, parameterization scheme, Key Vault secret pattern, control-flow design, Data Flow or Power Query transformation, integration runtime decision, private endpoint or self-hosted IR setup, Git publishing workflow, ARM or Azure DevOps deployment, trigger selection, monitoring, Log Analytics, alerts, metadata-driven copy, or CDC ingestion plan. This is tool-specific and operational: output is a routed ADF implementation artifact plus risk checks. Do not trigger for pure SQL query tuning, dimensional modeling, warehouse architecture in the abstract, or Power BI DAX unless the ADF pipeline itself is the work surface.
+description: "Azure Data Factory by Example implementation playbook to design, build"
 ---
 
 # Azure Data Factory by Example

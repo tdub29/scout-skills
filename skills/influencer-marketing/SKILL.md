@@ -1,6 +1,6 @@
 ---
 name: influencer-marketing
-description: "Creator and sponsorship deals, rates, FTC disclosure"
+description: "Creator, influencer, or ambassador partnerships, or asks which creators fit"
 metadata:
   version: 1.1.0
 ---

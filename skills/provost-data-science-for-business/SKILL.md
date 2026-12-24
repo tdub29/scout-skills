@@ -1,6 +1,6 @@
 ---
 name: provost-data-science-for-business
-description: Apply Provost and Fawcett's Data Science for Business frameworks: business-problem-to-mining-task translation, expected value evaluation, leakage audit, performance curve selection, target/label design, and uplift/value-of-targeting. Triggers: data mining task, supervised vs unsupervised, churn/fraud/recommendation framing, expected value, cost-benefit matrix, class imbalance, model makes money, leakage, information from the future, profit/lift/ROC/AUC curves, operating threshold, target/label design, outcome window, proxy label, uplift, who actually changes behavior, value of targeting. Sibling hubs: kohavi-controlled-experiments and ab-testing for A/B design and online metrics; marr-data-strategy for use-case framing; dama-data-management and mcgilvray-data-quality-project for data quality/governance; fde-data-lifecycle and data-mesh-principles for platform. Load the matching reference file when a specific framework is needed.
+description: "Data Science for Business: expected value framing, lift, profit curves"
 ---
 
 # provost-data-science-for-business

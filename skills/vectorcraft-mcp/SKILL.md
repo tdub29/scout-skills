@@ -1,6 +1,6 @@
 ---
 name: vectorcraft-mcp
-description: Drive the VectorCraft vector editor (open-source Rust Illustrator clone) through its MCP server or headless CLI to build editable vector art - posters, icon sets, Pathfinder, live effects and blends, Image Trace, recolor, graphs - then screenshot and export SVG, PDF, PNG, EPS, DXF or PSD. Use when a real vector editor beats hand-written SVG, or to batch-convert vector files.
+description: "Drive the VectorCraft vector editor (open-source Rust Illustrator clone)"
 ---
 
 # VectorCraft MCP

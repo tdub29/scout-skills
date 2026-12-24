@@ -1,24 +1,6 @@
 ---
 name: chan-algorithmic-trading
-description: >
-  Design, diagnose, and size a systematic trading strategy the way Ernie Chan does in
-  Algorithmic Trading: Winning Strategies and Their Rationale (2013). Use when the task is
-  to build or critique a quant/algo strategy for stocks, ETFs, currencies, or futures and
-  you need the DURABLE method, not a tip: deciding mean-reversion vs momentum for a given
-  instrument, testing for stationarity/cointegration (ADF, Hurst, Variance Ratio, half-life,
-  CADF, Johansen), building pairs/spreads (price vs log vs ratio, Bollinger bands, Kalman
-  filter, scaling-in), understanding roll returns / contango / backwardation, extracting a
-  known Chan strategy (buy-on-gap, cross-sectional linear long-short, calendar spread, VX-ES,
-  PEAD, opening gap, leveraged-ETF close, futures time-series momentum), scrubbing a backtest
-  for bias (look-ahead, data-snooping, survivorship, primary-vs-consolidated, short-sale,
-  futures continuous/settlement), Kelly / half-Kelly leverage sizing and CPPI, or judging
-  whether a live drawdown is a normal loss or a regime change. Triggers on: "backtest,"
-  "mean reversion," "momentum," "pairs trading," "cointegration," "stationarity," "ADF test,"
-  "Hurst exponent," "half-life," "Johansen," "hedge ratio," "Kalman filter," "roll return,"
-  "contango," "backwardation," "calendar spread," "Kelly formula," "optimal leverage,"
-  "position sizing," "Sharpe ratio sanity check," "why did my strategy stop working,"
-  "regime change," "stat arb," "statistical arbitrage." Not for discretionary chart-reading,
-  options pricing, or fundamental valuation.
+description: "Design, diagnose, and size a systematic trading strategy the way Ernie Chan"
 ---
 
 # Chan Algorithmic Trading Method

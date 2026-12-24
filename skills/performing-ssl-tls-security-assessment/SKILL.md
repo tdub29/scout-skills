@@ -1,8 +1,6 @@
 ---
 name: performing-ssl-tls-security-assessment
-description: Assess SSL/TLS server configurations using the sslyze Python library
-  to evaluate cipher suites, certificate chains, protocol versions, HSTS headers,
-  and known vulnerabilities like Heartbleed and ROBOT.
+description: "Assess SSL/TLS server configurations using the sslyze Python library"
 domain: cybersecurity
 subdomain: network-security
 tags:

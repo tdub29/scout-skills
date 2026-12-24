@@ -11,8 +11,10 @@ import argparse, functools, http.server, json, os, socketserver, statistics, thr
 from pathlib import Path
 
 CLICK_TO_PAINT = """async (i) => {
-  const el = document.querySelectorAll(window.__perfSel)[i];
-  if (!el) return null;
+  const controls = document.querySelectorAll(window.__perfSel);
+  const el = controls[i];
+  if (controls.length !== window.__perfControls.length || el !== window.__perfControls[i])
+    throw new Error("Controls changed. Select stable, in-place controls.");
   window.__lt = [];
   const t0 = performance.now();
   el.click();
@@ -20,7 +22,7 @@ CLICK_TO_PAINT = """async (i) => {
   const ms = performance.now() - t0;
   await new Promise(r => setTimeout(r, 300));   // let trailing long tasks land
   const lt = window.__lt.filter(e => e.startTime >= t0);
-  return { label: (el.dataset.tab || el.dataset.view || el.textContent || '').trim().slice(0, 40), ms,
+  return { ms,
            longTasks: lt.length, longMs: lt.reduce((s, e) => s + e.duration, 0) };
 }"""
 
@@ -85,19 +87,21 @@ def main() -> int:
                 over = page.evaluate("() => document.documentElement.scrollWidth - window.innerWidth")
                 print(f"[{width}px{' touch' if mobile else ''}] first paint {round(load['fcp'] or 0)} ms, load {round(load['load'] or 0)} ms, sideways overflow {over} px")
                 page.wait_for_timeout(1500)
-                page.evaluate("s => window.__perfSel = s", a.selector)
-                n = page.evaluate("s => document.querySelectorAll(s).length", a.selector)
-                if not n:
+                labels = page.evaluate("""s => {
+                    window.__perfSel = s;
+                    window.__perfControls = Array.from(document.querySelectorAll(s));
+                    return window.__perfControls.map(el =>
+                        (el.dataset.tab || el.dataset.view || el.textContent || '').trim().slice(0, 40));
+                }""", a.selector)
+                if not labels:
                     raise SystemExit(f"No controls matched {a.selector!r} at {width}px")
                 for rnd in range(a.rounds):
-                    for i in range(n):
+                    for i, label in enumerate(labels):
                         r = page.evaluate(CLICK_TO_PAINT, i)
-                        if r:
-                            page.wait_for_load_state("load")  # a click that navigates the whole page reloads before we measure
-                            r["over"] = page.evaluate("() => document.documentElement.scrollWidth - window.innerWidth")
-                            rows.setdefault(f"{width}px #{i} {r['label']}", []).append(r)
-                            if shots and rnd == 0:
-                                page.screenshot(path=str(shots / f"{width}-{i:02d}.png"))
+                        r["over"] = page.evaluate("() => document.documentElement.scrollWidth - window.innerWidth")
+                        rows.setdefault(f"{width}px #{i} {label}", []).append(r)
+                        if shots and rnd == 0:
+                            page.screenshot(path=str(shots / f"{width}-{i:02d}.png"))
                 ctx.close()
             browser.close()
     finally:

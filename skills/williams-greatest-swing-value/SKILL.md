@@ -1,6 +1,6 @@
 ---
 name: williams-greatest-swing-value
-description: Compute a Greatest Swing Value (GSV) entry offset from failure swings â€” the average open-to-high (buy) or open-to-low/open-to-close (sell) move on days that closed against the signal direction, scaled by ~180-225% and added to or subtracted from tomorrow's open. Use when the user wants to set a specific entry price off a volatility measure derived from recent failed swings, wants a Talon/Chalek-style greatest-swing-value system, asks "how far above/below the open should I buy/sell," needs a contra-trend fade level or support/resistance band from swing values, or references GSV, failure swings, Talon system, or Mike Chalek by name. Not for range-breakout entries off yesterday's full range (see williams-volatility-breakout) or for exit/stop placement alone (see williams-bailout-exit).
+description: "Compute a Greatest Swing Value (GSV) entry offset from failure swings â€”"
 ---
 
 # Williams' Greatest Swing Value (GSV)

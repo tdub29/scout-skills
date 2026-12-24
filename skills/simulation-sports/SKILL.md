@@ -1,9 +1,6 @@
 ---
 name: simulation-sports
-description: >
-  Simulate game and season outcomes from user-supplied probabilities or ratings,
-  summarize uncertainty, and test sensitivity to assumptions. Use for standings,
-  win totals, matchup distributions, and scenario analysis.
+description: "Simulate game and season outcomes from user-supplied probabilities or ratings"
 license: MIT
 metadata:
   version: "0.12.0"

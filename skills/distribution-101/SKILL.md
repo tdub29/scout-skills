@@ -1,6 +1,6 @@
 ---
 name: distribution-101
-description: When the user wants to sell a product, get distribution, pick a channel, or design a channel strategy. Use when the user mentions "distribution," "how do I sell my product," "how do I get customers," "pick a channel," "which channel should I use," "channel strategy," "channel selection," "X/Twitter distribution," "YouTube distribution," "YouTube search," "short-form distribution," "Reels," "TikTok," "grow an audience to sell," "get sales from content," or "go-to-market for a content channel." Distills a distribution playbook for X, YouTube (search-intent), and short-form video, with ICP-to-channel fit, per-channel workflows, measurement, and hard ethical safeguards. For a full product launch plan see `launch`; for what content to make broadly see `content-strategy`/`social`; for paid ads/SEO audits see `ads`/`seo-audit`.
+description: "Sell a product, get distribution, pick a channel, or design a channel"
 metadata:
   version: 1.0.0
   source: 'EP (@eptwts), "distribution 101: how to sell your products", X article, 2026-07-28 (~208K views). Ingested for PRTL.'

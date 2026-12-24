@@ -1,6 +1,6 @@
 ---
 name: paste
-description: "Clean terminal output to paste into Slack or Notion."
+description: "Clean and reformat content for pasting into Slack, Notion, Twitter/X"
 metadata:
   version: 0.1.1
 ---

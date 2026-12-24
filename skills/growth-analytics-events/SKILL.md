@@ -1,6 +1,6 @@
 ---
 name: growth-analytics-events
-description: Define and instrument product analytics events for funnel, activation, and conversion tracking. Use when adding frontend/backend event schema, event naming, and measurement consistency.
+description: "Define and instrument product analytics events for funnel, activation"
 ---
 
 Enforce a single event schema:

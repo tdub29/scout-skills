@@ -1,6 +1,6 @@
 ---
 name: improve-animations
-description: "Codebase motion audit, writes plans, changes nothing"
+description: "Survey a codebase's animation and motion code as a senior motion advisor"
 ---
 
 # Improving Animations

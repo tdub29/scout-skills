@@ -69,13 +69,13 @@ https://fsdatalab.github.io/blog/agent-text-at-scale/. Research behind each rule
 
 | Set | Before | After |
 |---|---|---|
-| Session titles (live) | `KV persistence` / `Switching to main` / `Fine-tune model on personal writing` | `Persisting KV cache` / `Switching to main` / `Fine-tuning model on personal writing` |
-| Queue tasks | `DR report refresh` / `Need to fix travel pins` / `Muse todo 36` | `Refresh DR report` / `Fix travel pins in DC` / `Review FOMO Radar (todo 36)` |
+| Session titles | `KV persistence` / `Switching to main` / `Train a text classifier` | `Persisting KV cache` / `Switching to main` / `Training a text classifier` |
+| Queue tasks | `Report refresh` / `Need to fix pins` / `Todo 36` | `Refresh monthly report` / `Fix map pins in Denver` / `Review inventory (todo 36)` |
 | Review themes | `Chess is a popular new draw...` / `Bugs in 7.146.0...` | `Users enjoy the new courses but complain about problems, e.g., a checkmate rule that seems wrong.` / `Users complain about bugs that cost them progress, e.g., a freeze that lost a daily streak.` / `Users request new courses, e.g., Icelandic.` (template: `Users <verb> ..., e.g., <one example>`; counts in a bar chart) |
 
 ## Boundaries
 
-- Owned prose the author sends under their name (emails, memos, posts) follows `trevor-voice`; this skill
+- Owned prose the author sends under their name (emails, memos, posts) follows their voice guide; this skill
   shapes SETS of items, not narrative paragraphs.
 - Never strengthen certainty or sentiment to make a verb punchier. The verb must match the evidence.
 - Keep established names, units, ids and dates; move them, do not drop them.

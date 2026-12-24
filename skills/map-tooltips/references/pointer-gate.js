@@ -15,12 +15,12 @@ export function pointerGate(onCalm, { fast = 1.2, slow = 0.5, brief = 50, settle
     },
     place(next) { // true when the tooltip may show
       if (next !== id) {
-        const t = now(); short = t - since < brief ? short + 1 : 0; since = t; id = next;
+        const t = now(); short = id !== null && t - since < brief ? short + 1 : 0; since = t; id = next;
         if (racing || short > 1) race();
       }
       return !racing;
     },
     settle: race, // call on moveend
-    cancel() { stop(); last = null; id = null; }, // call on click, mouseout and movestart
+    cancel() { stop(); last = null; id = null; short = 0; }, // call on click, mouseout and movestart
   };
 }

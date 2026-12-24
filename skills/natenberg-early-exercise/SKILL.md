@@ -1,6 +1,6 @@
 ---
 name: natenberg-early-exercise
-description: Gives a go/no-go on exercising an American option early, stated separately for futures options and for stock options, plus an assignment and delta risk flag on any position that is short an American option. Use it for "should I exercise this call before the dividend", "will my short put get assigned", "is it ever right to exercise early", "deep in the money put, exercise or sell", "assignment risk on my conversion", "why did my American option get exercised", and "how much more is the American version worth than the European one". Returns one of three actions on a long option (hold it, exercise it, or sell it and take the underlying position yourself), the corrected non-zero delta on American conversions, reversals, boxes and jelly rolls, and a cash squeeze warning on short deep-in-the-money options. From Sheldon Natenberg, Option Volatility and Pricing, Chapter 12.
+description: "Gives a go/no-go on exercising an American option early"
 ---
 
 # Natenberg Early Exercise

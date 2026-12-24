@@ -1,6 +1,6 @@
 ---
 name: abc-xyz-segmentation
-description: Segment a SKU portfolio on value (ABC) and demand variability (XYZ), produce the 9-box with a planning policy per cell, and reallocate planner attention accordingly. Use when the user mentions ABC analysis, inventory segmentation, SKU rationalization, stok segmentasyonu, envanter sÄ±nÄ±flandÄ±rma, or asks which items deserve forecasting effort. Differentiator - ABC alone is treated as half an answer; policy lives in the value x variability combination.
+description: "Segment a SKU portfolio on value (ABC) and demand variability (XYZ)"
 ---
 
 # ABC-XYZ Segmentation

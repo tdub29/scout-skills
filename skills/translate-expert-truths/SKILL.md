@@ -1,6 +1,6 @@
 ---
 name: translate-expert-truths
-description: Turn verified domain or product facts into accurate, audience-relevant claims through a truth-to-stakes ladder. Use when expert messaging feels technical, generic, or irrelevant; when auditing positioning, white papers, product marketing, founder narratives, or thought leadership; or when asked for the "why method," "why should anyone care," "translate expertise," or "fundamental truths."
+description: "Turn verified domain or product facts into accurate, audience-relevant claims"
 ---
 
 # Translate Expert Truths

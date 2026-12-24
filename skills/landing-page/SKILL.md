@@ -1,6 +1,6 @@
 ---
 name: landing-page
-description: Use when designing or rewriting a high-converting landing page (single-offer page) for SaaS/apps/services. Covers structure, layout patterns, conversion strategies, copywriting, SEO/AEO, and common pitfalls.
+description: "Build or rewrite a high-converting landing page for a SaaS app or product"
 ---
 
 # Landing Page (Highâ€‘Conversion) â€” Web Design Skill

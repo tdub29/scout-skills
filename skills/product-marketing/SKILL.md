@@ -1,6 +1,6 @@
 ---
 name: product-marketing
-description: "Writes the ICP and positioning context doc first"
+description: "Create or update the product marketing context doc"
 metadata:
   version: 2.1.0
 ---

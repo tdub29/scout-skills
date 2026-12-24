@@ -1,6 +1,6 @@
 ---
 name: marketing-plan
-description: "13-section AARRR growth plan sized to budget and stage"
+description: "A full marketing or go-to-market plan for a client, an advised company"
 ---
 
 # Marketing Plan

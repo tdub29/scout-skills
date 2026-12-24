@@ -1,6 +1,6 @@
 ---
 name: scout-skills
-description: Find and read local skill guidance for a task, report coverage and gaps, and route bounded decisions to optional Jev support.
+description: "Which already-installed local skill fits this task"
 ---
 
 # Scout Skills

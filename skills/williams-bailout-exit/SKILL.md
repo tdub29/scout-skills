@@ -1,6 +1,6 @@
 ---
 name: williams-bailout-exit
-description: Decide when to exit a Williams-system trade using the "bailout" / first-profitable-opening rule, paired with a fixed dollar stop and an exit-and-reverse override. Use when asking "when do I exit this trade," "should I take a one-tick profit," "exit on the first profitable opening," "should I wait for my stop or reverse now," or when pairing any Williams entry (volatility breakout, seasonality, reversal setup) with its exit. Triggers: set a bailout exit, first profitable opening, exit-and-reverse, slow-moving market exit delay, take a one-tick profit.
+description: "Decide when to exit a Williams-system trade using the \"bailout\" /"
 ---
 
 # Williams Bailout Exit

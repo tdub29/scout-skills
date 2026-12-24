@@ -1,9 +1,6 @@
 ---
 name: nflreadpy
-description: >
-  Load NFL schedules, play-by-play, rosters, and player or team statistics
-  directly from nflverse with nflreadpy. Use for NFL acquisition, schema review,
-  bounded snapshots, and preparing user-owned analysis artifacts.
+description: "Load NFL schedules, play-by-play, rosters, and player or team statistics"
 license: MIT
 metadata:
   version: "0.12.0"

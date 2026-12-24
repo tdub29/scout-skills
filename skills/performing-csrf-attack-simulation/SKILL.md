@@ -1,8 +1,6 @@
 ---
 name: performing-csrf-attack-simulation
-description: Testing web applications for Cross-Site Request Forgery vulnerabilities
-  by crafting forged requests that exploit authenticated user sessions during authorized
-  security assessments.
+description: "Testing web applications for Cross-Site Request Forgery vulnerabilities"
 domain: cybersecurity
 subdomain: web-application-security
 tags:

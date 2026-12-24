@@ -1,6 +1,6 @@
 ---
 name: design-first-ui-prompting
-description: Use when you need design-first, spec-driven, skimmable prompts for UI generation. Covers prompt structure, constraints, variations, typography/spacing rules, and iteration workflow for consistent UI outputs.
+description: "Design-first, spec-driven, skimmable prompts for UI generation"
 ---
 
 # Design-First UI Prompting Skill

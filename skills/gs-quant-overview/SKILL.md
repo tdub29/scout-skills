@@ -1,6 +1,6 @@
 ---
 name: gs-quant-overview
-description: "Quick-start guide for gs_quant: session setup with GsSession, constructing portfolios, resolving instruments. Start here for any coding task that uses the gs_quant library"
+description: "Quick-start guide for gs_quant: session setup with GsSession"
 ---
 
 # gs_quant Quick Start

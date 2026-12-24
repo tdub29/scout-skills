@@ -1,15 +1,6 @@
 ---
 name: chart-pattern-statistics
-description: >
-  Weight chart patterns by their MEASURED reliability, not their names. Distilled from Thomas
-  Bulkowski's Encyclopedia of Chart Patterns (2nd ed., 2005), which measured 38,500+ real
-  pattern occurrences and reports, per pattern, the break-even failure rate, average rise or
-  decline, throwback/pullback rate, change after trend ends, performance rank, and the
-  measure-rule hit rate. Use when a chart pattern has been identified and you must decide how
-  much to trust it, size it, or set a price target. Triggers: chart pattern, pattern statistics,
-  break-even failure rate, throwback, pullback, performance rank, measure rule, head and
-  shoulders, double top, triangle, flag, pattern reliability, Bulkowski, price target,
-  how reliable is this pattern, does this pattern work, pattern failure rate.
+description: "Weight chart patterns by their MEASURED reliability, not their names"
 ---
 
 # Chart Pattern Statistics (Bulkowski reliability layer)

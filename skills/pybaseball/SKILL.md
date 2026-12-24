@@ -1,9 +1,6 @@
 ---
 name: pybaseball
-description: >
-  Load MLB Statcast, batting, pitching, standings, and player lookup data
-  directly with pybaseball. Use for bounded pitch-level pulls, season tables,
-  schema checks, and user-owned baseball data artifacts.
+description: "Load MLB Statcast, batting, pitching, standings, and player lookup data"
 license: MIT
 metadata:
   version: "0.12.0"

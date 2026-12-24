@@ -1,6 +1,6 @@
 ---
 name: ai-co-scientist
-description: Transform Claude Code into an AI Scientist that orchestrates research workflows using tree-based hypothesis exploration. Triggers on "research project", "scientific experiment", "run experiments", "AI scientist", "tree search experimentation", "systematic study".
+description: "Transform Claude Code into an AI Scientist that orchestrates research"
 ---
 
 # AI Co-Scientist Skill

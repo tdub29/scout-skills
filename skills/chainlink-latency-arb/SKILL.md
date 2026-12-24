@@ -1,6 +1,6 @@
 ---
 name: chainlink-latency-arb
-description: Detect and exploit the ~60-second latency gap between Chainlink oracle updates and Polymarket's UI/resolution display on 5-minute and 15-minute crypto Up/Down markets (BTC, ETH, SOL, XRP). Use this skill whenever the user mentions Chainlink oracle reads, Polymarket 5m/15m crypto markets, oracle latency, terminal lag, "reading resolution before the UI", direct RPC subscriptions, or wants to build infrastructure that sees price/resolution data before the crowd. Also trigger if the user references gabagool22, PBbot1, the 0x1d00... wallet, Clawdbot 5m/15m strategies, or asks about why "skilled traders can print" on these short-duration markets â€” the answer is almost always oracle-vs-UI latency, not directional skill.
+description: "Detect and exploit the ~60-second latency gap between Chainlink oracle updates"
 ---
 
 # Chainlink Oracle Latency Arb (Polymarket 5m/15m)

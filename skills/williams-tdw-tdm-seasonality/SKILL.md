@@ -1,6 +1,6 @@
 ---
 name: williams-tdw-tdm-seasonality
-description: Judge whether TODAY is a historically favorable day to take a trade in a given market, using Larry Williams' Trade Day of Week (TDW) and Trading Day of the Month (TDM) seasonality filters â€” and identify which weekday/TDM number carries the long or short bias. Trigger on requests like "which weekdays are bullish for the S&P," "only trade my system on the best day of the month," "should I trade bonds today given day-of-week seasonality," "how do I count trading days into the month with holidays," or "stack a day-of-week filter on my breakout entry." Produces a pass/fail seasonality gate plus the biased weekday/TDM, not a summary of the concept.
+description: "Judge whether TODAY is a historically favorable day to take a trade in a given"
 ---
 
 # Williams TDW/TDM Seasonality Filter

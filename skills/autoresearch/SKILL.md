@@ -1,6 +1,6 @@
 ---
 name: autoresearch
-description: "Runs an autonomous EXPERIMENT loop against an optimization target; not literature research. Triggers: \"run autoresearch\", \"optimize X in a loop\", \"start experiments\"."
+description: "Set up, resume, inspect, or pause a measured experiment loop in Claude Code"
 ---
 
 # Autoresearch

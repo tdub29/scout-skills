@@ -1,6 +1,6 @@
 ---
 name: ai-ugc-realism
-description: "When the user is generating AI UGC-style ad creative (AI actors, talking-head testimonials, AI influencers, faceless spokesperson clips, or product-in-hand shots) and the output looks fake, plastic, glossy, or like a 'stock photo that moves.' Also use when the user mentions 'AI UGC,' 'AI actor,' 'AI avatar looks fake,' 'make this AI video look real,' 'realistic AI person,' 'AI influencer,' 'talking head ad,' 'the face keeps changing between cuts,' 'character consistency,' 'skin looks plastic,' 'too glossy,' 'uncanny,' or 'AI ad that doesn't look AI.' Use to add the specific imperfections that break the AI beauty default, and to keep a generated character consistent across every cut of a video. Pairs with image/video generation skills (nano-banana-pro, flux-image, ai-image-generation, agentic-image-generation, video) and with ad-creative for the faceless/UGC ad formats."
+description: "Generating AI UGC-style ad creative (AI actors, talking-head testimonials"
 metadata:
   version: 1.0.0
 ---

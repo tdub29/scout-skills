@@ -1,6 +1,6 @@
 ---
 name: growth-experimentation
-description: Help users build and scale a high-velocity growth experimentation engine that prioritizes impact and fosters a culture of rapid learning.
+description: "Build and scale a high-velocity growth experimentation engine that prioritizes"
 ---
 
 # Growth Experimentation Velocity

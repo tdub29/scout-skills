@@ -1,6 +1,6 @@
 ---
 name: globe-gl
-description: Use when implementing globe.gl (Globe.GL) for 3D globe data visualization with WebGL/ThreeJS, including setup, data layers (points, arcs, polygons, labels), and integration patterns in plain HTML or React.
+description: "Implementing globe.gl (Globe.GL) for 3D globe data visualization"
 ---
 
 # Globe.GL Skill

@@ -1,6 +1,6 @@
 ---
 name: firebase-migration
-description: Guide for migrating from Prisma/NextAuth to Firebase. Use when the user says "migrate to Firebase", "Firebase migration", "convert to Firestore", or asks about Firebase setup.
+description: "Guide for migrating from Prisma/NextAuth to Firebase"
 ---
 
 # Firebase Migration Guide

@@ -1,6 +1,6 @@
 ---
 name: brand
-description: "Brand voice, identity, style guide, asset checks"
+description: "UI/UX design intelligence for web, mobile, and desktop"
 argument-hint: "[update|review|create] [args]"
 metadata:
   author: claudekit

@@ -1,6 +1,6 @@
 ---
 name: caveman-review
-description: "PR comments cut to one line each. Where, what, fix"
+description: "Compressed code review - one line per finding with location, problem and fix"
 ---
 
 Write code review comments terse and actionable. One line per finding. Location, problem, fix. No throat-clearing.

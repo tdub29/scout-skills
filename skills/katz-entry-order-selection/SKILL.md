@@ -1,6 +1,6 @@
 ---
 name: katz-entry-order-selection
-description: Choose the entry order type (stop, limit, or market) that matches a trading model's theory of market behavior, using Katz and McCormick's tradeoffs â€” stop orders confirm direction but buy high and eat slippage, limit orders get a known price with zero slippage but may never fill and are inherently countertrend, market orders guarantee a fast fill with two-sided slippage. Use when asked "should I enter on a stop or a limit," "what order type suits a breakout system," "why is my entry slipping so badly," "how do I enter a retracement/mean-reversion signal," or when the entry order is being treated as an afterthought rather than as part of the model. From Katz and McCormick, The Encyclopedia of Trading Strategies, Part Two Introduction.
+description: "Katz order execution: market, limit, stop entry, slippage tradeoffs"
 ---
 
 # Katz Entry-Order Selection

@@ -1,6 +1,6 @@
 ---
 name: conversion-copy-sales-led
-description: Optimize sales-led conversion copy and in-product upgrade prompts. Use when implementing pricing transitions, upgrade-required messaging, value-unlocked prompts, and CTA hierarchy.
+description: "Optimize sales-led conversion copy and in-product upgrade prompts"
 ---
 
 Write conversion copy with clear trigger, value, and next step.

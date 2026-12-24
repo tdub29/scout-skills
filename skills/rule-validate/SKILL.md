@@ -1,6 +1,6 @@
 ---
 name: rule-validate
-description: Validate implemented React Doctor rules before PR or merge. Use after rule tests pass to review correctness, run RDE against OSS, inspect false positives, generate changesets, write PR descriptions, and triage bot or human review comments.
+description: "Validate implemented React Doctor rules before PR or merge"
 ---
 
 # Rule Validate

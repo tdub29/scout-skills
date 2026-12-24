@@ -1,6 +1,6 @@
 ---
 name: hyperframes-audio
-description: "HyperFrames audio mix: fade, crossfade, track gain, ducking, volume automation."
+description: "HyperFrames audio mix: fade, crossfade, track gain, ducking, volume automation"
 ---
 
 # HyperFrames Audio

@@ -1,6 +1,6 @@
 ---
 name: dynasty-roster-phase-diagnosis
-description: Assign a dynasty roster exactly one of four phases (contend, retool, rebuild, dead zone) from simulated title odds vs fair share, projected starter-point rank, core age, and pick share. Use when the user asks what phase am I in, am I a contender, should I be buying or selling, am I in the middle, is my team good, where does my roster stand, do I need to rebuild, am I a fringe team, how long is my window, is standing pat fine, is my team competitive, should I tear it down, am I close, what is my timeline. Also use before any trade, sell-off, or multi-year plan, because every downstream recommendation depends on the phase call.
+description: "Assign a dynasty roster exactly one of four phases (contend, retool, rebuild"
 ---
 
 # Dynasty roster phase diagnosis

@@ -1,32 +1,6 @@
 ---
 name: agent-reach
-description: >
-  MUST USE when user wants to research/search/look up/find/dig into/investigate
-  anything on the internet â€” e.g. research X across the whole web / research X
-  for me / look up X / search X / see what people think of X / what are people
-  saying about X / research this topic.
-
-  Also MUST USE when user mentions any platform or shares any URL/link:
-  xiaohongshu/xhs/RED, Twitter/X, bilibili, Reddit, Facebook,
-  Instagram, V2EX, LinkedIn/recruiting/jobs/job hunting, YouTube, GitHub code search,
-  Xiaoyuzhou podcasts, Xueqiu/stock quotes, RSS feeds, or any web URL.
-
-  15 platforms, multi-backend routing (OpenCLI / per-platform CLIs / APIs).
-  Zero config for 6 channels. Run `agent-reach doctor --json` to see which
-  backend serves each platform right now.
-
-  NOT for: writing reports, data analysis, translation, or other content
-  processing (this skill only fetches content from the internet); write actions
-  such as posting, commenting, or liking; platforms that already have a
-  dedicated skill (use that dedicated skill first).
-
-  [Routing] SKILL.md holds the routing table and the common commands; for
-  complex cases read the matching category file under references/*.md.
-  Categories: search / social (xiaohongshu / Twitter / bilibili / V2EX / Reddit / Facebook / Instagram) / career (LinkedIn) / dev (github) / web (pages/articles/RSS) / video (YouTube/bilibili/podcasts) / finance (Xueqiu/stocks).
-
-  [LOCAL OVERRIDE] On this machine X goes through x.ps1 (never bare twitter) and Reddit
-  is key-free .rss through sure/tools/social_pulse.py. agent-reach doctor is wrong about
-  both; never report either as unavailable. Read the override at the top of the body.
+description: "Read-only CLI to search and read X, Reddit, YouTube, GitHub, LinkedIn"
 metadata:
   homepage: https://github.com/Panniantong/Agent-Reach
 ---

@@ -1,6 +1,6 @@
 ---
 name: inflammation-evidence
-description: Evidence-graded hs-CRP testing, EE contraceptive effects, and lifestyle/supplement claims. Use for inflammation, CRP, cytokines, anti-inflammatory diets, turmeric, or exercise recovery.
+description: "Evidence-graded hs-CRP testing, EE contraceptive effects"
 ---
 
 # Inflammation evidence

@@ -1,6 +1,6 @@
 ---
 name: framed-grid-layout
-description: "Thin border frames, corner brackets, editorial grid"
+description: "Create minimal framed grid layouts with thin visible boundary lines"
 ---
 
 # Framed Grid Layout

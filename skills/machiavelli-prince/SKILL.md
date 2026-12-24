@@ -1,6 +1,6 @@
 ---
 name: machiavelli-prince
-description: Apply Machiavelli's The Prince: realpolitik risk lens (veritÃƒÂ  effettuale), feared vs loved authority, virtÃƒÂ¹ vs fortune. Triggers: Machiavelli, The Prince, realpolitik, effective truth, loved vs feared, fear vs respect, virtÃƒÂ¹ and fortune, timing fit, half luck half skill, embankments, organizational survival, power literacy. Load the matching reference file when a specific framework is needed. Not for violence, coercion, or manipulation coaching.
+description: "The Prince: realpolitik risk lens (veritÃ effettuale)"
 ---
 
 # machiavelli-prince

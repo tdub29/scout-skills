@@ -1,6 +1,6 @@
 ---
 name: sun-tzu-art-of-war
-description: Apply Sun Tzu's Art of War for competitive strategy: five factors audit, know enemy/self stratagem hierarchy, terrain and nine situations. Triggers: Sun Tzu, five factors, moral law, know your enemy, win without fighting, stratagem, siege, force ratio, terrain, nine situations, desperate ground, six calamities. Competitive/organizational only - not armed conflict. Load the matching reference file when a specific framework is needed.
+description: "Art of War for competitive strategy: five factors audit"
 ---
 
 # sun-tzu-art-of-war

@@ -1,9 +1,6 @@
 ---
 name: sports-modeling-doctrine
-description: >
-  Define a sports analysis or prediction question, grain, decision time,
-  baselines, primary metrics, validation, and acceptance criteria before choosing
-  algorithms. Use at the start of any sports modeling project.
+description: "Define a sports analysis or prediction question, grain, decision time"
 license: MIT
 metadata:
   version: "0.12.0"

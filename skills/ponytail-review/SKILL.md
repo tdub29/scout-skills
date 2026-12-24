@@ -1,6 +1,6 @@
 ---
 name: ponytail-review
-description: "Over-engineering only. Finds what to delete"
+description: "Quality review of a change: is the logic right, is it safe"
 ---
 
 Review diffs for unnecessary complexity. One line per finding: location, what

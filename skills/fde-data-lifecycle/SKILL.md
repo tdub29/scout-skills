@@ -1,6 +1,6 @@
 ---
 name: fde-data-lifecycle
-description: Apply Reis and Housley's data engineering lifecycle, source-ingestion contracts, and batch/streaming fit from Fundamentals of Data Engineering. Triggers: data platform design, pipeline audit, lifecycle map, source systems, ingestion contract, schema evolution, batch vs streaming, Kafka/Flink, CDC, real-time data, freshness requirements, microbatch, data contract, upstream ownership. Load the matching reference file when a specific framework is needed.
+description: "Data engineering lifecycle, source-ingestion contracts"
 ---
 
 # fde-data-lifecycle

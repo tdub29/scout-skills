@@ -1,6 +1,6 @@
 ---
 name: female-nutrition-evidence
-description: Evidence-graded nutrition rules specific to women. Energy availability math and the threshold dispute, cycle length as a health signal with referral rails, body fat and fertility, recomposition for lean women, protein targets, preconception micronutrients (folic acid, iron, iodine, choline, vitamin D, omega-3), calcium and bone. Triggers: female athlete, REDs, Triad, missed period, skinny fat, trying to conceive, ferritin, prenatal.
+description: "Evidence-graded nutrition rules specific to women"
 ---
 
 # Female nutrition evidence

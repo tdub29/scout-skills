@@ -1,6 +1,6 @@
 ---
 name: unicorn-studio
-description: Use when embedding and customizing Unicorn Studio interactive animations on the web (embed, responsive sizing, performance, layering with UI, fallbacks).
+description: "Embedding and customizing Unicorn Studio interactive animations on the web"
 ---
 
 # Unicorn Studio â€” No-code WebGL Scenes (Embed/SDK) Skill

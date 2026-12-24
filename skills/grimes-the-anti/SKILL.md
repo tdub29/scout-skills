@@ -1,6 +1,6 @@
 ---
 name: grimes-the-anti
-description: Use when a market has just made a sharp, change-of-character reversal thrust out of an overextended or terminating trend and is now bouncing weakly against that thrust â€” decide whether this qualifies as an Anti (trend-reversal pullback) trade, where to trigger the entry, whether to place a conservative or aggressive stop, how to split profits at the measured-move objective (MMO), and whether to hold or protect the runner once the MMO is tested. Triggers on "sharp reversal thrust then a weak bounce," "is this the Anti," "how is the Anti different from a normal pullback," "where do I stop an Anti trade," "MMO held, hold or protect," "trend just changed character, how do I position for the reversal." Not Raschke's dual-stochastic Anti (crossed fast/slow momentum) â€” this is Grimes' price-structure version, named after Raschke's term but defined purely by trend location and the strength of the setup thrust.
+description: "A market has just made a sharp, change-of-character reversal thrust out"
 ---
 
 # The Anti (Trend-Termination Pullback)

@@ -1,6 +1,6 @@
 ---
 name: add-zooms
-description: Add emphasis motion to a flat talking-head video file â€” dramatic hard-cut punch-zooms on emphasised words + listicles, and subtle Ken Burns slow-pushes on insightful lines. Transcript-driven, ffmpeg-based (zoompan), non-destructive. Use when the user says "add zooms", "/add-zooms", "punch in on the emphasised words", "add motion/energy to this clip", or has an already-cut .mp4 (e.g. a LinkedIn hot-take) that needs zoom emphasis. The file-based sibling of /tella-edit and /tella-cut.
+description: "Add emphasis motion to a flat talking-head video file"
 ---
 
 # Add Zooms

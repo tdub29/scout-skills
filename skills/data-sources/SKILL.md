@@ -1,9 +1,6 @@
 ---
 name: data-sources
-description: >
-  Choose public sports data sources for a modeling question across NFL, NBA,
-  MLB, NHL, college sports, soccer, and more. Use before acquisition code or
-  whenever source coverage, grain, licensing, or historical depth is unclear.
+description: "Choose public sports data sources for a modeling question across NFL, NBA"
 license: MIT
 metadata:
   version: "0.12.0"

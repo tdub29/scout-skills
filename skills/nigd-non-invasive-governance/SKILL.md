@@ -1,6 +1,6 @@
 ---
 name: nigd-non-invasive-governance
-description: Apply Robert Seiner's non-invasive data governance: stewardship accountability matrix, common data matrix, activity matrix. Triggers: data governance, stewardship, data steward, governance council, RACI, accountability matrix, common data, domain ownership, embed governance in projects, policy change, access approval, quality remediation. Load the matching reference file when a specific framework is needed.
+description: "Non-invasive data governance: stewardship accountability matrix"
 ---
 
 # nigd-non-invasive-governance

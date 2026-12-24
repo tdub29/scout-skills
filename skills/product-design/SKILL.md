@@ -1,6 +1,6 @@
 ---
 name: product-design
-description: "What the UI should do: flows, states, edge cases."
+description: "Specifies interaction choices, action scope, reversibility, recovery"
 ---
 
 # Product Design

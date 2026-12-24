@@ -1,6 +1,6 @@
 ---
 name: gsap-scrolltrigger-storytelling
-description: "GSAP sticky product sections with synced UI reveals"
+description: "Build cinematic sticky product storytelling with GSAP ScrollTrigger"
 ---
 
 # GSAP ScrollTrigger Storytelling Skill

@@ -1,6 +1,6 @@
 ---
 name: llm-knowledge-base
-description: Scaffold a personal LLM knowledge base with folders, schema, and starter prompts. Includes agent-browser for automated web scraping into your knowledge base. Use when someone wants to build a knowledge base, personal wiki, or second brain with AI.
+description: "Scaffold a personal LLM knowledge base with folders, schema"
 compatibility: Requires npm for agent-browser installation. Works with Claude Code, Cursor, Codex.
 ---
 

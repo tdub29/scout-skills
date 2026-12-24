@@ -1,6 +1,6 @@
 ---
 name: better-interface
-description: "Umbrella router that runs the whole better-* family (accessibility, layout, writing, typography, colors, ui) over one screen, flow, or product. Pick this only for a holistic review; pick a single better-* skill when the concern is one discipline; use interface-review when the scope is a diff or PR. Supports quick and full modes. Triggers on better-interface, full interface review, holistic UI audit, cross-discipline design review."
+description: "Umbrella router that runs the whole better- family (accessibility, layout"
 ---
 
 # Review the interface as one system

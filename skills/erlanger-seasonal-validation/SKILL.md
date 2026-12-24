@@ -1,6 +1,6 @@
 ---
 name: erlanger-seasonal-validation
-description: Test whether a security's seasonal pattern is real before trading it, using Erlanger's split-half Cycle-R method â€” build seasonal cycles from two exogenous halves of history, correlate them, and treat the correlation as the validity statistic; then optimize the look-back to maximize Cycle-R, track in-year conformity with a running current-year R, and trade only the fastest-moving long and short zones of the cycle. Use when asked "is this seasonal pattern real or noise," "does this stock have a tradeable seasonality," "how many years of history should a seasonal study use," "how do I know a seasonal is still working this year," "sell in May / Santa rally, is it real," or when someone presents an averaged-by-month chart as evidence. From Philip B. Erlanger in Paul Ciana (ed.), New Frontiers in Technical Analysis, Chapter 3.
+description: "Test whether a security's seasonal pattern is real before trading it"
 ---
 
 # Erlanger Seasonal Validation

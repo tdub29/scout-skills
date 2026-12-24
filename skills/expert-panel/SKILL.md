@@ -1,15 +1,6 @@
 ---
 name: expert-panel
-description: >-
-  Score, evaluate, and iteratively improve any content or strategy using an
-  auto-assembled panel of domain experts. Handles copy, sequences, landing pages,
-  strategy docs, titles, charts, recruiting evaluations, or anything else that
-  needs a quality gate. Recursively iterates until all scores hit 90+ (max 3
-  rounds). Use when asked to: "expert panel this", "score this", "rate these
-  variants", "quality check this", "panel review", "which version is better",
-  "expert score", "evaluate this copy/strategy/page", or when another skill
-  needs a quality gate on its output. Also triggers on: "score this landing page",
-  "expert panel these email variants", "rate this headline", "panel these charts".
+description: "Score, evaluate, and iteratively improve any content or strategy using"
 ---
 
 

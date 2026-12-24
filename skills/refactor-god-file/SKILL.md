@@ -1,6 +1,6 @@
 ---
 name: refactor-god-file
-description: Safely decompose a giant single file (a "god file" / monolith / 5000+ line module) into a clean, layered, DRY module tree without breaking behavior. Use when the user has a huge file to split up, wants to untangle spaghetti, refactor a monolith, extract modules, or says they "vibe-coded into a corner" and need to get out. Runs a documented audit, researches the target architecture, writes a cross-referenced refactor plan, then extracts modules one dependency-ordered step at a time with a smoke test and a component map after each move, verifies functional parity against the original, runs the full test suite, and only then purges the backwards-compat shims. Behavior-preserving and additive: never deletes the original until parity is proven green.
+description: "Safely decompose a giant single file into a clean, layered"
 user-invocable: true
 allowed-tools: "Read Write Edit Bash Glob Grep"
 metadata:

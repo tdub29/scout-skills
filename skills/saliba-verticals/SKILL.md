@@ -1,6 +1,6 @@
 ---
 name: saliba-verticals
-description: Construct and manage vertical spreads â€” same class, same expiration, different strikes â€” including the four variants (bull call, bull put, bear call, bear put), the debit-versus-credit choice driven by an implied-volatility view, and the max-profit / max-loss / breakeven arithmetic. Use when asked "bull call spread or bull put spread," "how do I get bullish exposure when options are expensive," "what's my breakeven on this spread," "debit spread or credit spread," "how do I cap the risk on a directional options trade," or "how do I sell premium without unlimited risk." From Anthony J. Saliba, Option Spread Strategies, Chapter 2.
+description: "Construct and manage vertical spreads â€” same class, same expiration"
 ---
 
 # Saliba Verticals

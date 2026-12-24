@@ -1,6 +1,6 @@
 ---
 name: receiving-code-review
-description: "You got feedback. Vet it before acting on it"
+description: "Receiving code review feedback, before implementing suggestions"
 ---
 
 # Code Review Reception

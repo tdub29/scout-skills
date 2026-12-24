@@ -1,6 +1,6 @@
 ---
 name: growth-engine
-description: "Growth Engine. Autonomous growth experimentation framework based on Karpathy's autoresearch pattern applied to marketing. Creates experiments with hypotheses, logs data points, runs statistical analysis (bootstrap CI + Mann-Whitney U), auto-promotes winners to a living playbook, and suggests next experiments. Supports batch mode (up to 10 variants simultaneously)."
+description: "Growth Engine. Autonomous growth experimentation framework based on Karpathy's"
 ---
 
 # Growth Engine

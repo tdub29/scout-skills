@@ -1,6 +1,6 @@
 ---
 name: image
-description: "Generate and optimize marketing images with AI."
+description: "Create, generate, edit, or optimize marketing images"
 metadata:
   version: 2.0.1
 ---

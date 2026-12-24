@@ -1,6 +1,6 @@
 ---
 name: customer-research
-description: "Mine customer interviews and reviews into ICP personas"
+description: "Run or synthesize customer research, or asks what customer quotes, reviews"
 metadata:
   version: 2.0.1
 ---

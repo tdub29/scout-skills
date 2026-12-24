@@ -1,6 +1,6 @@
 ---
 name: discovery-round-coach
-description: Drill the FDE / solutions "discovery conversation" interview round interactively. Play a non-technical stakeholder at a company in a chosen industry, present a vague problem, and pull the user toward solving too early (the failure mode). Score whether they ran it like a researcher across four phases. Trigger when the user says "drill discovery round" / "practice the customer conversation" / "FDE discovery prep" / "interview me like a stakeholder" / "discovery-round-coach."
+description: "Drill the FDE / solutions \"discovery conversation\" interview round"
 ---
 
 # Discovery Round Coach

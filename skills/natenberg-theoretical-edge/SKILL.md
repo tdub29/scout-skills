@@ -1,6 +1,6 @@
 ---
 name: natenberg-theoretical-edge
-description: Builds an option's theoretical value from a hand-specified probability distribution of expiration prices, deducts carrying cost, adds dividends, and turns the gap between that value and the market price into a buy / sell / no-trade call plus a validated input vector for the pricing model. Use when the user says "is this option cheap", "what is this option actually worth", "price this call from my own probabilities", "my model disagrees with the market, which input is wrong", "what interest rate should I use", "bid or offer for the underlying", "do I use calendar days or trading days", "the stock goes ex-dividend right before expiration", or "compute the theoretical edge". Produces a dollar theoretical value, a signed theoretical edge, and a per-input go/no-go on what was fed into the model. From Sheldon Natenberg, Option Volatility and Pricing, Chapter 3.
+description: "Builds an option's theoretical value from a hand-specified probability"
 ---
 
 # Natenberg Theoretical Edge

@@ -1,6 +1,6 @@
 ---
 name: trading-analysis
-description: Generate professional investment reports for stocks and ETFs. Use when user requests market analysis, investment reports, stock analysis, or trading recommendations for financial instruments (SPY, AAPL, TSLA, etc.). Creates institutional-grade reports with technical indicators, AI-powered insights, charts, and investment recommendations.
+description: "Generate professional investment reports for stocks and ETFs"
 ---
 
 # Trading Analysis & Investment Report Generator

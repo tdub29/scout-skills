@@ -1,6 +1,6 @@
 ---
 name: kleppmann-data-intensive-systems
-description: Apply Kleppmann's Designing Data-Intensive Applications to OLTP and distributed-systems internals: storage/index choice, replication topology, partitioning/hotspot audits, transaction isolation/anomaly audits, consensus and coordination boundaries, schema evolution compatibility, stream/batch derived data, and reliability/scalability/maintainability tradeoffs. Triggers: storage engine choice, LSM vs B-tree, index design, replication, leader/follower, multi-leader, leaderless, partitioning, sharding, hotspot, transactions, isolation levels, serializability, anomalies, consensus, coordination, linearizability, schema evolution, backward/forward compatibility, stream vs batch, derived data, CDC, event sourcing, distributed systems design. Distinct from kimball-dimensional-modeling (analytics/warehouse star schemas). Sibling hubs: fde-data-lifecycle and data-mesh-principles for platform/engineering; dama-data-management, nigd-non-invasive-governance, and mcgilvray-data-quality-project for governance and quality. Load the matching reference file when a specific framework is needed.
+description: "Kleppmann distributed data systems: storage engines, replication, txns"
 ---
 
 # kleppmann-data-intensive-systems

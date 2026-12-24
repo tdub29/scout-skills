@@ -68,7 +68,7 @@ Web search (to locate full texts and secondary numbers): de Jong & Bosker 2013 P
 
 ## Screen (screen-papers.py)
 
-Appended below after running `python .agents/scripts/screen-papers.py <this file> --selfcheck`. Only S4, S10, S12, S13, S14, S24 have PMIDs; the rest are linguistics, phonetics or arXiv items outside PubMed and are unscreened ("funding unknown" is not clean). S1 declares Pearson Language Testing funding in its own text.
+Only S4, S10, S12, S13, S14, S24 have PMIDs; the rest are linguistics, phonetics or arXiv items outside PubMed and are unscreened ("funding unknown" is not clean). S1 declares Pearson Language Testing funding in its own text.
 
 ```
 self-check ok

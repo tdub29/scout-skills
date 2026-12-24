@@ -1,6 +1,6 @@
 ---
 name: codex-dynamic-workflows
-description: Plan and run AI-agent dynamic workflows for complex tasks that benefit from explicit orchestration, goal mode, subagents or simulated work packets, approval gates, integration, verification, and reusable workflow artifacts. Use when the user invokes this skill, asks for a swarm, subagents, parallel agents, a dynamic workflow, a large migration or audit, multi-track research plus implementation, or Claude Code-style workflow orchestration.
+description: "Plan and run AI-agent dynamic workflows for complex tasks that benefit"
 ---
 
 # AI Agent Dynamic Workflows

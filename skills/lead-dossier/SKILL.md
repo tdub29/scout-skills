@@ -1,6 +1,6 @@
 ---
 name: lead-dossier
-description: "Lead Dossier Skill. Multi-source account research and lead enrichment pipeline for AI coding assistants."
+description: "Lead Dossier Skill. Multi-source account research and lead enrichment pipeline"
 ---
 
 ## Preamble (runs on skill start)

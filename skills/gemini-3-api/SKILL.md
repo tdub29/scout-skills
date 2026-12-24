@@ -1,6 +1,6 @@
 ---
 name: gemini-3-api
-description: Implements or integrates with the Gemini 3 API â€” model selection, thinking level, thought signatures, media resolution, and agentic workflows. Use when implementing Gemini 3 API calls, function calling, agent operations, image generation, migrating from Gemini 2.5, or when the user mentions "Gemini 3," "thought signatures," "thinking level," or "gemini-3-pro."
+description: "Implements or integrates with the Gemini 3 API - model selection"
 ---
 
 # Gemini 3 API

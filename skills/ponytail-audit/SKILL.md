@@ -1,6 +1,6 @@
 ---
 name: ponytail-audit
-description: "Whole-repo over-engineering scan. What to delete"
+description: "Quality audit of a whole repo: bugs, security holes, what breaks under real"
 ---
 
 ponytail-review, repo-wide. Scan the whole tree instead of a diff. Rank

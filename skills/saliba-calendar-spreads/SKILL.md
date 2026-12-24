@@ -1,6 +1,6 @@
 ---
 name: saliba-calendar-spreads
-description: Use calendar spreads â€” same option class, different expiration cycles â€” to express views a single-expiration structure cannot, covering horizontal (time) spreads at one strike versus diagonal spreads across strikes and expirations, and the fact that a horizontal calendar can be built with a bullish, bearish, sideways, or big-move bias depending on construction. Use when asked "what's a calendar spread," "time spread vs diagonal," "how do I trade the difference between front-month and back-month volatility," "how do I profit from front-month decay," "which expiration should I sell," or when a view involves two different time horizons. From Anthony J. Saliba, Option Spread Strategies, Chapter 6.
+description: "Use calendar spreads â€” same option class, different expiration cycles â€”"
 ---
 
 # Saliba Calendar Spreads

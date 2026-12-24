@@ -1,6 +1,6 @@
 ---
 name: sql-server-ssms-optimal
-description: Optimal SQL development in SQL Server Management Studio (SSMS). Covers execution plans, Query Store, T-SQL batches and SET options, indexing and statistics, and SSMS workflows. Use when writing or tuning T-SQL in SSMS, analyzing execution plans, debugging slow queries, or working in SQL Server Management Studio.
+description: "Optimal SQL development in SQL Server Management Studio (SSMS)"
 ---
 
 # Optimal SQL Development in SQL Server Management Studio

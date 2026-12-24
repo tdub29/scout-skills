@@ -1,6 +1,6 @@
 ---
 name: nested-container-frames
-description: "Create a container-in-container layout system using nested frames. Use an outer centered container with visible vertical boundary lines and corner markers. Inside, place inner containers inset from the edges, each with its own background and rounded frame. Technique: outer container defines global bounds, inner containers use padding to create inset spacing, layered frames (border + background) to separate levels, and consistent spacing between outer frame and inner blocks."
+description: "Create a container-in-container layout system using nested frames"
 ---
 
 # Nested Container Frames Skill

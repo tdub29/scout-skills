@@ -1,6 +1,6 @@
 ---
 name: training-data-curation
-description: Guidelines for creating high-quality datasets for LLM post-training (SFT/DPO/RLHF). Use when preparing data for fine-tuning, evaluating data quality, or designing data collection strategies.
+description: "Guidelines for creating high-quality datasets for LLM post-training"
 ---
 
 # Training Data Curation Guidelines

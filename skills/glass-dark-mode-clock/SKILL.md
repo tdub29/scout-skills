@@ -1,6 +1,6 @@
 ---
 name: glass-dark-mode-clock
-description: "Create a dark glass design system with frosted shells, soft beam grids, circular clock-like calibration dials, and precise sci-fi instrument framing."
+description: "Create a dark glass design system with frosted shells, soft beam grids"
 ---
 
 # Glass Dark Mode Clock Skill

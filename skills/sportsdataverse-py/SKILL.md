@@ -1,9 +1,6 @@
 ---
 name: sportsdataverse-py
-description: >
-  Load public multi-sport data directly with SportsDataverse Python. Use for NBA,
-  MLB, NHL, college sports, soccer, and other supported league sources when a
-  user needs schedules, box scores, rosters, or event data.
+description: "Load public multi-sport data directly with SportsDataverse Python"
 license: MIT
 metadata:
   version: "0.12.0"

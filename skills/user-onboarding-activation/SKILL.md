@@ -1,6 +1,6 @@
 ---
 name: user-onboarding-activation
-description: Help users reach their first moment of core value by optimizing the first-run experience, removing friction, and aligning product design with psychological triggers.
+description: "Reach their first moment of core value by optimizing the first-run experience"
 ---
 
 # User Onboarding and Activation

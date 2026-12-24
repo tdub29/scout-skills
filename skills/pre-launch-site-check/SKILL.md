@@ -1,6 +1,6 @@
 ---
 name: pre-launch-site-check
-description: "Run the 25-item readiness gate on a website before it goes live, then fix what is missing. Use when the user says the site is 'about to launch', 'ready to ship', 'going live', 'before I deploy', 'is my site ready', 'pre-launch checklist', 'what am I missing on the site', 'launch checklist for the website', or hands over a finished-looking site for a final pass. Audits conversion, SEO/crawl, trust, local, accessibility, and analytics items against the actual codebase; implements the mechanical ones; refuses to fabricate trust content (reviews, case studies, team photos, response-time promises) and collects those as one ask. For go-to-market and announcement planning see launch. For diagnosing a live site that already lost rankings see seo-audit. For structured data depth see schema."
+description: "Run the 25-item readiness gate on a website before it goes live"
 metadata:
   version: 0.1.0
 ---

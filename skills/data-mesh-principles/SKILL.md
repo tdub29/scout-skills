@@ -1,6 +1,6 @@
 ---
 name: data-mesh-principles
-description: Apply Dehghani's data mesh principles: domain ownership, data product usability, self-serve platform, federated computational governance. Triggers: data mesh, domain ownership, data product, discoverable addressable understandable trustworthy, platform paved road, federated governance, policy as code. Load the matching reference file when a specific framework is needed.
+description: "Data mesh principles: domain ownership, data product usability"
 ---
 
 # data-mesh-principles

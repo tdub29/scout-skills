@@ -1,6 +1,6 @@
 ---
 name: williams-reversal-setups
-description: Spot and trigger Larry Williams' four failed-breakout reversal patterns â€” "Oops!", smash day, hidden smash day, and the specialists' trap â€” and produce an exact next-bar entry price. Use when asked "is today an Oops! setup", "check for a smash day reversal", "did this breakout fail into a trap", "spot a hidden smash day", or any request to find a short-term reversal entry after price rejects an extreme and snaps back through a prior level, on daily or intraday bars (S&P, bonds, commodities, stocks).
+description: "Spot and trigger Larry Williams' four failed-breakout reversal patterns â€”"
 ---
 
 # Williams Reversal Setups

@@ -1,6 +1,6 @@
 ---
 name: x-bookmark-quote-posts
-description: Check a user's latest X/Twitter bookmarks and turn recent saved posts into source-backed quote-post drafts. Use when asked to review X bookmarks, create quote posts from bookmarks, refresh a bookmark quote queue, run a bookmark quote automation, or write first-person quote posts from X sources.
+description: "Check a user's latest X/Twitter bookmarks and turn recent saved posts"
 ---
 
 # X Bookmark Quote Posts

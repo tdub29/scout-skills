@@ -1,6 +1,6 @@
 ---
 name: sqlserver-expert
-description: Expert in Microsoft SQL Server development and administration. Use when writing T-SQL queries, optimizing database performance, designing schemas, configuring SQL Server, or integrating SQL Server with Node.js using mssql package.
+description: "Expert in Microsoft SQL Server development and administration"
 ---
 
 # SQL Server Expert

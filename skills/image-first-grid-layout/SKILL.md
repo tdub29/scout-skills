@@ -1,6 +1,6 @@
 ---
 name: image-first-grid-layout
-description: "Full bleed photo grid with guide lines"
+description: "Create an image-led grid design system with full-bleed photography"
 ---
 
 # Image First Grid Layout Skill

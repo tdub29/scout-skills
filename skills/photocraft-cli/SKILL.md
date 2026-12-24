@@ -1,6 +1,6 @@
 ---
 name: photocraft-cli
-description: Layer-aware PSD/PSB editing from the terminal or MCP with PhotoCraft's headless CLI (open-source Rust Photoshop clone). Use when an image task needs real layers, masks, adjustment layers (curves, levels, vibrance), type layers, layer styles, or must read or write a layered PSD, inspect a PSD's layer tree as JSON, batch-apply an action list to a folder, export adjustment layers as a .cube LUT, or let an agent drive a Photoshop-like editor over MCP. Not for plain resize/convert/thumbnail jobs (image-manipulation-image-magick) or AI image generation.
+description: "Layer-aware PSD/PSB editing from the terminal or MCP with PhotoCraft's"
 ---
 
 # PhotoCraft CLI

@@ -1,6 +1,6 @@
 ---
 name: williams-volatility-breakout
-description: Build a Larry Williams-style volatility-breakout entry â€” a buy/sell stop set at today's open plus/minus a percentage of yesterday's range, paired with a protective dollar stop and a bailout exit, optionally filtered by TDW and bond-trend. Use when the user wants a mechanical momentum/breakout entry price, asks what percent of yesterday's range to add to the open, wants an "explosion of price" or "expansion in volatility" system, needs a range-multiplier calibrated per market, or wants Williams' open-based breakout coded up (crude, bonds, S&P, or any futures/equity market with daily OHLC).
+description: "Build a Larry Williams-style volatility-breakout entry â€” a buy/sell stop set"
 ---
 
 # Williams Volatility Breakout

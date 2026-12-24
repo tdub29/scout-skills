@@ -26,7 +26,7 @@ python scripts/beat_evidence.py audit export.mp4 cues.json
 
 ## Photo montage to a track
 
-A request like "find 80 photos, show 8 a second, cut to this track" is a fixed-rate montage. Run `scan` on the track first, then let the strongest accents move the nearest cut, so the fixed rate bends to the music. When the user wants to keep editing in DaVinci Resolve or Premiere, deliver an editable timeline (FCPXML or an EDL with the image paths) alongside the render, not only a flattened MP4. Source: @gregisenberg bookmark, 2026-12-01.
+A request like "find 80 photos, show 8 a second, cut to this track" is a fixed-rate montage. Run `scan` on the track first, then let the strongest accents move the nearest cut, so the fixed rate bends to the music. When the user wants to keep editing in DaVinci Resolve or Premiere, deliver an editable timeline (FCPXML or an EDL with the image paths) alongside the render, not only a flattened MP4.
 
 ## References
 

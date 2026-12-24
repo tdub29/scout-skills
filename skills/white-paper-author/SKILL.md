@@ -1,6 +1,6 @@
 ---
 name: white-paper-author
-description: Creates authoritative, research-backed white papers for thought leadership, enterprise sales, and lead generation. Use when the user asks to write a white paper, create an executive summary for a white paper, outline a white paper, adapt content for lead gen, or needs research/technical/industry analysis in white paper format. Ideal for B2B marketers, consultancies, technology companies, and research organizations.
+description: "Creates authoritative, research-backed white papers for thought leadership"
 ---
 
 # White Paper Author

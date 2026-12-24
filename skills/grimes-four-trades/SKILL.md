@@ -1,6 +1,6 @@
 ---
 name: grimes-four-trades
-description: Classify any technical setup into exactly one of Wyckoff's four trade categories (trend continuation, trend termination, support/resistance holding, support/resistance breaking), read off that category's expectancy and failure modes, and map the current market phase (accumulation/markup/distribution/markdown) to which category to favor. Use when deciding whether a setup fits your edge, when comparing reward:risk across setup types, when a specialist keeps forcing one pattern into every market, or when auditing a watchlist for concentration risk. Triggers - "which of the four trades is this", "is this a continuation or termination trade", "market looks like distribution, what trade fits", "classify my setups", "why do my breakouts fail more than my pullbacks", "reward risk for fading this rally vs riding the pullback".
+description: "Classify any technical setup into exactly one of Wyckoff's four trade"
 ---
 
 # Grimes' Four Trades

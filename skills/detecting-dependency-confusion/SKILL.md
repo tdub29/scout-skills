@@ -1,6 +1,6 @@
 ---
 name: detecting-dependency-confusion
-description: Detect and prevent public-over-private name resolution in npm, PyPI, and Maven.
+description: "Detect and prevent public-over-private name resolution in npm, PyPI, and Maven"
 domain: cybersecurity
 subdomain: supply-chain-security
 tags:

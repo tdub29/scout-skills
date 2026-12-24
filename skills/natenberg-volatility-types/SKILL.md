@@ -1,6 +1,6 @@
 ---
 name: natenberg-volatility-types
-description: Disambiguate the four things traders mean by "volatility": future (the unknowable right answer), historical/realized (backward-looking, calculation-method dependent), forecast (a service's estimate, an inexact science), and implied (backed out of an option's market price, a property of the OPTION not the underlying). Then price options in volatility terms rather than dollar terms. Use when asked "is this option expensive," "what does implied volatility actually mean," "IV vs historical vol," "are premium levels high," "how do I compare two options on the same underlying," or whenever a conversation about "the volatility of X" is ambiguous about which volatility. From Sheldon Natenberg, Option Volatility and Pricing, Chapter 4.
+description: "Disambiguate the four things traders mean by \"volatility\""
 ---
 
 # Natenberg Volatility Types

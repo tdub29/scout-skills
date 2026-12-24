@@ -1,6 +1,6 @@
 ---
 name: kase-devstops
-description: Place volatility stops using Kase's DevStop method â€” TrueRange Double (two-bar range) as the volatility unit, stop distances at 1, 2.2 and 3.6 standard deviations above mean TRD (the fractional levels correct for the right skew in range distributions), giving stop amounts calculable in advance so position size can be solved from a risk budget, plus the square-root-of-time rule for trading bigger size on a shorter bar. Use when asked "where do I put my stop," "how wide should an ATR stop be," "why do I keep getting stopped out on noise," "how do I size a position against a stop," "2 ATR or 3 ATR," "how do I trade more contracts without more risk," or when reviewing any volatility-based stop. From Cynthia A. Kase in Paul Ciana (ed.), New Frontiers in Technical Analysis, Chapter 4.
+description: "Place volatility stops using Kase's DevStop method"
 ---
 
 # Kase DevStops

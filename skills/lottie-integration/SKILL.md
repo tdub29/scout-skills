@@ -1,6 +1,6 @@
 ---
 name: lottie-integration
-description: Add or debug Lottie animations on web (Next.js), React Native, or Remotion using the right library and docs.
+description: "Add or debug Lottie animations on web (Next.js), React Native"
 ---
 
 # Lottie integration (Under Par)

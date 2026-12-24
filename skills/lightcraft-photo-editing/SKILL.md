@@ -1,6 +1,6 @@
 ---
 name: lightcraft-photo-editing
-description: Develop and export RAW or JPEG photos locally with LightCraft's CLI or MCP server (exposure, white balance, crop, presets, batch export to jpg/png/tif/webp/avif/dng). Use for "edit these photos", "develop this RAW/DNG/ARW/CR3", "batch export the shoot", "Lightroom-style edits from the terminal". Key-free and local. Not for generic resize/convert (ImageMagick) or AI image generation.
+description: "Develop and export RAW or JPEG photos locally with LightCraft's CLI or MCP"
 ---
 
 # LightCraft photo editing

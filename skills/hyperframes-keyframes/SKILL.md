@@ -1,6 +1,6 @@
 ---
 name: hyperframes-keyframes
-description: "HyperFrames camera moves: punch-in, zoom, reframe, Ken Burns, seek-safe 2D and 3D keyframes."
+description: "HyperFrames camera moves: punch-in, zoom, reframe, Ken Burns"
 ---
 
 # HyperFrames Keyframes

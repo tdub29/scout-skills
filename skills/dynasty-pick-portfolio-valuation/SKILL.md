@@ -1,6 +1,6 @@
 ---
 name: dynasty-pick-portfolio-valuation
-description: Use when pricing rookie draft picks in a dynasty league. Triggers on "what are my picks worth", "is five firsts enough", "should I trade for more picks", "how many picks is too many", "what's a 2027 first worth", "should I sell my picks", "when do I buy picks", "are future firsts appreciating", "pick value share", "will these picks turn into starters", "am I hoarding picks", "how many of my picks will hit", "is this pick class overpriced", "trade picks for players", "when to sell picks". Prices picks as a probabilistic portfolio using hit rates and a target-year startability factor instead of quoting chart value.
+description: "Pricing rookie draft picks in a dynasty league"
 ---
 
 # Dynasty pick portfolio valuation

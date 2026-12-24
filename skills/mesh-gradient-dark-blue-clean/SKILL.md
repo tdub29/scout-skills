@@ -1,6 +1,6 @@
 ---
 name: mesh-gradient-dark-blue-clean
-description: "Near-black navy, procedural mesh glow, floating nodes."
+description: "Create a futuristic, premium, clean dark-blue mesh-gradient design system"
 ---
 
 # Mesh Gradient Dark Blue Clean

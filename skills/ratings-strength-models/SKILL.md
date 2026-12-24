@@ -1,9 +1,6 @@
 ---
 name: ratings-strength-models
-description: >
-  Build and evaluate sports strength models, including sequential Elo ratings,
-  offense/defense splits, power ratings, and strict pre-event matchup features.
-  Use for rankings, opponent adjustment, and strong prediction baselines.
+description: "Build and evaluate sports strength models, including sequential Elo ratings"
 license: MIT
 metadata:
   version: "0.12.0"

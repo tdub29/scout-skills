@@ -1,6 +1,6 @@
 ---
 name: dark-glass-clean-layout
-description: "Frosted dark multi column shells, floating cards"
+description: "Create a dark glass layout system with frosted premium shells"
 ---
 
 # Dark Glass Clean Layout Skill

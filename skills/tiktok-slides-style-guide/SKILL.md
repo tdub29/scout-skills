@@ -1,6 +1,6 @@
 ---
 name: tiktok-slides-style-guide
-description: "Under Par brand style guide for TikTok 9:16 marketing slides. Use when creating, editing, or reviewing any TikTok slide component â€” hook slides, odds/table slides, promotional slides, or new slide types. Covers: canvas dimensions, color palette, typography (Edosz font), background treatment, safe zones, table layouts, export pipeline, viewer integration. Triggers: tiktok slide, tiktok style, new tiktok, slide design, hook slide, odds slide, tiktok marketing, slide export, tiktok component, create a slide, add a slide, tiktok branding, under par tiktok"
+description: "Under Par brand style guide for TikTok 9:16 marketing slides"
 ---
 
 # Under Par TikTok Slides Style Guide

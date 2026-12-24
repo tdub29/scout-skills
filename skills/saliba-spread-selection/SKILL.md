@@ -1,6 +1,6 @@
 ---
 name: saliba-spread-selection
-description: Pick the right option spread structure from a market view by decomposing the view into four inputs â€” direction, magnitude, implied-volatility direction, and time/velocity â€” then routing to verticals, collars, straddles/strangles, butterflies/condors, calendars, ratio spreads, or backspreads. Use when asked "what options strategy fits this view," "I think it goes up but slowly, what do I trade," "IV is high, what should I sell," "I expect a big move but don't know direction," "what's the opposite of a ratio spread," "which spread for a breakout," or whenever someone names a market opinion and needs a structure. From Anthony J. Saliba with Joseph C. Corona and Karen E. Johnson, Option Spread Strategies (2009, Bloomberg Press).
+description: "Pick the right option spread structure from a market view by decomposing"
 ---
 
 # Saliba Spread Selection

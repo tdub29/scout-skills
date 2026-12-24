@@ -1,6 +1,6 @@
 ---
 name: katz-optimization-discipline
-description: Decide whether a trading-system optimization is trustworthy or curve-fitted, using Katz and McCormick's four failure modes (small sample, large parameter set, single sample, no inferential statistics) and four success conditions (large representative sample, few free parameters, out-of-sample verification, corrected statistics), plus the shrinkage estimate and the walk-forward / self-adaptive alternatives. Use when asked "did I overfit this backtest," "how many parameters can I optimize on this much data," "how much of my backtested edge is curve-fitting," "should I use walk-forward instead of a single in-sample optimization," "is parameter-sensitivity a good robustness check," or when reviewing anyone's optimized system before it is traded. From Katz and McCormick, The Encyclopedia of Trading Strategies, Chapter 3.
+description: "Decide whether a trading-system optimization is trustworthy or curve-fitted"
 ---
 
 # Katz Optimization Discipline

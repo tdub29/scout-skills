@@ -1,6 +1,6 @@
 ---
 name: natenberg-break-even-volatility
-description: Picks which of several profitable-looking spreads to actually trade and how large to do it. Equalize theoretical edge by adjusting size, rank the survivors on break-even implied volatility, then on underlying price break-evens and days to zero edge, then size the winner to the margin for error you can tolerate. Use when asked "which of these spreads should I do", "rank these trades", "how wrong can my vol estimate be before this loses", "what is my break-even vol on this", "how big should this position be", or "is this a good spread". Also carries the risk/reward fraction shortcut for when there is no time to graph, the rho and dividend ladder for stock options, and the liquidity veto that can kill the theoretical winner. From Sheldon Natenberg, Option Volatility and Pricing, Chapters 7 and 9.
+description: "Picks which of several profitable-looking spreads to actually trade and how"
 ---
 
 # Natenberg Break-Even Volatility

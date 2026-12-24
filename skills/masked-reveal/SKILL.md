@@ -1,6 +1,6 @@
 ---
 name: masked-reveal
-description: "GSAP path. Words rise through an overflow mask."
+description: "Create masked staggered word reveals on scroll with GSAP ScrollTrigger"
 ---
 
 # Masked Reveal

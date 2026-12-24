@@ -1,6 +1,6 @@
 ---
 name: apple-design
-description: "Apple feel on web: springs, gestures, materials."
+description: "Apple's approach to interface design and fluid, physical motion"
 ---
 
 # Apple Design

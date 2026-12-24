@@ -1,6 +1,6 @@
 ---
 name: book-to-skill
-description: Turn a book (or a structured body of long-form thinking â€” a methodology paper, a course, a vault of notes on one thinker) into a family of reusable agent skills modeled on the schwartz-* exemplar. Use whenever the user has a book they want to "absorb into the agent," wants to make a thinker's frameworks available to Claude on demand, says things like "turn this into a skill," "I want Claude to know X," "extract the playbook from this book," "make this reusable," "carve this into skills," or hands over a PDF, EPUB, chapter notes, vault folder, or course outline and asks what to do with it. Also trigger when the user already has notes on a methodology (Cialdini, Schwartz, Halbert, Kahneman, Christensen, Munger, Hopkins, Ogilvy, Heath, Godin, Tufte, etc.) and wonders if it could become a skill, or when they ask which book they should turn into a skill next. Output is a carved family of SKILL.md bundles â€” one atomic framework per skill, schwartz-style â€” placed in the correct skill trees with the lockfile updated, plus an optional `<author>-voice` skill if the book is voice-defining. The skill orchestrates existing tools (`brainstorming`, `voice-analysis`, `skill-creator`, `llm-council`) and spawns subagents in parallel for chapter extraction, dedupe synthesis, and per-skill drafting â€” book carves are not a place for serial work.
+description: "Turn a book (or a structured body of long-form thinking - a methodology paper"
 ---
 
 # Book â†’ Skill

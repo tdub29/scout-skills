@@ -1,6 +1,6 @@
 ---
 name: kohavi-controlled-experiments
-description: Router hub for the RIGOROUS-STATISTICS layer of online controlled experimentation, from Kohavi, Tang & Xu's *Trustworthy Online Controlled Experiments*. Covers OEC and metric design, organizational guardrail metrics, statistical power / sample size / duration design, SQR (Speed-Quality-Risk) ramping, sample ratio mismatch (SRM) debugging, triggering and sensitivity, Twyman's Law trust skepticism, when NOT to run an experiment, and the launch/no-launch decision matrix. Triggers: OEC, overall evaluation criterion, guardrail metric, statistical power, MDE, minimum detectable effect, sample size, experiment duration, ramp/ramping, SRM, sample ratio mismatch, A/A test, triggered analysis, trigger rate, dilution, Twyman's Law, "too good to be true," "can we trust this result," "should we even A/B test this," network interference, carryover, launch decision, "ship or not," practical vs statistical significance. GUARDRAILS: this hub is the rigorous statistics/trustworthiness layer (trust checks, power, SRM, OEC, guardrails). For lighter-weight, hands-on practitioner test setup â€” writing a hypothesis, planning variants, basic significance â€” use the pre-existing `ab-testing` skills instead; this hub does NOT modify or replace them. Load the matching references/<name>.md file and apply that framework exactly.
+description: "Kohavi A/B testing stats: OEC, guardrails, power, MDE, SRM, Twyman's Law"
 ---
 
 # kohavi-controlled-experiments

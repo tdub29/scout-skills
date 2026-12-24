@@ -1,6 +1,6 @@
 ---
 name: clone-site
-description: "Clone Site. Reverse-engineer and rebuild any website as a pixel-perfect Next.js clone."
+description: "Clone Site. Reverse-engineer and rebuild any website as a pixel-perfect"
 ---
 
 ## Preamble (runs on skill start)

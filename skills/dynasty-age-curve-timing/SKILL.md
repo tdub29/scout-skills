@@ -1,6 +1,6 @@
 ---
 name: dynasty-age-curve-timing
-description: Use when deciding whether to buy, hold, or sell a specific dynasty player based on his age. Triggers on "should I sell this player", "is he too old", "when do I sell my RB", "he's still producing so why sell", "buy low on an aging veteran", "is 26 too old for a running back", "when does a WR fall off", "hold or sell", "is he past his peak", "age curve", "aging curve", "what's my core's peak window", "how long do I have with this guy", "he had a great year, why is his value dropping". Fires buy and sell triggers off the divergence between the dynasty VALUE decay curve and the PRODUCTION decay curve. For phase diagnosis use dynasty-roster-phase-diagnosis; for horizon math use dynasty-championship-equity-horizon.
+description: "Deciding whether to buy, hold, or sell a specific dynasty player based on his"
 ---
 
 # Dynasty age curve timing

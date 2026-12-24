@@ -1,11 +1,6 @@
 ---
 name: bklit-ui
-description: >
-  Bklit UI charts and data visualization for any project using the @bklit
-  shadcn registry. Install, compose, theme, and animate charts correctly.
-  Triggers when working with @bklitui/ui/charts, @bklit components, data
-  visualization, dashboards, or chart theming. Also invoke manually for
-  chart tasks.
+description: "Bklit UI charts and data visualization for any project using the @bklit shadcn"
 allowed-tools: Bash(npx shadcn@latest *), Bash(pnpm dlx shadcn@latest *), Bash(bunx --bun shadcn@latest *)
 ---
 

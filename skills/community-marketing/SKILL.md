@@ -1,6 +1,6 @@
 ---
 name: community-marketing
-description: "Discord, Slack, forum communities and advocates"
+description: "Build or grow an online community, or asks whether a community is worth it"
 metadata:
   version: 2.0.0
 ---

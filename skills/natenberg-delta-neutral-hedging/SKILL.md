@@ -1,6 +1,6 @@
 ---
 name: natenberg-delta-neutral-hedging
-description: Capture a theoretical edge by hedging delta neutral and re-adjusting on a cadence, treating the position as a long series of small bets rather than one bet. Covers why adjustments mechanically force buy-low/sell-high, the four-component P&L decomposition (original hedge, adjustments, option carrying costs, variation costs) that reconciles realized profit to model-predicted edge, and the frictionless-market assumptions that fail in practice. Use when asked "how do I actually make money from an underpriced option," "what is delta neutral," "how often should I re-hedge," "why did my delta-neutral position lose money," "how do I check whether the model's predicted edge was realized," or "what does a delta of 57 mean." From Sheldon Natenberg, Option Volatility and Pricing, Chapter 5.
+description: "Capture a theoretical edge by hedging delta neutral and re-adjusting"
 ---
 
 # Natenberg Delta-Neutral Hedging

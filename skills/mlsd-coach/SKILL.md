@@ -1,6 +1,6 @@
 ---
 name: mlsd-coach
-description: Drill ML system design cases interactively. Play the role of an interviewer at a specific company; ask the user to design a system; probe with realistic follow-ups; debrief at the end. Trigger when user says "drill MLSD" / "practice ML system design" / "interview me on [problem]" / "MLSD prep."
+description: "Drill ML system design cases interactively"
 ---
 
 # ML System Design Coach

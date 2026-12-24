@@ -1,6 +1,6 @@
 ---
 name: anti-slop-design-law
-description: The pols.dev anti-slop design law (https://pols.dev/slop.md). Read and apply it every time you design or build ANY interface, or de-slop existing UI. Use when the task is UI/frontend/visual/design work â€” websites, landing pages, dashboards, app UI, components, HTML/CSS/React/Vue/Svelte, colors, typography, layout, animation, hero sections â€” or when the user says "de-slop", "deslop", "anti-slop", "make it not look AI-made", "remove AI tells", "polish the UI", "slop.md", or "pols". Pairs with impeccable, hallmark, and de-slop.
+description: "The pols.dev anti-slop design law (https://pols.dev/slop.md)"
 ---
 
 # Anti-slop design law

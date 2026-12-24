@@ -1,6 +1,6 @@
 ---
 name: effectcraft
-description: Drive EffectCraft, the open-source After Effects clone, headless over MCP, CLI or scripts. Comps, keyframes, effects, renders, Lottie.
+description: "Drive EffectCraft, the open-source After Effects clone, headless over MCP"
 ---
 
 # EffectCraft

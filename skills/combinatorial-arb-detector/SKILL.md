@@ -1,6 +1,6 @@
 ---
 name: combinatorial-arb-detector
-description: Detect and exploit multi-condition / dependent-market arbitrage on Polymarket using the Bregman projection + Frank-Wolfe + integer programming framework that extracted $40M from prediction markets in 2024-2025. Use this skill whenever the user mentions Bregman divergence, Frank-Wolfe, marginal polytope, integer programming for arbitrage, dependent markets, multi-condition mispricing, "sum of YES + NO â‰  1", LMSR cost functions, KL divergence between price vectors, or wants to detect arbitrage that simple pairwise checks miss. Also trigger for references to gabagool22's strategy, the $40M arXiv paper (2508.03474), Gurobi for prediction-market optimization, or questions like "why does my naive arb scanner miss real arb" â€” the answer is that real arb lives in the multi-condition dependency structure, not in single-market price sums.
+description: "Detect and exploit multi-condition / dependent-market arbitrage on Polymarket"
 ---
 
 # Combinatorial Arbitrage Detector (Polymarket)

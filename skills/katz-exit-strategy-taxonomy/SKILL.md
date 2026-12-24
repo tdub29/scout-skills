@@ -1,6 +1,6 @@
 ---
 name: katz-exit-strategy-taxonomy
-description: Classify and combine exit types (money-management stop, trailing stop, profit target, time exit, barrier/critical-threshold exit, volatility exit, signal exit, shrinking target) for a trading system, and set stop/target tightness against the tightness-vs-win-rate tradeoff. Use when asked to design, choose, or critique an exit strategy â€” "what exit should I use for a trend-following system," "barrier stop vs volatility exit," "how tight should my stop be," "classify types of trading exits," "design a coordinated trailing + target + time exit." From Katz & McCormick, The Encyclopedia of Trading Strategies, Part Three Introduction / Ch. 13-14.
+description: "Classify and combine exit types (money-management stop, trailing stop"
 ---
 
 # Katz Exit-Strategy Taxonomy
