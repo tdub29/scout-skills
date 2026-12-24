@@ -2,11 +2,12 @@
 
 [All categories](README.md)
 
-69 bundles. One primary category per bundle; cross-disciplinary skills may also help with other tasks.
+70 bundles. One primary category per bundle; cross-disciplinary skills may also help with other tasks.
 
 | Skill | What it does | Recorded origin | Upstream / source |
 | --- | --- | --- | --- |
 | [backtesting-trading-strategies](../../skills/backtesting-trading-strategies/SKILL.md) | Backtest crypto and traditional trading strategies against historical data. Calculates performance metrics (Sharpe, Sortino, max drawdown), generates equity curves, and optimizes strategy parameters. Use when user... | Origin unresolved | Source not recorded |
+| [carry-value-after-costs](../../skills/carry-value-after-costs/SKILL.md) | Carry, value, momentum, trend and stock anomalies after costs | Adapted from recorded sources | Source not recorded |
 | [chainlink-latency-arb](../../skills/chainlink-latency-arb/SKILL.md) | Detect and exploit the ~60-second latency gap between Chainlink oracle updates and Polymarket's UI/resolution display on 5-minute and 15-minute crypto Up/Down markets (BTC, ETH, SOL, XRP). Use this skill whenever the... | Origin unresolved | Source not recorded |
 | [chan-algorithmic-trading](../../skills/chan-algorithmic-trading/SKILL.md) | Design, diagnose, and size a systematic trading strategy the way Ernie Chan does in Algorithmic Trading: Winning Strategies and Their Rationale (2013). Use when the task is to build or critique a quant/algo strategy... | Adapted from recorded sources | Ernest P. Chan, Algorithmic Trading: Winning Strategies and Their Rationale (Wiley Trading, 2013, ISBN 978-1-118-46014-6), Ch. 1-8; source URL not recorded |
 | [ciana-indicator-popularity](../../skills/ciana-indicator-popularity/SKILL.md) | Choose a starter indicator set on evidence of what practitioners actually use (RSI ~44%, MACD ~22%, Bollinger ~12%, Stochastics ~9%, DMI ~5%, Ichimoku ~5%, Volume-at-Time ~3% of terminal usage worldwide) and on the... | Adapted from recorded sources | Paul Ciana (ed.) - New Frontiers in Technical Analysis (2011, Bloomberg Press/Wiley); source URL not recorded |

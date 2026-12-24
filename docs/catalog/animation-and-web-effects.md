@@ -2,7 +2,7 @@
 
 [All categories](README.md)
 
-56 bundles. One primary category per bundle; cross-disciplinary skills may also help with other tasks.
+57 bundles. One primary category per bundle; cross-disciplinary skills may also help with other tasks.
 
 | Skill | What it does | Recorded origin | Upstream / source |
 | --- | --- | --- | --- |
@@ -34,6 +34,7 @@
 | [hyperframes-animation](../../skills/hyperframes-animation/SKILL.md) | HyperFrames motion: animation rules, scene blueprints, transitions, GSAP plus 6 runtime adapters. | Origin unresolved | Source not recorded |
 | [improve-animations](../../skills/improve-animations/SKILL.md) | Codebase motion audit, writes plans, changes nothing | Imported; modification history unverified | [github.com/emilkowalski/skills](<https://github.com/emilkowalski/skills>); revision not recorded |
 | [lottie-integration](../../skills/lottie-integration/SKILL.md) | Add or debug Lottie animations on web (Next.js), React Native, or Remotion using the right library and docs. | Local creation claim; unverified | Source not recorded |
+| [map-tooltips](../../skills/map-tooltips/SKILL.md) | Map tooltip and hover-card behavior: pointer speed, delays, placement, touch, keyboard. MapLibre, Mapbox, Leaflet, deck.gl | Local creation claim; unverified | Source not recorded |
 | [marquee-loop](../../skills/marquee-loop/SKILL.md) | Apply seamless infinite marquee loops using duplicated items. | Imported; modification history unverified | [github.com/MengTo/Skills](<https://github.com/MengTo/Skills>); revision not recorded |
 | [masked-reveal](../../skills/masked-reveal/SKILL.md) | GSAP path. Words rise through an overflow mask. | Imported; modification history unverified | [github.com/MengTo/Skills](<https://github.com/MengTo/Skills>); revision not recorded |
 | [matterjs](../../skills/matterjs/SKILL.md) | Use when implementing 2D physics interactions with Matter.js, including Engine/World setup, Render/Runner configuration, adding bodies and constraints, and scroll/interaction-friendly canvas scenes. | Imported; modification history unverified | [github.com/MengTo/Skills](<https://github.com/MengTo/Skills>); revision not recorded |

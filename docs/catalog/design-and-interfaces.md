@@ -2,7 +2,7 @@
 
 [All categories](README.md)
 
-94 bundles. One primary category per bundle; cross-disciplinary skills may also help with other tasks.
+97 bundles. One primary category per bundle; cross-disciplinary skills may also help with other tasks.
 
 | Skill | What it does | Recorded origin | Upstream / source |
 | --- | --- | --- | --- |
@@ -37,6 +37,7 @@
 | [create-design-md](../../skills/create-design-md/SKILL.md) | Create or update a DESIGN.md from an existing product repository or public website. Use when asked to document an interface's design language, reconstruct its visual system, extract design tokens and guidance from... | Imported; modification history unverified | [github.com/ibelick/ui-skills](<https://github.com/ibelick/ui-skills>); revision not recorded |
 | [daily-ui-inspiration-capture](../../skills/daily-ui-inspiration-capture/SKILL.md) | Daily dated bundle of UI inspiration from the web. | Imported; modification history unverified | [github.com/MengTo/Skills](<https://github.com/MengTo/Skills>); revision not recorded |
 | [dark-glass-clean-layout](../../skills/dark-glass-clean-layout/SKILL.md) | Frosted dark multi column shells, floating cards | Imported; modification history unverified | [github.com/MengTo/Skills](<https://github.com/MengTo/Skills>); revision not recorded |
+| [definition-review-ux](../../skills/definition-review-ux/SKILL.md) | Design the propose, review and approve flow for governed definitions | Adapted from recorded sources | Source not recorded |
 | [delight](../../skills/delight/SKILL.md) | Add personality and joy touches to a working UI | Imported; modification history unverified | [github.com/pbakaus/impeccable](<https://github.com/pbakaus/impeccable>); revision not recorded |
 | [design](../../skills/design/SKILL.md) | Brand assets: logos, identity, icons, decks. Not UI. | Imported; modification history unverified | [github.com/nextlevelbuilder/ui-ux-pro-max-skill](<https://github.com/nextlevelbuilder/ui-ux-pro-max-skill>); revision not recorded |
 | [design-first-ui-prompting](../../skills/design-first-ui-prompting/SKILL.md) | Use when you need design-first, spec-driven, skimmable prompts for UI generation. Covers prompt structure, constraints, variations, typography/spacing rules, and iteration workflow for consistent UI outputs. | Imported; modification history unverified | [github.com/MengTo/Skills](<https://github.com/MengTo/Skills>); revision not recorded |
@@ -93,6 +94,8 @@
 | [ui-audit](../../skills/ui-audit/SKILL.md) | React/Next code defects, file:line, ship verdict | Imported; modification history unverified | [github.com/mblode/agent-skills](<https://github.com/mblode/agent-skills>); revision not recorded |
 | [ui-demo](../../skills/ui-demo/SKILL.md) | Record polished UI demo videos using Playwright. Use when the user asks to create a demo, walkthrough, screen recording, or tutorial video of a web application. Produces WebM videos with visible cursor, natural... | Imported; modification history unverified | [github.com/affaan-m/ECC](<https://github.com/affaan-m/ECC>); revision not recorded |
 | [ui-design](../../skills/ui-design/SKILL.md) | Tailwind UI work: style options, dark mode, cleanup. | Imported; modification history unverified | [github.com/mblode/agent-skills](<https://github.com/mblode/agent-skills>); revision not recorded |
+| [ui-intent](../../skills/ui-intent/SKILL.md) | Frame what users need to understand or do before researching UI patterns | Local creation claim; unverified | Source not recorded |
+| [ui-research](../../skills/ui-research/SKILL.md) | Research a UI question before building - open the products, open-source components, and docs that solve it best, measure what they do (states, keyboard, motion, copy), and turn it into one recommendation with exact... | Imported; modification history unverified | [github.com/emilkowalski/skills](<https://github.com/emilkowalski/skills>); recorded revision [82d613b20ae1](https://github.com/emilkowalski/skills/commit/82d613b20ae1ef6e8c1951232d8f8edabf784f95) (unverified) |
 | [ui-slop-score](../../skills/ui-slop-score/SKILL.md) | Rates a screenshot 0 to 100 for generic AI look | Imported; modification history unverified | [github.com/uizze/uizze](<https://github.com/uizze/uizze>); revision not recorded |
 | [ui-styling](../../skills/ui-styling/SKILL.md) | Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces,... | Imported; modification history unverified | [github.com/nextlevelbuilder/ui-ux-pro-max-skill](<https://github.com/nextlevelbuilder/ui-ux-pro-max-skill>); revision not recorded |
 | [ui-ux-pro-max](../../skills/ui-ux-pro-max/SKILL.md) | Local UI/UX lookup DB: styles, palettes, fonts, icons. | Imported; modification history unverified | [github.com/nextlevelbuilder/ui-ux-pro-max-skill](<https://github.com/nextlevelbuilder/ui-ux-pro-max-skill>); revision not recorded |

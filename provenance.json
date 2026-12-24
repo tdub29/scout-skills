@@ -1,11 +1,11 @@
 {
   "reviewed": "2026-10-19",
-  "bundle_count": 824,
+  "bundle_count": 839,
   "classification_counts": {
-    "imported": 542,
-    "created_claimed_unverified": 120,
+    "imported": 543,
+    "created_claimed_unverified": 128,
     "unresolved": 48,
-    "adapted": 114
+    "adapted": 120
   },
   "records": [
     {
@@ -832,6 +832,21 @@
       "bundled_root_notices": []
     },
     {
+      "name": "be-great",
+      "classification": "adapted",
+      "source_type": "local",
+      "recorded_source": "local: be-ambitious, scout-skills MAX, and references/sources.md",
+      "book": null,
+      "source_note": "Complete local bundle with source notes where available. Local history pointer 9e012165263c7c400052027d0a30500db04dc70e.",
+      "upstream_url": null,
+      "recorded_upstream_revision": null,
+      "revision_verified": false,
+      "upstream_skill_path": null,
+      "author_frontmatter": null,
+      "license_frontmatter": null,
+      "bundled_root_notices": []
+    },
+    {
       "name": "beam-glow-states",
       "classification": "imported",
       "source_type": "github",
@@ -1540,6 +1555,21 @@
       "upstream_skill_path": "skills/carrier-relationship-management/SKILL.md",
       "author_frontmatter": null,
       "license_frontmatter": "Apache-2.0",
+      "bundled_root_notices": []
+    },
+    {
+      "name": "carry-value-after-costs",
+      "classification": "adapted",
+      "source_type": "local",
+      "recorded_source": "synthesized by scout-skills max 2026-10-20: https://doi.org/10.1016/j.jfineco.2017.11.002 https://doi.org/10.1111/jofi.12021 https://doi.org/10.3905/jpm.2017.44.1.015 https://doi.org/10.1093/rfs/hhv063 https://doi.org/10.1017/s0022109022000874 https://www.aqr.com/Insights/Datasets; independently reviewed and corrected 2026-10-22",
+      "book": null,
+      "source_note": "Local history pointer 3187986070fe68df25dc554028233ac18fa97b96. Source notes bundled where available.",
+      "upstream_url": null,
+      "recorded_upstream_revision": null,
+      "revision_verified": false,
+      "upstream_skill_path": null,
+      "author_frontmatter": null,
+      "license_frontmatter": null,
       "bundled_root_notices": []
     },
     {
@@ -2817,6 +2847,21 @@
       "bundled_root_notices": [
         "LICENSE.txt"
       ]
+    },
+    {
+      "name": "definition-review-ux",
+      "classification": "adapted",
+      "source_type": "local",
+      "recorded_source": "synthesized by scout-skills max 2026-10-20: https://design-system.service.gov.uk/components/tag/ https://design-system.service.gov.uk/patterns/check-answers/ https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews https://doi.org/10.1109/ICSE.2013.6606617; independently reviewed and corrected 2026-10-20",
+      "book": null,
+      "source_note": "Complete local bundle with source notes where available. Local history pointer 3187986070fe68df25dc554028233ac18fa97b96.",
+      "upstream_url": null,
+      "recorded_upstream_revision": null,
+      "revision_verified": false,
+      "upstream_skill_path": null,
+      "author_frontmatter": null,
+      "license_frontmatter": null,
+      "bundled_root_notices": []
     },
     {
       "name": "defuddle",
@@ -6203,6 +6248,21 @@
       "bundled_root_notices": []
     },
     {
+      "name": "label-maturity",
+      "classification": "created_claimed_unverified",
+      "source_type": "local",
+      "recorded_source": "local/self",
+      "book": null,
+      "source_note": "Complete local bundle with source notes where available. Local history pointer 3187986070fe68df25dc554028233ac18fa97b96.",
+      "upstream_url": null,
+      "recorded_upstream_revision": null,
+      "revision_verified": false,
+      "upstream_skill_path": null,
+      "author_frontmatter": null,
+      "license_frontmatter": null,
+      "bundled_root_notices": []
+    },
+    {
       "name": "landing-page",
       "classification": "imported",
       "source_type": "github",
@@ -6550,6 +6610,21 @@
       "bundled_root_notices": []
     },
     {
+      "name": "map-tooltips",
+      "classification": "created_claimed_unverified",
+      "source_type": "local",
+      "recorded_source": "local",
+      "book": null,
+      "source_note": "Anonymized the project name and removed private measurements.",
+      "upstream_url": null,
+      "recorded_upstream_revision": null,
+      "revision_verified": false,
+      "upstream_skill_path": null,
+      "author_frontmatter": null,
+      "license_frontmatter": null,
+      "bundled_root_notices": []
+    },
+    {
       "name": "maplibre-pmtiles-patterns",
       "classification": "imported",
       "source_type": "github",
@@ -6789,6 +6864,21 @@
       "upstream_skill_path": null,
       "author_frontmatter": null,
       "license_frontmatter": "MIT",
+      "bundled_root_notices": []
+    },
+    {
+      "name": "mediapipe-video-pipeline",
+      "classification": "adapted",
+      "source_type": "local",
+      "recorded_source": "synthesized by scout-skills max 2026-11-10: ai.google.dev/edge/mediapipe, github.com/google-ai-edge/mediapipe, opencv videoio",
+      "book": null,
+      "source_note": "Complete local bundle with source notes where available. Local history pointer 3187986070fe68df25dc554028233ac18fa97b96.",
+      "upstream_url": null,
+      "recorded_upstream_revision": null,
+      "revision_verified": false,
+      "upstream_skill_path": null,
+      "author_frontmatter": null,
+      "license_frontmatter": null,
       "bundled_root_notices": []
     },
     {
@@ -7494,6 +7584,21 @@
       "recorded_upstream_revision": null,
       "revision_verified": false,
       "upstream_skill_path": "skills/offers/SKILL.md",
+      "author_frontmatter": null,
+      "license_frontmatter": null,
+      "bundled_root_notices": []
+    },
+    {
+      "name": "on-beat-editing",
+      "classification": "created_claimed_unverified",
+      "source_type": "local",
+      "recorded_source": "local audio and displayed-frame editing workflow",
+      "book": null,
+      "source_note": "Complete local bundle with source notes where available. Local history pointer 8f4e093e369b6ff39a67a5baf74b92a8b23137e4.",
+      "upstream_url": null,
+      "recorded_upstream_revision": null,
+      "revision_verified": false,
+      "upstream_skill_path": null,
       "author_frontmatter": null,
       "license_frontmatter": null,
       "bundled_root_notices": []
@@ -9027,6 +9132,21 @@
       "bundled_root_notices": []
     },
     {
+      "name": "readable-bulk-ai-text",
+      "classification": "adapted",
+      "source_type": "local",
+      "recorded_source": "https://fsdatalab.github.io/blog/agent-text-at-scale/",
+      "book": null,
+      "source_note": "Adapted from the named article with attribution in references/source.md. Local history pointer 3187986070fe68df25dc554028233ac18fa97b96.",
+      "upstream_url": "https://fsdatalab.github.io/blog/agent-text-at-scale/",
+      "recorded_upstream_revision": null,
+      "revision_verified": false,
+      "upstream_skill_path": null,
+      "author_frontmatter": null,
+      "license_frontmatter": null,
+      "bundled_root_notices": []
+    },
+    {
       "name": "readme-author",
       "classification": "imported",
       "source_type": "github",
@@ -9899,6 +10019,51 @@
       "bundled_root_notices": []
     },
     {
+      "name": "second-brain-ingest",
+      "classification": "created_claimed_unverified",
+      "source_type": "local",
+      "recorded_source": "local/self",
+      "book": null,
+      "source_note": "Local history pointer 3187986070fe68df25dc554028233ac18fa97b96. Source notes bundled where available.",
+      "upstream_url": null,
+      "recorded_upstream_revision": null,
+      "revision_verified": false,
+      "upstream_skill_path": null,
+      "author_frontmatter": null,
+      "license_frontmatter": null,
+      "bundled_root_notices": []
+    },
+    {
+      "name": "second-brain-lint",
+      "classification": "created_claimed_unverified",
+      "source_type": "local",
+      "recorded_source": "local/self",
+      "book": null,
+      "source_note": "Local history pointer 3187986070fe68df25dc554028233ac18fa97b96. Source notes bundled where available.",
+      "upstream_url": null,
+      "recorded_upstream_revision": null,
+      "revision_verified": false,
+      "upstream_skill_path": null,
+      "author_frontmatter": null,
+      "license_frontmatter": null,
+      "bundled_root_notices": []
+    },
+    {
+      "name": "second-brain-query",
+      "classification": "created_claimed_unverified",
+      "source_type": "local",
+      "recorded_source": "local/self",
+      "book": null,
+      "source_note": "Local history pointer 0ec9c133352aa03c9a4a8728be4cb0ee4d83dd3e. Source notes bundled where available.",
+      "upstream_url": null,
+      "recorded_upstream_revision": null,
+      "revision_verified": false,
+      "upstream_skill_path": null,
+      "author_frontmatter": null,
+      "license_frontmatter": null,
+      "bundled_root_notices": []
+    },
+    {
       "name": "securing-serverless-functions",
       "classification": "imported",
       "source_type": "github",
@@ -10402,6 +10567,21 @@
       "book": null,
       "source_note": null,
       "upstream_url": "https://github.com/MengTo/Skills",
+      "recorded_upstream_revision": null,
+      "revision_verified": false,
+      "upstream_skill_path": null,
+      "author_frontmatter": null,
+      "license_frontmatter": null,
+      "bundled_root_notices": []
+    },
+    {
+      "name": "speech-fluency-measurement",
+      "classification": "adapted",
+      "source_type": "local",
+      "recorded_source": "synthesized by scout-skills max 2026-11-10: OpenAlex/arXiv: de Jong and Bosker 2013, de Jong and Wempe 2009, Traunmuller and Eriksson 1994, Praat manual, CrisperWhisper",
+      "book": null,
+      "source_note": "Local history pointer 3187986070fe68df25dc554028233ac18fa97b96. Source notes bundled where available.",
+      "upstream_url": null,
       "recorded_upstream_revision": null,
       "revision_verified": false,
       "upstream_skill_path": null,
@@ -11314,6 +11494,21 @@
       "bundled_root_notices": []
     },
     {
+      "name": "throttle-test",
+      "classification": "created_claimed_unverified",
+      "source_type": "local",
+      "recorded_source": "local/self",
+      "book": null,
+      "source_note": "Portable edition with bundled interaction runner adapted from workspace tooling. Interaction runner history pointer 5b0955572595c5d2e61657848778e919008de646. Browser startup uses sandboxed Playwright Chromium and a restricted environment.",
+      "upstream_url": null,
+      "recorded_upstream_revision": null,
+      "revision_verified": false,
+      "upstream_skill_path": null,
+      "author_frontmatter": null,
+      "license_frontmatter": null,
+      "bundled_root_notices": []
+    },
+    {
       "name": "tiktok-slides-style-guide",
       "classification": "created_claimed_unverified",
       "source_type": "local",
@@ -11766,6 +11961,38 @@
       "author_frontmatter": null,
       "license_frontmatter": null,
       "bundled_root_notices": []
+    },
+    {
+      "name": "ui-intent",
+      "classification": "created_claimed_unverified",
+      "source_type": "local",
+      "recorded_source": "local",
+      "book": null,
+      "source_note": "Replaced workspace paths with sibling skill discovery.",
+      "upstream_url": null,
+      "recorded_upstream_revision": null,
+      "revision_verified": false,
+      "upstream_skill_path": null,
+      "author_frontmatter": null,
+      "license_frontmatter": null,
+      "bundled_root_notices": []
+    },
+    {
+      "name": "ui-research",
+      "classification": "imported",
+      "source_type": "github",
+      "recorded_source": "emilkowalski/skills",
+      "book": null,
+      "source_note": "Complete local bundle with source notes where available.",
+      "upstream_url": "https://github.com/emilkowalski/skills",
+      "recorded_upstream_revision": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "revision_verified": false,
+      "upstream_skill_path": "skills/ui-research/SKILL.md",
+      "author_frontmatter": null,
+      "license_frontmatter": null,
+      "bundled_root_notices": [
+        "LICENSE"
+      ]
     },
     {
       "name": "ui-slop-score",

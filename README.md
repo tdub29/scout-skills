@@ -2,6 +2,16 @@
 
 Find the right local agent skill without loading the whole library into context. Scout Skills combines a Python search and ranking tool with a curated collection of reusable skill bundles for Claude Code, Codex, and Cursor.
 
+## Set up a new laptop
+
+Open a local agent session in your project and paste this prompt. It keeps the library searchable offline after the initial download.
+
+```text
+Set up https://github.com/tdub29/scout-skills in my home directory. Reuse an existing checkout if present. Read docs/GETTING_STARTED.md. Install the complete scout-skills bundle in this agent's supported skill directory and preserve existing local changes. Record the checkout location in the project instructions. Confirm offline search finds throttle-test and map-tooltips. Keep the other bundles in the checkout until needed. Use local search only.
+```
+
+For a browser performance review, use [throttle-test](skills/throttle-test/SKILL.md). For a map review, start with [ui-intent](skills/ui-intent/SKILL.md), [ui-research](skills/ui-research/SKILL.md) and [map-tooltips](skills/map-tooltips/SKILL.md).
+
 ## Search example
 
 ![Four local browser automation skills ranked by Scout Skills](docs/images/scout-search-example.jpg)

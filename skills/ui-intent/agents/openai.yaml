@@ -1,0 +1,3 @@
+interface:
+  display_name: "UI Intent"
+  short_description: "Turn a UI goal into a research brief"

@@ -2,7 +2,7 @@
 
 [All categories](README.md)
 
-45 bundles. One primary category per bundle; cross-disciplinary skills may also help with other tasks.
+46 bundles. One primary category per bundle; cross-disciplinary skills may also help with other tasks.
 
 | Skill | What it does | Recorded origin | Upstream / source |
 | --- | --- | --- | --- |
@@ -31,6 +31,7 @@
 | [image-manipulation-image-magick](../../skills/image-manipulation-image-magick/SKILL.md) | Process and manipulate images using ImageMagick. Supports resizing, format conversion, batch processing, and retrieving image metadata. Use when working with images, creating thumbnails, resizing wallpapers, or... | Imported; modification history unverified | [github.com/github/awesome-copilot](<https://github.com/github/awesome-copilot>); revision not recorded |
 | [image-to-code](../../skills/image-to-code/SKILL.md) | Elite website image-to-code skill for Codex. For visually important web tasks, it must first generate the design image(s) itself, deeply analyze them, then implement the website to match them as closely as possible.... | Imported; modification history unverified | [github.com/Leonxlnx/taste-skill](<https://github.com/Leonxlnx/taste-skill>); revision not recorded |
 | [lightcraft-photo-editing](../../skills/lightcraft-photo-editing/SKILL.md) | Develop and export RAW or JPEG photos locally with LightCraft's CLI or MCP server (exposure, white balance, crop, presets, batch export to jpg/png/tif/webp/avif/dng). Use for "edit these photos", "develop this... | Imported; modification history unverified | [github.com/storytold/lightcraft](<https://github.com/storytold/lightcraft>); revision not recorded |
+| [mediapipe-video-pipeline](../../skills/mediapipe-video-pipeline/SKILL.md) | Pitfalls building a Python + OpenCV video analysis pipeline on MediaPipe Tasks | Adapted from recorded sources | Source not recorded |
 | [net-new-video-editor](../../skills/net-new-video-editor/SKILL.md) | Turn newly recorded talking-head footage into review-ready vertical video drafts with an explicit edit plan, deterministic FFmpeg rendering, captions, hook cards, audio normalization, and visual QA. Use for original... | Imported; modification history unverified | [github.com/ericosiu/ai-marketing-skills](<https://github.com/ericosiu/ai-marketing-skills>); revision not recorded |
 | [photocraft-cli](../../skills/photocraft-cli/SKILL.md) | Layer-aware PSD/PSB editing from the terminal or MCP with PhotoCraft's headless CLI (open-source Rust Photoshop clone). Use when an image task needs real layers, masks, adjustment layers (curves, levels, vibrance),... | Imported; modification history unverified | [github.com/storytold/photocraft](<https://github.com/storytold/photocraft>); revision not recorded |
 | [pinned-comment](../../skills/pinned-comment/SKILL.md) | Write LinkedIn pinned comments AND image generation prompts in Charlie Hills' signature style. Use when Charlie or his team asks for a pinned comment, pin comment, or first comment for a LinkedIn post. ALWAYS produce... | Imported; modification history unverified | [github.com/charlie947/social-media-skills](<https://github.com/charlie947/social-media-skills>); revision not recorded |

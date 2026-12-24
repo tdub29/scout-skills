@@ -84,6 +84,7 @@ Machine-readable fields and recorded upstream revisions are in [provenance.json]
 | [backtesting-trading-strategies](skills/backtesting-trading-strategies/SKILL.md) | Unresolved origin | See source record; not resolved to a verified URL | Jeremy Longshore <jeremy@intentsolutions.io> | MIT | Not recorded |
 | [banner-design](skills/banner-design/SKILL.md) | Vendored / imported | [source](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Not recorded | MIT | Not recorded |
 | [baseline-models](skills/baseline-models/SKILL.md) | Vendored / imported | [source](https://github.com/walrusquant/sports-analytic-skills) | Not recorded | Not recorded | Not recorded |
+| [be-great](skills/be-great/SKILL.md) | Adapted / source-derived | Local bundle, see source record | Not recorded | Not recorded | Not recorded |
 | [beam-glow-states](skills/beam-glow-states/SKILL.md) | Vendored / imported | [source](https://github.com/MengTo/Skills) | Not recorded | Not recorded | Not recorded |
 | [beautiful-shadows](skills/beautiful-shadows/SKILL.md) | Vendored / imported | [source](https://github.com/MengTo/Skills) | Not recorded | Not recorded | Not recorded |
 | [behavior-design](skills/behavior-design/SKILL.md) | Adapted / source-derived | See source record; not resolved to a verified URL | Not recorded | Not recorded | Not recorded |
@@ -131,6 +132,7 @@ Machine-readable fields and recorded upstream revisions are in [provenance.json]
 | [captions-overlay](skills/captions-overlay/SKILL.md) | Vendored / imported | [source](https://github.com/heygen-com/hyperframes) | Not recorded | Not recorded | Not recorded |
 | [career-changer-translator](skills/career-changer-translator/SKILL.md) | Created locally (recorded claim, unverified) | Local creation claim | Not recorded | Not recorded | Not recorded |
 | [carrier-relationship-management](skills/carrier-relationship-management/SKILL.md) | Vendored / imported | [source](https://github.com/affaan-m/ECC) | Not recorded | Apache-2.0 | Not recorded |
+| [carry-value-after-costs](skills/carry-value-after-costs/SKILL.md) | Adapted / source-derived | Local bundle, see source record | Not recorded | Not recorded | Not recorded |
 | [causal-inference](skills/causal-inference/SKILL.md) | Vendored / imported | [source](https://github.com/Learning-Bayesian-Statistics/baygent-skills) | Not recorded | MIT | Not recorded |
 | [cavecrew](skills/cavecrew/SKILL.md) | Vendored / imported | [source](https://github.com/JuliusBrussee/caveman) | Not recorded | Not recorded | Not recorded |
 | [caveman](skills/caveman/SKILL.md) | Vendored / imported | [source](https://github.com/JuliusBrussee/caveman) | Not recorded | Not recorded | Not recorded |
@@ -215,6 +217,7 @@ Machine-readable fields and recorded upstream revisions are in [provenance.json]
 | [deck-generator](skills/deck-generator/SKILL.md) | Vendored / imported | [source](https://github.com/ericosiu/ai-marketing-skills) | Not recorded | Not recorded | Not recorded |
 | [deep-research](skills/deep-research/SKILL.md) | Vendored / imported | [source](https://github.com/coreyhaines31/makerskills) | Not recorded | Not recorded | Not recorded |
 | [define-goal](skills/define-goal/SKILL.md) | Vendored / imported | [source](https://github.com/openai/skills) | Not recorded | Not recorded | [LICENSE.txt](skills/define-goal/LICENSE.txt) |
+| [definition-review-ux](skills/definition-review-ux/SKILL.md) | Adapted / source-derived | Local bundle, see source record | Not recorded | Not recorded | Not recorded |
 | [defuddle](skills/defuddle/SKILL.md) | Created locally (recorded claim, unverified) | Local creation claim | Not recorded | Not recorded | Not recorded |
 | [delight](skills/delight/SKILL.md) | Vendored / imported | [source](https://github.com/pbakaus/impeccable) | Not recorded | Not recorded | Not recorded |
 | [deployment-patterns](skills/deployment-patterns/SKILL.md) | Vendored / imported | [source](https://github.com/affaan-m/ECC) | Not recorded | Not recorded | Not recorded |
@@ -436,6 +439,7 @@ Machine-readable fields and recorded upstream revisions are in [provenance.json]
 | [kimball-dimensional-modeling](skills/kimball-dimensional-modeling/SKILL.md) | Adapted / source-derived | See source record; not resolved to a verified URL | Not recorded | Not recorded | Not recorded |
 | [kleppmann-data-intensive-systems](skills/kleppmann-data-intensive-systems/SKILL.md) | Adapted / source-derived | See source record; not resolved to a verified URL | Not recorded | Not recorded | Not recorded |
 | [kohavi-controlled-experiments](skills/kohavi-controlled-experiments/SKILL.md) | Adapted / source-derived | See source record; not resolved to a verified URL | Not recorded | Not recorded | Not recorded |
+| [label-maturity](skills/label-maturity/SKILL.md) | Created locally (recorded claim, unverified) | Local bundle, see source record | Not recorded | Not recorded | Not recorded |
 | [landing-page](skills/landing-page/SKILL.md) | Vendored / imported | [source](https://github.com/MengTo/Skills) | Not recorded | Not recorded | Not recorded |
 | [landing-page-design](skills/landing-page-design/SKILL.md) | Vendored / imported | [source](https://github.com/elayadesign/ai-design-skills) | Not recorded | Not recorded | Not recorded |
 | [last30days](skills/last30days/SKILL.md) | Vendored / imported | [source](https://github.com/mvanhorn/last30days-skill) | mvanhorn | MIT | Not recorded |
@@ -459,6 +463,7 @@ Machine-readable fields and recorded upstream revisions are in [provenance.json]
 | [machiavelli-prince](skills/machiavelli-prince/SKILL.md) | Adapted / source-derived | See source record; not resolved to a verified URL | Not recorded | Not recorded | Not recorded |
 | [make-interfaces-feel-better](skills/make-interfaces-feel-better/SKILL.md) | Vendored / imported | [source](https://github.com/jakubkrehel/make-interfaces-feel-better) | Not recorded | Not recorded | Not recorded |
 | [maker-council](skills/maker-council/SKILL.md) | Unresolved origin | See source record; not resolved to a verified URL | Not recorded | Not recorded | Not recorded |
+| [map-tooltips](skills/map-tooltips/SKILL.md) | Created locally (recorded claim, unverified) | Local bundle, see source record | Not recorded | Not recorded | Not recorded |
 | [maplibre-pmtiles-patterns](skills/maplibre-pmtiles-patterns/SKILL.md) | Vendored / imported | [source](https://github.com/maplibre/maplibre-agent-skills) | Not recorded | Not recorded | Not recorded |
 | [maplibre-tile-sources](skills/maplibre-tile-sources/SKILL.md) | Vendored / imported | [source](https://github.com/maplibre/maplibre-agent-skills) | Not recorded | Not recorded | Not recorded |
 | [marcus-aurelius-meditations](skills/marcus-aurelius-meditations/SKILL.md) | Adapted / source-derived | See source record; not resolved to a verified URL | Not recorded | Not recorded | Not recorded |
@@ -475,6 +480,7 @@ Machine-readable fields and recorded upstream revisions are in [provenance.json]
 | [mcgilvray-data-quality-project](skills/mcgilvray-data-quality-project/SKILL.md) | Adapted / source-derived | See source record; not resolved to a verified URL | Not recorded | Not recorded | Not recorded |
 | [mcp-builder](skills/mcp-builder/SKILL.md) | Unresolved origin | See source record; not resolved to a verified URL | Not recorded | Complete terms in LICENSE.txt | [LICENSE.txt](skills/mcp-builder/LICENSE.txt) |
 | [measurement-scale-design](skills/measurement-scale-design/SKILL.md) | Created locally (recorded claim, unverified) | Local creation claim | Not recorded | MIT | Not recorded |
+| [mediapipe-video-pipeline](skills/mediapipe-video-pipeline/SKILL.md) | Adapted / source-derived | Local bundle, see source record | Not recorded | Not recorded | Not recorded |
 | [mesh-gradient-dark-blue-clean](skills/mesh-gradient-dark-blue-clean/SKILL.md) | Vendored / imported | [source](https://github.com/MengTo/Skills) | Not recorded | Not recorded | Not recorded |
 | [microsoft-teams-automation](skills/microsoft-teams-automation/SKILL.md) | Vendored / imported | [source](https://github.com/claude-office-skills/skills) | Claude Office Skills | Not recorded | Not recorded |
 | [minimalist-ui](skills/minimalist-ui/SKILL.md) | Vendored / imported | [source](https://github.com/Leonxlnx/taste-skill) | Not recorded | Not recorded | Not recorded |
@@ -522,6 +528,7 @@ Machine-readable fields and recorded upstream revisions are in [provenance.json]
 | [obsidian-markdown](skills/obsidian-markdown/SKILL.md) | Created locally (recorded claim, unverified) | Local creation claim | Not recorded | Not recorded | Not recorded |
 | [offer-comparison-analyzer](skills/offer-comparison-analyzer/SKILL.md) | Created locally (recorded claim, unverified) | Local creation claim | Not recorded | Not recorded | Not recorded |
 | [offers](skills/offers/SKILL.md) | Vendored / imported | [source](https://github.com/coreyhaines31/marketingskills) | Not recorded | Not recorded | Not recorded |
+| [on-beat-editing](skills/on-beat-editing/SKILL.md) | Created locally (recorded claim, unverified) | Local bundle, see source record | Not recorded | Not recorded | Not recorded |
 | [onboarding](skills/onboarding/SKILL.md) | Vendored / imported | [source](https://github.com/coreyhaines31/marketingskills) | Not recorded | Not recorded | Not recorded |
 | [one-person-ai-business](skills/one-person-ai-business/SKILL.md) | Adapted / source-derived | See source record; not resolved to a verified URL | Not recorded | Not recorded | Not recorded |
 | [openai-docs](skills/openai-docs/SKILL.md) | Vendored / imported | [source](https://github.com/openai/skills) | Not recorded | Not recorded | [LICENSE.txt](skills/openai-docs/LICENSE.txt) |
@@ -622,6 +629,7 @@ Machine-readable fields and recorded upstream revisions are in [provenance.json]
 | [react-performance](skills/react-performance/SKILL.md) | Vendored / imported | [source](https://github.com/affaan-m/ECC) | Not recorded | Not recorded | Not recorded |
 | [react-testing](skills/react-testing/SKILL.md) | Vendored / imported | [source](https://github.com/affaan-m/ECC) | Not recorded | Not recorded | Not recorded |
 | [read-book](skills/read-book/SKILL.md) | Vendored / imported | [source](https://github.com/coreyhaines31/makerskills) | Not recorded | Not recorded | Not recorded |
+| [readable-bulk-ai-text](skills/readable-bulk-ai-text/SKILL.md) | Adapted / source-derived | [source](https://fsdatalab.github.io/blog/agent-text-at-scale/) | Not recorded | Not recorded | Not recorded |
 | [readme-author](skills/readme-author/SKILL.md) | Vendored / imported | [source](https://github.com/paldom/github-skills) | Not recorded | MIT | Not recorded |
 | [readme-optimization](skills/readme-optimization/SKILL.md) | Vendored / imported | [source](https://github.com/samber/developer-relations-skills) | Not recorded | MIT | Not recorded |
 | [receiving-code-review](skills/receiving-code-review/SKILL.md) | Vendored / imported | [source](https://github.com/obra/superpowers) | Not recorded | Not recorded | Not recorded |
@@ -680,6 +688,9 @@ Machine-readable fields and recorded upstream revisions are in [provenance.json]
 | [scroll-scrubbed-word-reveal](skills/scroll-scrubbed-word-reveal/SKILL.md) | Vendored / imported | [source](https://github.com/MengTo/Skills) | Not recorded | Not recorded | Not recorded |
 | [scroll-world-storytelling](skills/scroll-world-storytelling/SKILL.md) | Vendored / imported | [source](https://github.com/MengTo/Skills) | Not recorded | Not recorded | Not recorded |
 | [seam-craft](skills/seam-craft/SKILL.md) | Vendored / imported | [source](https://github.com/heygen-com/hyperframes) | Not recorded | Not recorded | Not recorded |
+| [second-brain-ingest](skills/second-brain-ingest/SKILL.md) | Created locally (recorded claim, unverified) | Local bundle, see source record | Not recorded | Not recorded | Not recorded |
+| [second-brain-lint](skills/second-brain-lint/SKILL.md) | Created locally (recorded claim, unverified) | Local bundle, see source record | Not recorded | Not recorded | Not recorded |
+| [second-brain-query](skills/second-brain-query/SKILL.md) | Created locally (recorded claim, unverified) | Local bundle, see source record | Not recorded | Not recorded | Not recorded |
 | [securing-serverless-functions](skills/securing-serverless-functions/SKILL.md) | Vendored / imported | [source](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | mahipal | Apache-2.0 | [LICENSE](skills/securing-serverless-functions/LICENSE) |
 | [security-best-practices](skills/security-best-practices/SKILL.md) | Vendored / imported | [source](https://github.com/openai/skills) | Not recorded | Not recorded | [LICENSE.txt](skills/security-best-practices/LICENSE.txt) |
 | [security-ownership-map](skills/security-ownership-map/SKILL.md) | Vendored / imported | [source](https://github.com/openai/skills) | Not recorded | Not recorded | [LICENSE.txt](skills/security-ownership-map/LICENSE.txt) |
@@ -713,6 +724,7 @@ Machine-readable fields and recorded upstream revisions are in [provenance.json]
 | [social-fetch](skills/social-fetch/SKILL.md) | Vendored / imported | [source](https://github.com/coreyhaines31/makerskills) | Not recorded | Not recorded | Not recorded |
 | [social-pulse](skills/social-pulse/SKILL.md) | Created locally (recorded claim, unverified) | Local creation claim | Not recorded | Not recorded | Not recorded |
 | [solar-duotone-bold](skills/solar-duotone-bold/SKILL.md) | Vendored / imported | [source](https://github.com/MengTo/Skills) | Not recorded | Not recorded | Not recorded |
+| [speech-fluency-measurement](skills/speech-fluency-measurement/SKILL.md) | Adapted / source-derived | Local bundle, see source record | Not recorded | Not recorded | Not recorded |
 | [split-layout-technical](skills/split-layout-technical/SKILL.md) | Vendored / imported | [source](https://github.com/MengTo/Skills) | Not recorded | Not recorded | Not recorded |
 | [sports-ds-bridge](skills/sports-ds-bridge/SKILL.md) | Vendored / imported | [source](https://github.com/walrusquant/sports-analytic-skills) | Not recorded | MIT | Not recorded |
 | [sports-modeling-doctrine](skills/sports-modeling-doctrine/SKILL.md) | Vendored / imported | [source](https://github.com/walrusquant/sports-analytic-skills) | Not recorded | MIT | Not recorded |
@@ -771,6 +783,7 @@ Machine-readable fields and recorded upstream revisions are in [provenance.json]
 | [text-to-lottie](skills/text-to-lottie/SKILL.md) | Vendored / imported | [source](https://github.com/diffusionstudio/lottie) | Not recorded | Not recorded | Not recorded |
 | [theme-factory](skills/theme-factory/SKILL.md) | Vendored / imported | [source](https://github.com/anthropics/skills) | Not recorded | Complete terms in LICENSE.txt | [LICENSE.txt](skills/theme-factory/LICENSE.txt) |
 | [threejs](skills/threejs/SKILL.md) | Vendored / imported | [source](https://github.com/MengTo/Skills) | Not recorded | Not recorded | Not recorded |
+| [throttle-test](skills/throttle-test/SKILL.md) | Created locally (recorded claim, unverified) | Local bundle, see source record | Not recorded | Not recorded | Not recorded |
 | [tiktok-slides-style-guide](skills/tiktok-slides-style-guide/SKILL.md) | Created locally (recorded claim, unverified) | Local creation claim | Not recorded | Not recorded | Not recorded |
 | [time-series-sports](skills/time-series-sports/SKILL.md) | Vendored / imported | [source](https://github.com/walrusquant/sports-analytic-skills) | Not recorded | Not recorded | Not recorded |
 | [toolify](skills/toolify/SKILL.md) | Vendored / imported | [source](https://github.com/coreyhaines31/makerskills) | Not recorded | Not recorded | Not recorded |
@@ -801,6 +814,8 @@ Machine-readable fields and recorded upstream revisions are in [provenance.json]
 | [ui-audit](skills/ui-audit/SKILL.md) | Vendored / imported | [source](https://github.com/mblode/agent-skills) | Not recorded | Not recorded | Not recorded |
 | [ui-demo](skills/ui-demo/SKILL.md) | Vendored / imported | [source](https://github.com/affaan-m/ECC) | Not recorded | Not recorded | Not recorded |
 | [ui-design](skills/ui-design/SKILL.md) | Vendored / imported | [source](https://github.com/mblode/agent-skills) | Not recorded | Not recorded | Not recorded |
+| [ui-intent](skills/ui-intent/SKILL.md) | Created locally (recorded claim, unverified) | Local bundle, see source record | Not recorded | Not recorded | Not recorded |
+| [ui-research](skills/ui-research/SKILL.md) | Vendored / imported | [source](https://github.com/emilkowalski/skills) at 82d613b20ae1ef6e8c1951232d8f8edabf784f95 | Emil Kowalski (bundled copyright) | MIT | [LICENSE](skills/ui-research/LICENSE) |
 | [ui-slop-score](skills/ui-slop-score/SKILL.md) | Vendored / imported | [source](https://github.com/uizze/uizze) | Not recorded | MIT | Not recorded |
 | [ui-styling](skills/ui-styling/SKILL.md) | Vendored / imported | [source](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Not recorded | MIT | [LICENSE.txt](skills/ui-styling/LICENSE.txt) |
 | [ui-ux-pro-max](skills/ui-ux-pro-max/SKILL.md) | Vendored / imported | [source](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Not recorded | Not recorded | Not recorded |

@@ -2,7 +2,7 @@
 
 [All categories](README.md)
 
-90 bundles. One primary category per bundle; cross-disciplinary skills may also help with other tasks.
+91 bundles. One primary category per bundle; cross-disciplinary skills may also help with other tasks.
 
 | Skill | What it does | Recorded origin | Upstream / source |
 | --- | --- | --- | --- |
@@ -13,6 +13,7 @@
 | [ask-sonner](../../skills/ask-sonner/SKILL.md) | Guide to Sonner, the React toast library â€” install and wire up the Toaster, pick the right toast() call, promise and loading toasts, updating, dismissing and persisting toasts, styling, theming and icons,... | Origin unresolved | Source not recorded |
 | [aso](../../skills/aso/SKILL.md) | When the user wants to audit or optimize an App Store or Google Play listing. Also use when the user mentions 'ASO audit,' 'app store optimization,' 'optimize my app listing,' 'improve app visibility,' 'app store... | Imported; modification history unverified | [github.com/coreyhaines31/marketingskills](<https://github.com/coreyhaines31/marketingskills>); revision not recorded |
 | [attribution](../../skills/attribution/SKILL.md) | When the user wants to figure out which marketing actually drives conversions and revenue, choose or interpret an attribution model, or reconcile conflicting numbers across tools. Also use when the user mentions... | Local creation claim; unverified | Source not recorded |
+| [be-great](../../skills/be-great/SKILL.md) | Run an explicit be-great request. Find leading practitioners and their methods, load and strengthen relevant skills, then complete the task against an evidence-based quality bar. | Adapted from recorded sources | Source not recorded |
 | [behavioral-economics](../../skills/behavioral-economics/SKILL.md) | Router hub for behavioral economics and judgment-under-uncertainty frameworks from Kahneman's Thinking, Fast and Slow (System 1/2, anchoring, availability, substitution, WYSIATI, representativeness & base rates,... | Adapted from recorded sources | Daniel Kahneman, Thinking, Fast and Slow (FSG, 2011); Dan Ariely, Predictably Irrational (HarperCollins, 2008); Daniel Kahneman, Olivier Sibony & Cass R. Sunstein, Noise: A Flaw in Human Judgment (Little, Brown Spark, 2021); source URL not recorded |
 | [churn-prevention](../../skills/churn-prevention/SKILL.md) | When the user wants to reduce churn, build cancellation flows, set up save offers, recover failed payments, or implement retention strategies. Also use when the user mentions 'churn,' 'cancel flow,' 'offboarding,'... | Imported; modification history unverified | [github.com/coreyhaines31/marketingskills](<https://github.com/coreyhaines31/marketingskills>); revision not recorded |
 | [co-marketing](../../skills/co-marketing/SKILL.md) | Find partners for joint campaigns and cross-promo | Imported; modification history unverified | [github.com/coreyhaines31/marketingskills](<https://github.com/coreyhaines31/marketingskills>); revision not recorded |

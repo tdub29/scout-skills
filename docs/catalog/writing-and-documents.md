@@ -2,7 +2,7 @@
 
 [All categories](README.md)
 
-35 bundles. One primary category per bundle; cross-disciplinary skills may also help with other tasks.
+36 bundles. One primary category per bundle; cross-disciplinary skills may also help with other tasks.
 
 | Skill | What it does | Recorded origin | Upstream / source |
 | --- | --- | --- | --- |
@@ -30,6 +30,7 @@
 | [prose-editing](../../skills/prose-editing/SKILL.md) | Apply Zinsser, Clark, Williams/Bizup, and Pinker prose-editing frameworks for wordiness, clutter, clarity, voice, unity, leads/endings, abstraction, nut graf, sentence rhythm, verb strength, characters/actions,... | Adapted from recorded sources | William Zinsser - On Writing Well; Roy Peter Clark - Writing Tools; Joseph M. Williams and Joseph Bizup - Style: Lessons in Clarity and Grace; Steven Pinker - The Sense of Style; source URL not recorded |
 | [quote-post](../../skills/quote-post/SKILL.md) | Two-step workflow for creating quote posts on LinkedIn. Claude generates viral motivational quotes to accompany a caption, then produces a Gemini prompt that recreates a reference image with the chosen quote baked... | Imported; modification history unverified | [github.com/charlie947/social-media-skills](<https://github.com/charlie947/social-media-skills>); revision not recorded |
 | [read-book](../../skills/read-book/SKILL.md) | When you want to read and extract structured notes from a book â€” PDF, EPUB, MOBI, markdown, .txt, pasted text, or URL to a public-domain work. Reads in chunks (by chapter when a TOC exists, by 50-page blocks... | Imported; modification history unverified | [github.com/coreyhaines31/makerskills](<https://github.com/coreyhaines31/makerskills>); revision not recorded |
+| [readable-bulk-ai-text](../../skills/readable-bulk-ai-text/SKILL.md) | Make many AI-written items skimmable: titles, labels, cards, summaries, feeds | Adapted from recorded sources | [fsdatalab.github.io/blog/agent-text-at-scale](<https://fsdatalab.github.io/blog/agent-text-at-scale/>); revision not recorded |
 | [readme-author](../../skills/readme-author/SKILL.md) | Writes, restructures, or syncs a professional GitHub project README - front-loaded value prop, minimal badges, copy-pasteable quick start, scannable structure for a library, CLI, or web app. Use when the user asks to... | Imported; modification history unverified | [github.com/paldom/github-skills](<https://github.com/paldom/github-skills>); revision not recorded |
 | [readme-optimization](../../skills/readme-optimization/SKILL.md) | Audits and rewrites a repository README so a developer who has never seen the project can tell what it is, why it beats the alternative, and run the first command inside a minute - every claim and the documented... | Imported; modification history unverified | [github.com/samber/developer-relations-skills](<https://github.com/samber/developer-relations-skills>); revision not recorded |
 | [slide-deck](../../skills/slide-deck/SKILL.md) | When you want to draft, update, convert, or export a slide deck for a React/Next.js slide system (${SLIDE_DECK_REPO:-$HOME/code/your-slide-deck-site}/src/app/slides/). Writes TypeScript Slide[] arrays using your... | Imported; modification history unverified | [github.com/coreyhaines31/makerskills](<https://github.com/coreyhaines31/makerskills>); revision not recorded |

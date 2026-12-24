@@ -2,7 +2,7 @@
 
 [All categories](README.md)
 
-12 bundles. One primary category per bundle; cross-disciplinary skills may also help with other tasks.
+15 bundles. One primary category per bundle; cross-disciplinary skills may also help with other tasks.
 
 | Skill | What it does | Recorded origin | Upstream / source |
 | --- | --- | --- | --- |
@@ -18,5 +18,8 @@
 | [obsidian-bases](../../skills/obsidian-bases/SKILL.md) | Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base files, creating database-like views of notes, or when the user mentions Bases, table views, card... | Local creation claim; unverified | Source not recorded |
 | [obsidian-markdown](../../skills/obsidian-markdown/SKILL.md) | Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in Obsidian, or when the user mentions wikilinks, callouts,... | Local creation claim; unverified | Source not recorded |
 | [personal-strategic-signal-intelligence](../../skills/personal-strategic-signal-intelligence/SKILL.md) | Your own notes and bookmarks into decision signals. | Imported; modification history unverified | [github.com/ericosiu/ai-marketing-skills](<https://github.com/ericosiu/ai-marketing-skills>); revision not recorded |
+| [second-brain-ingest](../../skills/second-brain-ingest/SKILL.md) | Process raw source documents into wiki pages | Local creation claim; unverified | Source not recorded |
+| [second-brain-lint](../../skills/second-brain-lint/SKILL.md) | Health-check the wiki for contradictions, orphan pages, stale claims | Local creation claim; unverified | Source not recorded |
+| [second-brain-query](../../skills/second-brain-query/SKILL.md) | Ask your second brain wiki what you know | Local creation claim; unverified | Source not recorded |
 
 Origin labels preserve the recorded classifications. A local creation claim is unverified; an import is not certified as an unchanged upstream copy. Revisions are recorded pointers, not independently verified baselines. See [provenance](../../PROVENANCE.md), [source records](../../provenance.json), [third-party notices](../../THIRD_PARTY_NOTICES.md), and [updating skills](../UPDATING.md).

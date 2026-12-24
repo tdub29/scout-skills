@@ -13,3 +13,7 @@ Existing bundled LICENSE, COPYING, NOTICE, AUTHORS and COPYRIGHT files are retai
 `skills/ponytail/LICENSE` and `skills/ponytail-review/LICENSE` preserve the MIT notice from DietrichGebert/ponytail, including Copyright (c) 2026 DietrichGebert. The original upstream text is retained without replacing its copyright with the repository maintainer's name.
 
 For an attribution correction, provide the skill path, upstream source and applicable notice in a repository issue. New imports should record their upstream source, revision, authors, license and local changes before publication.
+
+## UI Research
+
+The [ui-research bundle](skills/ui-research/SKILL.md) is from [Emil Kowalski](https://github.com/emilkowalski/skills). Copyright (c) 2026 Emil Kowalski. See the [bundled MIT license](skills/ui-research/LICENSE). The workspace recorded revision 82d613b20ae1ef6e8c1951232d8f8edabf784f95.
