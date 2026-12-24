@@ -4,8 +4,6 @@ General web pages, RSS.
 
 ## General web pages (Jina Reader)
 
-> **LOCAL OVERRIDE:** Jina works for ordinary pages here but returns 403 for x.com and reddit.com. For those use the X and Reddit routes in `references/social.md`.
-
 ```bash
 # Read the content of any web page
 curl -s "https://r.jina.ai/URL"

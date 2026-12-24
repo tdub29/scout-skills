@@ -1,6 +1,6 @@
 ---
 name: trackman-model-scoring
-description: "Score baseball pitches using TrackMan data and model outputs"
+description: "Maintain TrackMan model scoring and season aggregation for baseball"
 ---
 
 # TrackMan model scoring
