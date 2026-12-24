@@ -1,6 +1,6 @@
 ---
 name: williams-tdw-tdm-seasonality
-description: "Judge whether TODAY is a historically favorable day to take a trade in a given"
+description: "Assess trading day of week and month seasonality for trade timing"
 ---
 
 # Williams TDW/TDM Seasonality Filter

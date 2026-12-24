@@ -1,6 +1,6 @@
 ---
 name: natenberg-volatility-forecast
-description: "Builds a volatility forecast for a specific option horizon and converts it"
+description: "Forecast volatility for an option horizon and compare it with implied volatility"
 ---
 
 # Natenberg Volatility Forecast

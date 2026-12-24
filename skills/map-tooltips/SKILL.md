@@ -1,6 +1,6 @@
 ---
 name: map-tooltips
-description: "Map tooltip and hover-card behavior: pointer speed, delays, placement, touch, keyboard. MapLibre, Mapbox, Leaflet, deck.gl"
+description: "Design map tooltips and hover cards for pointer, touch and keyboard use"
 ---
 
 # Map tooltips

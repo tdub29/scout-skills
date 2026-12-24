@@ -1,6 +1,6 @@
 ---
 name: finishing-a-development-branch
-description: "Implementation is complete, all tests pass, and you need to decide how"
+description: "Choose how to integrate, publish or preserve completed development work"
 ---
 
 # Finishing a Development Branch

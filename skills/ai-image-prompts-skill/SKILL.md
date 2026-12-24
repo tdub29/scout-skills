@@ -1,6 +1,6 @@
 ---
 name: ai-image-prompts-skill
-description: "Recommend curated prompts from a 10,000+ real-world image generation prompt"
+description: "Find curated prompts from a collection of 10,000+ real-world image prompts"
 platforms:
   - openclaw
   - claude-code

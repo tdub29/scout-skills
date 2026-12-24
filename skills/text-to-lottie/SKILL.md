@@ -1,6 +1,6 @@
 ---
 name: text-to-lottie
-description: "Create, edit, or fix Lottie/Bodymovin JSON animations for the local Skia"
+description: "Convert text into Lottie animations for Skia rendering"
 ---
 
 # Text To Lottie

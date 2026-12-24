@@ -1,6 +1,6 @@
 ---
 name: build-awwwards-quality-sites
-description: "Art-direct and implement distinctive, motion-rich marketing, editorial"
+description: "Build polished marketing and editorial websites with custom interactions"
 ---
 
 # Build Awwwards-Quality Sites

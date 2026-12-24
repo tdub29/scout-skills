@@ -1,6 +1,6 @@
 ---
 name: lead-magnets
-description: "Plan or improve a lead magnet, or asks what to give away for emails or how"
+description: "Plan or improve a lead magnet and choose what to offer for email signups"
 metadata:
   version: 2.0.0
 ---

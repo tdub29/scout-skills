@@ -1,6 +1,6 @@
 ---
 name: animate
-description: "Build an animation from scratch, making the decisions in the order that"
+description: "Plan and build an animation from scratch, from motion choices to implementation"
 ---
 
 # Building Animations

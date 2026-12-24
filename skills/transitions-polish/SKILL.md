@@ -1,6 +1,6 @@
 ---
 name: transitions-polish
-description: "Polish and refine existing motion against the transitions.dev motion-token"
+description: "Refine motion tokens and UI transitions using transitions.dev"
 ---
 
 # Transitions Polish

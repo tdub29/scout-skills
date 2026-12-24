@@ -1,6 +1,6 @@
 ---
 name: hamming-important-problems
-description: "\"work on important problems\" framework to judge what a person or team should"
+description: "Identify important problems and prioritize work using Hamming’s framework"
 ---
 
 # Hamming: Work on Important Problems

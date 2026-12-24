@@ -1,6 +1,6 @@
 ---
 name: ai-ugc-realism
-description: "Generating AI UGC-style ad creative (AI actors, talking-head testimonials"
+description: "Create realistic AI UGC ads with actors and talking-head testimonials"
 metadata:
   version: 1.0.0
 ---

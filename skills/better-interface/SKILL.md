@@ -1,6 +1,6 @@
 ---
 name: better-interface
-description: "Umbrella router that runs the whole better- family (accessibility, layout"
+description: "Route interface work across accessibility, layout, typography and color"
 ---
 
 # Review the interface as one system

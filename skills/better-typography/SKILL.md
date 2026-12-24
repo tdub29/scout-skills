@@ -1,6 +1,6 @@
 ---
 name: better-typography
-description: "Web typography from choosing fonts to spacing, wrapping and accessibility"
+description: "Improve web typography, spacing and accessibility"
 ---
 
 # Great typography

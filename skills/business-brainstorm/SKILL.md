@@ -1,6 +1,6 @@
 ---
 name: business-brainstorm
-description: "Pressure-test a potential new business, product, or side project against"
+description: "Evaluate a business idea or side project against practical constraints"
 metadata:
   version: 0.2.0
 ---

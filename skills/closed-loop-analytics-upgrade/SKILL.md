@@ -1,6 +1,6 @@
 ---
 name: closed-loop-analytics-upgrade
-description: "Upgrade marketing, content, SEO/AEO/GEO, and revenue skills so changes are"
+description: "Connect marketing, SEO and revenue changes to measurable outcomes"
 ---
 
 # Closed-Loop Analytics Upgrade

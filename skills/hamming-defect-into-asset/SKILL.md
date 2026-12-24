@@ -1,6 +1,6 @@
 ---
 name: hamming-defect-into-asset
-description: "A resource limitation, bad tool, missing headcount, or organizational flaw is"
+description: "Turn a resource constraint, bad tool or organizational flaw into an advantage"
 ---
 
 # Hamming: Turn a Defect into an Asset

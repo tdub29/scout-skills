@@ -1,6 +1,6 @@
 ---
 name: algorithmic-art
-description: "Creating algorithmic art using p5.js with seeded randomness and interactive"
+description: "Create algorithmic art with p5.js, seeded randomness and interactive controls"
 license: Complete terms in LICENSE.txt
 ---
 

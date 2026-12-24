@@ -1,6 +1,6 @@
 ---
 name: intended-vs-implemented
-description: "The method for finding the gap between what a system is supposed to do"
+description: "Compare intended behavior with the implementation and identify gaps"
 ---
 
 # Intended vs. Implemented: Auditing the Gap

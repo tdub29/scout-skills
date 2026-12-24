@@ -1,6 +1,6 @@
 ---
 name: animate-expo
-description: "Build animations in React Native and Expo, making the decisions in the order"
+description: "Plan and build animations in React Native and Expo"
 ---
 
 # Building Animations in Expo

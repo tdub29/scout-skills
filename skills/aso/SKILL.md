@@ -1,6 +1,6 @@
 ---
 name: aso
-description: "Audit or optimize an App Store or Google Play listing, or asks which title"
+description: "Optimize App Store or Google Play listings, titles and metadata"
 metadata:
   version: 2.0.1
 ---

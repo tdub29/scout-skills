@@ -1,6 +1,6 @@
 ---
 name: benchmark
-description: "Measure performance baselines and detect regressions across browser Core Web"
+description: "Measure performance baselines and browser Core Web Vitals regressions"
 license: MIT
 metadata:
   origin: ECC

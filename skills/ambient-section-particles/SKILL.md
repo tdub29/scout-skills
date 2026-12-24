@@ -1,6 +1,6 @@
 ---
 name: ambient-section-particles
-description: "Add a restrained particle atmosphere inside one section with configurable"
+description: "Add configurable particle effects to a single section"
 ---
 
 # Ambient Section Particles

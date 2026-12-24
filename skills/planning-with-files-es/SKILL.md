@@ -1,6 +1,6 @@
 ---
 name: planning-with-files-es
-description: "Sistema de planificación basado en archivos estilo Manus para organizar y"
+description: "Organizar y documentar proyectos con archivos de planificacion estilo Manus"
 user-invocable: true
 allowed-tools: "Read Write Edit Bash Glob Grep"
 hooks:

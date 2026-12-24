@@ -1,6 +1,6 @@
 ---
 name: azure-data-factory-by-example
-description: "Azure Data Factory by Example implementation playbook to design, build"
+description: "Design and build Azure Data Factory pipelines using worked examples"
 ---
 
 # Azure Data Factory by Example

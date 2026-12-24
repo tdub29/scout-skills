@@ -1,6 +1,6 @@
 ---
 name: tufte-data-ink-ratio
-description: "Data-Ink Ratio principle. â€” the proportion of a graphic's ink devoted"
+description: "Assess how much of a graphic’s ink represents data"
 ---
 
 # Tufte: Data-Ink Ratio

@@ -1,6 +1,6 @@
 ---
 name: tailwindcss
-description: "Designing/implementing UI with Tailwind CSS (layout, typography, responsive"
+description: "Style web interfaces with Tailwind CSS, typography and responsive layouts"
 ---
 
 # Tailwind CSS â€” Utility-first Styling Skill

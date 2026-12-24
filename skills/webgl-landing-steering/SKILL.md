@@ -1,6 +1,6 @@
 ---
 name: webgl-landing-steering
-description: "Creating or refining WebGL-heavy landing pages and you need to steer toward"
+description: "Choose WebGL effects and interactions for a landing page"
 ---
 
 # WebGL Landing Steering Skill

@@ -1,6 +1,6 @@
 ---
 name: web-technique-to-skill
-description: "Turn a visual or interaction technique you already built into a reusable"
+description: "Package a web technique as a reusable skill"
 ---
 
 # Web Technique to Skill

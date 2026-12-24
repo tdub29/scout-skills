@@ -6,7 +6,7 @@
 
 | Skill | What it does | Recorded origin | Upstream / source |
 | --- | --- | --- | --- |
-| [algorithmic-art](../../skills/algorithmic-art/SKILL.md) | Creating algorithmic art using p5.js with seeded randomness and interactive | Imported; modification history unverified | [github.com/anthropics/skills](<https://github.com/anthropics/skills>); revision not recorded |
+| [algorithmic-art](../../skills/algorithmic-art/SKILL.md) | Create algorithmic art with p5.js, seeded randomness and interactive controls | Imported; modification history unverified | [github.com/anthropics/skills](<https://github.com/anthropics/skills>); revision not recorded |
 | [aura-asset-images](../../skills/aura-asset-images/SKILL.md) | Free stock background photos from Aura Assets (aura.build/assets) for sites | Imported; modification history unverified | [github.com/MengTo/Skills](<https://github.com/MengTo/Skills>); revision not recorded |
 | [bertin-image-vs-figuration](../../skills/bertin-image-vs-figuration/SKILL.md) | Image / Figuration / Efficiency framework | Local creation claim; unverified | Source not recorded |
 | [captions-overlay](../../skills/captions-overlay/SKILL.md) | Overlay doctrine for the embedded-captions workflow | Imported; modification history unverified | [github.com/heygen-com/hyperframes](<https://github.com/heygen-com/hyperframes>); revision not recorded |
@@ -37,7 +37,7 @@
 | [short-form-pipeline](../../skills/short-form-pipeline/SKILL.md) | YouTube to vertical captioned TikTok/Reels clips | Imported; modification history unverified | [github.com/ericosiu/ai-marketing-skills](<https://github.com/ericosiu/ai-marketing-skills>); revision not recorded |
 | [show-and-tell-video-slate](../../skills/show-and-tell-video-slate/SKILL.md) | Turn authorized current builds, workflows, dashboards, analytics | Imported; modification history unverified | [github.com/ericosiu/ai-marketing-skills](<https://github.com/ericosiu/ai-marketing-skills>); revision not recorded |
 | [stable-diffusion-image-generation](../../skills/stable-diffusion-image-generation/SKILL.md) | Local Stable Diffusion via HuggingFace Diffusers | Local creation claim; unverified | Source not recorded |
-| [transcribe](../../skills/transcribe/SKILL.md) | Transcribe audio files to text with optional diarization and known-speaker | Imported; modification history unverified | [github.com/openai/skills](<https://github.com/openai/skills>); revision not recorded |
+| [transcribe](../../skills/transcribe/SKILL.md) | Transcribe speech, identify speakers and align known voices | Imported; modification history unverified | [github.com/openai/skills](<https://github.com/openai/skills>); revision not recorded |
 | [trend-hijacking](../../skills/trend-hijacking/SKILL.md) | Grow a product with short-form video by plugging it into entertainment trends | Local creation claim; unverified | Source not recorded |
 | [unsplash-asset-images](../../skills/unsplash-asset-images/SKILL.md) | Pick high-quality Unsplash images for product/design assets (avatars | Imported; modification history unverified | [github.com/MengTo/Skills](<https://github.com/MengTo/Skills>); revision not recorded |
 | [vectorcraft-mcp](../../skills/vectorcraft-mcp/SKILL.md) | Drive the VectorCraft vector editor (open-source Rust Illustrator clone) | Imported; modification history unverified | [github.com/storytold/vectorcraft](<https://github.com/storytold/vectorcraft>); revision not recorded |

@@ -1,6 +1,6 @@
 ---
 name: animation-vocabulary
-description: "Reverse-lookup glossary that turns a vague description of a web animation"
+description: "Identify web animation techniques from a plain-language description"
 ---
 
 # Animation Vocabulary

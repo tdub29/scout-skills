@@ -1,6 +1,6 @@
 ---
 name: ui-styling
-description: "Create beautiful, accessible user interfaces with shadcn/ui components (built"
+description: "Style interfaces with shadcn/ui components and Tailwind CSS"
 argument-hint: "[component or layout]"
 license: MIT
 metadata:

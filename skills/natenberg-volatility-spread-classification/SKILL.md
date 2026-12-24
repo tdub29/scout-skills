@@ -1,6 +1,6 @@
 ---
 name: natenberg-volatility-spread-classification
-description: "Classifies any approximately delta neutral option structure into Natenberg's"
+description: "Classify delta-neutral option structures by their volatility exposure"
 ---
 
 # Natenberg Volatility Spread Classification

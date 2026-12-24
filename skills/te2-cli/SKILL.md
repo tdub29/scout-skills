@@ -1,7 +1,7 @@
 ---
 name: te2-cli
 version: 26.20
-description: "CLI syntax reference for Tabular Editor 2 (TabularEditor.exe); deployment"
+description: "Use Tabular Editor 2 CLI syntax for deployment, scripting and validation"
 ---
 
 # Tabular Editor 2 CLI

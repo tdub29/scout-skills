@@ -1,6 +1,6 @@
 ---
 name: natenberg-break-even-volatility
-description: "Picks which of several profitable-looking spreads to actually trade and how"
+description: "Compare option spreads using break-even volatility and trade selection"
 ---
 
 # Natenberg Break-Even Volatility

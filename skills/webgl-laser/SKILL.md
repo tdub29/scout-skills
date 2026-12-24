@@ -1,6 +1,6 @@
 ---
 name: webgl-laser
-description: "Create a fixed full-screen WebGL laser background effect with a thin white-hot"
+description: "Create thin, bright laser effects in WebGL"
 ---
 
 # WebGL Laser

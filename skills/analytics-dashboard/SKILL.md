@@ -1,6 +1,6 @@
 ---
 name: analytics-dashboard
-description: "Turn a LinkedIn Analytics export into an interactive dark-themed React"
+description: "Build a dark-themed React analytics dashboard"
 ---
 
 # Analytics Dashboard

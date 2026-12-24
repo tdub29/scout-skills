@@ -1,6 +1,6 @@
 ---
 name: onboarding
-description: "Better onboarding and activation, or asks why new users don't stick or what"
+description: "Improve activation and identify why new users stop during onboarding"
 metadata:
   version: 2.0.0
 ---

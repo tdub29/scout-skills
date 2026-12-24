@@ -1,6 +1,6 @@
 ---
 name: baseline-models
-description: "Design and evaluate simple sports prediction baselines before accepting more"
+description: "Evaluate sports prediction baselines before adopting complex models"
 metadata:
   version: "0.12.0"
 ---

@@ -1,6 +1,6 @@
 ---
 name: expert-panel
-description: "Score, evaluate, and iteratively improve any content or strategy using"
+description: "Evaluate and iteratively improve content or strategy with an expert panel"
 ---
 
 

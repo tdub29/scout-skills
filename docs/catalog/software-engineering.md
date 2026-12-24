@@ -2,12 +2,12 @@
 
 [All categories](README.md)
 
-83 bundles. One primary category per bundle; cross-disciplinary skills may also help with other tasks.
+82 bundles. One primary category per bundle; cross-disciplinary skills may also help with other tasks.
 
 | Skill | What it does | Recorded origin | Upstream / source |
 | --- | --- | --- | --- |
 | [ab-testing](../../skills/ab-testing/SKILL.md) | Plan, run, or read A/B tests, or asks a judgement call on one | Imported; modification history unverified | [github.com/coreyhaines31/marketingskills](<https://github.com/coreyhaines31/marketingskills>); revision not recorded |
-| [animate-expo](../../skills/animate-expo/SKILL.md) | Build animations in React Native and Expo, making the decisions in the order | Origin unresolved | Source not recorded |
+| [animate-expo](../../skills/animate-expo/SKILL.md) | Plan and build animations in React Native and Expo | Origin unresolved | Source not recorded |
 | [api-design](../../skills/api-design/SKILL.md) | REST API design patterns including resource naming, status codes, pagination | Imported; modification history unverified | [github.com/affaan-m/ECC](<https://github.com/affaan-m/ECC>); revision not recorded |
 | [app-verification](../../skills/app-verification/SKILL.md) | Drive the real app headlessly to prove a UI fix | Local creation claim; unverified | Source not recorded |
 | [ask-sonner](../../skills/ask-sonner/SKILL.md) | Guide to Sonner, the React toast library - install and wire up the Toaster | Origin unresolved | Source not recorded |
@@ -30,7 +30,6 @@
 | [expo-react-native-typescript](../../skills/expo-react-native-typescript/SKILL.md) | Expert in Expo React Native TypeScript mobile development with best practices | Origin unresolved | Source not recorded |
 | [expo-tailwind-setup](../../skills/expo-tailwind-setup/SKILL.md) | Framework (OSS). Set up Tailwind CSS v4 in Expo with react-native-css | Imported; modification history unverified | [github.com/expo/skills](<https://github.com/expo/skills>); revision not recorded |
 | [expo-ui](../../skills/expo-ui/SKILL.md) | @expo/ui package. Real SwiftUI and Compose from React. | Imported; modification history unverified | [github.com/expo/skills](<https://github.com/expo/skills>); revision not recorded |
-| [finishing-a-development-branch](../../skills/finishing-a-development-branch/SKILL.md) | Implementation is complete, all tests pass, and you need to decide how | Imported; modification history unverified | [github.com/obra/superpowers](<https://github.com/obra/superpowers>); revision not recorded |
 | [firebase-migration](../../skills/firebase-migration/SKILL.md) | Guide for migrating from Prisma/NextAuth to Firebase | Local creation claim; unverified | Source not recorded |
 | [flux-best-practices](../../skills/flux-best-practices/SKILL.md) | Prompting FLUX image models, T2I, I2I, typography | Local creation claim; unverified | Source not recorded |
 | [gh-address-comments](../../skills/gh-address-comments/SKILL.md) | Help address review/issue comments on the open GitHub PR for the current | Imported; modification history unverified | [github.com/openai/skills](<https://github.com/openai/skills>); revision not recorded |
@@ -42,12 +41,12 @@
 | [implementing-jwt-signing-and-verification](../../skills/implementing-jwt-signing-and-verification/SKILL.md) | Write JWT HMAC signing and verify code, RFC 7519 | Imported; modification history unverified | [github.com/mukul975/Anthropic-Cybersecurity-Skills](<https://github.com/mukul975/Anthropic-Cybersecurity-Skills>); revision not recorded |
 | [implementing-secret-scanning-with-gitleaks](../../skills/implementing-secret-scanning-with-gitleaks/SKILL.md) | Implementing Gitleaks for detecting and preventing hardcoded secrets in git | Imported; modification history unverified | [github.com/mukul975/Anthropic-Cybersecurity-Skills](<https://github.com/mukul975/Anthropic-Cybersecurity-Skills>); revision not recorded |
 | [improve](../../skills/improve/SKILL.md) | Read-only code audit. Writes plans, edits nothing | Imported; modification history unverified | [github.com/shadcn/improve](<https://github.com/shadcn/improve>); revision not recorded |
-| [intended-vs-implemented](../../skills/intended-vs-implemented/SKILL.md) | The method for finding the gap between what a system is supposed to do | Imported; modification history unverified | [github.com/phuryn/pm-skills](<https://github.com/phuryn/pm-skills>); recorded revision [18468a95b427](https://github.com/phuryn/pm-skills/commit/18468a95b427e70e258b51389796367c6f684e7d) (unverified) |
+| [intended-vs-implemented](../../skills/intended-vs-implemented/SKILL.md) | Compare intended behavior with the implementation and identify gaps | Imported; modification history unverified | [github.com/phuryn/pm-skills](<https://github.com/phuryn/pm-skills>); recorded revision [18468a95b427](https://github.com/phuryn/pm-skills/commit/18468a95b427e70e258b51389796367c6f684e7d) (unverified) |
 | [katz-system-significance-test](../../skills/katz-system-significance-test/SKILL.md) | Is a backtest edge real or data mining. t-test | Adapted from recorded sources | Donald Katz and Robert McCormick - The Encyclopedia of Trading Strategies (2000, McGraw-Hill); source URL not recorded |
 | [mobile-native](../../skills/mobile-native/SKILL.md) | Make a web app feel native on a phone | Origin unresolved | Source not recorded |
 | [obsidian-cli](../../skills/obsidian-cli/SKILL.md) | Interact with Obsidian vaults using the Obsidian CLI to read, create, search | Local creation claim; unverified | Source not recorded |
 | [on-beat-editing](../../skills/on-beat-editing/SKILL.md) | Sync cuts, type changes, panel reveals, and actions to audible accents in an edited music track. Diagnose edits that feel off-beat and verify rendered picture against the actual mix. | Local creation claim; unverified | Source not recorded |
-| [opensource-pipeline](../../skills/opensource-pipeline/SKILL.md) | Open-source pipeline: fork, sanitize, and package private projects for safe | Imported; modification history unverified | [github.com/affaan-m/ECC](<https://github.com/affaan-m/ECC>); revision not recorded |
+| [opensource-pipeline](../../skills/opensource-pipeline/SKILL.md) | Fork, sanitize and package private projects for public release | Imported; modification history unverified | [github.com/affaan-m/ECC](<https://github.com/affaan-m/ECC>); revision not recorded |
 | [performance-profiling](../../skills/performance-profiling/SKILL.md) | Guide performance profiling for Apple platform apps with Instruments | Imported; modification history unverified | [github.com/MengTo/Skills](<https://github.com/MengTo/Skills>); revision not recorded |
 | [performing-api-rate-limiting-bypass](../../skills/performing-api-rate-limiting-bypass/SKILL.md) | Tests API rate limiting implementations for bypass vulnerabilities | Imported; modification history unverified | [github.com/mukul975/Anthropic-Cybersecurity-Skills](<https://github.com/mukul975/Anthropic-Cybersecurity-Skills>); revision not recorded |
 | [python-patterns](../../skills/python-patterns/SKILL.md) | Pythonic idioms, PEP 8 standards, type hints, and best practices for building | Imported; modification history unverified | [github.com/affaan-m/ECC](<https://github.com/affaan-m/ECC>); revision not recorded |
@@ -73,7 +72,7 @@
 | [supabase](../../skills/supabase/SKILL.md) | Doing ANY task involving Supabase | Local creation claim; unverified | Source not recorded |
 | [supabase-postgres-best-practices](../../skills/supabase-postgres-best-practices/SKILL.md) | Postgres query and schema tuning on Supabase | Local creation claim; unverified | Source not recorded |
 | [systematic-debugging](../../skills/systematic-debugging/SKILL.md) | Encountering any bug, test failure, or unexpected behavior | Imported; modification history unverified | [github.com/obra/superpowers](<https://github.com/obra/superpowers>); revision not recorded |
-| [te2-cli](../../skills/te2-cli/SKILL.md) | CLI syntax reference for Tabular Editor 2 (TabularEditor.exe); deployment | Local creation claim; unverified | Source not recorded |
+| [te2-cli](../../skills/te2-cli/SKILL.md) | Use Tabular Editor 2 CLI syntax for deployment, scripting and validation | Local creation claim; unverified | Source not recorded |
 | [test-audit](../../skills/test-audit/SKILL.md) | Gate new tests; prune low-value or duplicate tests | Imported; modification history unverified | [github.com/openclaw/openclaw](<https://github.com/openclaw/openclaw>); revision not recorded |
 | [test-driven-development](../../skills/test-driven-development/SKILL.md) | Implementing any feature or bugfix, before writing implementation code | Imported; modification history unverified | [github.com/obra/superpowers](<https://github.com/obra/superpowers>); revision not recorded |
 | [testing-api-authentication-weaknesses](../../skills/testing-api-authentication-weaknesses/SKILL.md) | Tests API authentication mechanisms for weaknesses including broken token | Imported; modification history unverified | [github.com/mukul975/Anthropic-Cybersecurity-Skills](<https://github.com/mukul975/Anthropic-Cybersecurity-Skills>); revision not recorded |

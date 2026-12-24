@@ -2,16 +2,16 @@
 
 [All categories](README.md)
 
-65 bundles. One primary category per bundle; cross-disciplinary skills may also help with other tasks.
+66 bundles. One primary category per bundle; cross-disciplinary skills may also help with other tasks.
 
 | Skill | What it does | Recorded origin | Upstream / source |
 | --- | --- | --- | --- |
 | [analytics](../../skills/analytics/SKILL.md) | Set up or audit analytics, or asks whether a metric or number is calculated | Imported; modification history unverified | [github.com/coreyhaines31/marketingskills](<https://github.com/coreyhaines31/marketingskills>); revision not recorded |
-| [analytics-dashboard](../../skills/analytics-dashboard/SKILL.md) | Turn a LinkedIn Analytics export into an interactive dark-themed React | Imported; modification history unverified | [github.com/charlie947/social-media-skills](<https://github.com/charlie947/social-media-skills>); revision not recorded |
+| [analytics-dashboard](../../skills/analytics-dashboard/SKILL.md) | Build a dark-themed React analytics dashboard | Imported; modification history unverified | [github.com/charlie947/social-media-skills](<https://github.com/charlie947/social-media-skills>); revision not recorded |
 | [analyze](../../skills/analyze/SKILL.md) | Answer a data question with SQL over a warehouse | Local creation claim; unverified | Source not recorded |
 | [anti-slop-analytics](../../skills/anti-slop-analytics/SKILL.md) | Review sports figures, tables, notebooks, and reports for chartjunk | Imported; modification history unverified | [github.com/walrusquant/sports-analytic-skills](<https://github.com/walrusquant/sports-analytic-skills>); recorded revision [0f90d2463b7d](https://github.com/walrusquant/sports-analytic-skills/commit/0f90d2463b7d4c793821cce71fc82d06fcb06a3c) (unverified) |
 | [arcgis-online](../../skills/arcgis-online/SKILL.md) | ArcGIS Online integration. Manage data, records, and automate workflows | Imported; modification history unverified | [github.com/membranedev/application-skills](<https://github.com/membranedev/application-skills>); revision not recorded |
-| [azure-data-factory-by-example](../../skills/azure-data-factory-by-example/SKILL.md) | Azure Data Factory by Example implementation playbook to design, build | Adapted from recorded sources | Richard Swinbank - Azure Data Factory by Example: Practical Implementation for Data Engineers (Apress, 2024); source URL not recorded |
+| [azure-data-factory-by-example](../../skills/azure-data-factory-by-example/SKILL.md) | Design and build Azure Data Factory pipelines using worked examples | Adapted from recorded sources | Richard Swinbank - Azure Data Factory by Example: Practical Implementation for Data Engineers (Apress, 2024); source URL not recorded |
 | [bertin-invariant-components](../../skills/bertin-invariant-components/SKILL.md) | Invariant + Components analytical framework | Local creation claim; unverified | Source not recorded |
 | [bertin-legibility-rules](../../skills/bertin-legibility-rules/SKILL.md) | Chart legibility limits: density, angle, mark size | Local creation claim; unverified | Source not recorded |
 | [bertin-levels-of-organization](../../skills/bertin-levels-of-organization/SKILL.md) | Three Levels of Organization framework | Local creation claim; unverified | Source not recorded |
@@ -19,6 +19,7 @@
 | [bertin-retinal-variables](../../skills/bertin-retinal-variables/SKILL.md) | Framework of the seven retinal (visual) variables; English 1983; Esri 2011 ed | Local creation claim; unverified | Source not recorded |
 | [causal-inference](../../skills/causal-inference/SKILL.md) | Production-grade Bayesian causal inference with PyMC, CausalPy, and DoWhy | Imported; modification history unverified | [github.com/Learning-Bayesian-Statistics/baygent-skills](<https://github.com/Learning-Bayesian-Statistics/baygent-skills>); revision not recorded |
 | [chart-pattern-statistics](../../skills/chart-pattern-statistics/SKILL.md) | Weight chart patterns by their MEASURED reliability, not their names | Adapted from recorded sources | [github.com/prabakar2610/TradingBooks](<https://github.com/prabakar2610/TradingBooks>); revision not recorded |
+| [closed-loop-analytics-upgrade](../../skills/closed-loop-analytics-upgrade/SKILL.md) | Connect marketing, SEO and revenue changes to measurable outcomes | Imported; modification history unverified | [github.com/ericosiu/ai-marketing-skills](<https://github.com/ericosiu/ai-marketing-skills>); revision not recorded |
 | [create-viz](../../skills/create-viz/SKILL.md) | Python chart mid-query. Prefer data-visualization | Local creation claim; unverified | Source not recorded |
 | [dama-data-management](../../skills/dama-data-management/SKILL.md) | DAMA-DMBOK: governance, MDM, metadata, retention. | Adapted from recorded sources | DAMA International - DAMA-DMBOK: Data Management Body of Knowledge (2nd ed.); source URL not recorded |
 | [data-context-extractor](../../skills/data-context-extractor/SKILL.md) | Generate or improve a company-specific data analysis skill by extracting | Local creation claim; unverified | Source not recorded |
@@ -63,9 +64,9 @@
 | [tufte-aspect-ratio](../../skills/tufte-aspect-ratio/SKILL.md) | Rules for chart aspect ratio and proportion | Local creation claim; unverified | Source not recorded |
 | [tufte-chartjunk](../../skills/tufte-chartjunk/SKILL.md) | Framework. for identifying and eliminating "chartjunk" â€” decorative visual | Local creation claim; unverified | Source not recorded |
 | [tufte-data-density](../../skills/tufte-data-density/SKILL.md) | Data Density principle. â€” maximize the number of substantive data elements | Local creation claim; unverified | Source not recorded |
-| [tufte-data-ink-ratio](../../skills/tufte-data-ink-ratio/SKILL.md) | Data-Ink Ratio principle. â€” the proportion of a graphic's ink devoted | Local creation claim; unverified | Source not recorded |
+| [tufte-data-ink-ratio](../../skills/tufte-data-ink-ratio/SKILL.md) | Assess how much of a graphic’s ink represents data | Local creation claim; unverified | Source not recorded |
 | [tufte-graphical-integrity-principles](../../skills/tufte-graphical-integrity-principles/SKILL.md) | Six Principles of Graphical Integrity. to audit a chart, graphic | Local creation claim; unverified | Source not recorded |
-| [tufte-lie-factor](../../skills/tufte-lie-factor/SKILL.md) | Lie Factor metric, which should land between 0.95 and 1.05 for an honest | Local creation claim; unverified | Source not recorded |
+| [tufte-lie-factor](../../skills/tufte-lie-factor/SKILL.md) | Compare the size of a graphical effect with the actual data change | Local creation claim; unverified | Source not recorded |
 | [tufte-small-multiples](../../skills/tufte-small-multiples/SKILL.md) | Small Multiples design pattern, identically-structured panels | Local creation claim; unverified | Source not recorded |
 | [tunguz-winning-with-data](../../skills/tunguz-winning-with-data/SKILL.md) | Data culture: literacy, decision meetings, metrics | Adapted from recorded sources | Tomasz Tunguz and Frank Bien - Winning with Data; source URL not recorded |
 | [validate-data](../../skills/validate-data/SKILL.md) | QA a finished analysis before you share it | Local creation claim; unverified | Source not recorded |

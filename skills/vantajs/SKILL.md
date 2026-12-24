@@ -1,6 +1,6 @@
 ---
 name: vantajs
-description: "Adding animated WebGL background effects with Vanta.js (setup, parameters"
+description: "Configure Vanta.js animated backgrounds, parameters and lifecycle"
 ---
 
 # Vanta.js â€” Animated WebGL Backgrounds Skill

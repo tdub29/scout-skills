@@ -1,6 +1,6 @@
 ---
 name: programmatic-seo
-description: "SEO pages at scale from templates and data, or asks whether a page set will"
+description: "Plan SEO pages at scale using templates and data and assess their value"
 metadata:
   version: 2.0.0
 ---

@@ -1,6 +1,6 @@
 ---
 name: williams-volatility-breakout
-description: "Build a Larry Williams-style volatility-breakout entry â€” a buy/sell stop set"
+description: "Plan breakout entries using volatility and buy or sell stops"
 ---
 
 # Williams Volatility Breakout

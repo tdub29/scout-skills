@@ -1,6 +1,6 @@
 ---
 name: label-maturity
-description: "Label right-censoring and maturity for outcomes that resolve after"
+description: "Handle right-censored labels and outcomes that resolve after a decision"
 metadata:
   version: "0.1.0"
 ---

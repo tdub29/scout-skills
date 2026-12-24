@@ -1,6 +1,6 @@
 ---
 name: trackman-model-scoring
-description: "Run or maintain the TrackMan model-scoring subsystem in baseball/ that turns"
+description: "Score baseball pitches using TrackMan data and model outputs"
 ---
 
 # TrackMan model scoring

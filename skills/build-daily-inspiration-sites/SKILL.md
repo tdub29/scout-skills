@@ -1,6 +1,6 @@
 ---
 name: build-daily-inspiration-sites
-description: "Turn a completed daily UI inspiration capture into exactly five original"
+description: "Build five original websites from daily design inspiration"
 ---
 
 # Build Daily Inspiration Sites

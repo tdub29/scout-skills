@@ -1,6 +1,6 @@
 ---
 name: natenberg-volatility-scaling
-description: "Convert an annual volatility into the daily and weekly price moves it actually"
+description: "Convert annual volatility into daily and weekly price moves"
 ---
 
 # Natenberg Volatility Scaling

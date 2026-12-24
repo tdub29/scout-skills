@@ -1,6 +1,6 @@
 ---
 name: "transcribe"
-description: "Transcribe audio files to text with optional diarization and known-speaker"
+description: "Transcribe speech, identify speakers and align known voices"
 ---
 
 

@@ -1,6 +1,6 @@
 ---
 name: market-sizing
-description: "Estimate market size using TAM, SAM, and SOM with top-down and bottom-up"
+description: "Estimate TAM, SAM and SOM using top-down and bottom-up methods"
 ---
 
 # Estimate Market Size (TAM, SAM, SOM)

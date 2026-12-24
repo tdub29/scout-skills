@@ -1,6 +1,6 @@
 ---
 name: tufte-lie-factor
-description: "Lie Factor metric, which should land between 0.95 and 1.05 for an honest"
+description: "Compare the size of a graphical effect with the actual data change"
 ---
 
 # Tufte: Lie Factor

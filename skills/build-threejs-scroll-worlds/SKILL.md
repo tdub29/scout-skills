@@ -1,6 +1,6 @@
 ---
 name: build-threejs-scroll-worlds
-description: "Build rich, scroll-controlled real-time Three.js experiences as one persistent"
+description: "Build persistent Three.js worlds with scroll-driven scenes"
 ---
 
 # Build Three.js Scroll Worlds

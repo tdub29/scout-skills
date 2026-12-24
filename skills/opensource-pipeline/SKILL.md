@@ -1,6 +1,6 @@
 ---
 name: opensource-pipeline
-description: "Open-source pipeline: fork, sanitize, and package private projects for safe"
+description: "Fork, sanitize and package private projects for public release"
 metadata:
   origin: ECC
 ---

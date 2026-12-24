@@ -1,6 +1,6 @@
 ---
 name: weekly-ops-report
-description: "Turn raw operational data into a weekly management report that answers exactly"
+description: "Write a weekly operations report covering results, issues and next steps"
 ---
 
 # Weekly Ops Report
