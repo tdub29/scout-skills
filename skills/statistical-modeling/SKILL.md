@@ -1,9 +1,6 @@
 ---
 name: statistical-modeling
-description: >
-  Guided statistical modeling for user-provided sports data: selecting models
-  for binary, continuous, and count outcomes; assumption checks; effect sizes;
-  time-aware inference; GLM diagnostics; and complete reporting.
+description: "Guided statistical modeling for user-provided sports data"
 license: MIT
 metadata:
   version: "0.12.0"

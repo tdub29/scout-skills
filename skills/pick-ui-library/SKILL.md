@@ -1,6 +1,6 @@
 ---
 name: pick-ui-library
-description: "Choose a frontend npm package. Invoke by name only"
+description: "Pick the library for a frontend task from a curated list - primitives, toasts"
 disable-model-invocation: true
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: performance-profiling
-description: Guide performance profiling for Apple platform apps with Instruments, Xcode diagnostics, and MetricKit. Use when investigating app hangs, stutters, high CPU, memory leaks, memory growth, OOM crashes, slow launch, battery drain, thermal issues, App Store performance readiness, or when adding os_signpost and measurement hooks.
+description: "Guide performance profiling for Apple platform apps with Instruments"
 ---
 
 # Performance Profiling

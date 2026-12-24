@@ -1,6 +1,6 @@
 ---
 name: social-fetch
-description: "When you or another skill needs to fetch the content of a social media post by URL â€” tweet, X thread, LinkedIn post, Instagram post, TikTok video, Bluesky post, Reddit thread, Mastodon status, Threads post, Hacker News thread. Returns normalized structured data (author, posted_at, text, engagement counts, media URLs, replies if requested) regardless of platform. Tries strategies in order: agent-reach (the purpose-built platform CLI), direct public API or oEmbed (Bluesky, Mastodon, HN, X, TikTok), the key-free local headless browser web-get.mjs, Wayback Machine (older posts), paid APIs (ScrapeCreators / Apify â€” only if env keys present). Reports a platform as locked rather than inventing a scrape. Triggers on \"/social-fetch <url>,\" \"fetch this tweet,\" \"fetch this post,\" \"what does this LinkedIn say,\" \"read this thread,\" \"pull this post.\" Used by deep-research (citing specific posts), jab-hook (inspiration account analysis), business-brainstorm (competitor / operator commentary)."
+description: "When you or another skill needs to fetch the content of a social media post"
 metadata:
   version: 0.1.1
 ---

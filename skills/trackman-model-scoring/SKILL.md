@@ -1,6 +1,6 @@
 ---
 name: trackman-model-scoring
-description: Run or maintain the TrackMan model-scoring subsystem in baseball/ that turns pitch-by-pitch data into Stuff+, xWhiff, xSLG, and swing-decision value using the hitter-app/ and pitcher-app/ models. Use this whenever the user wants to score a TrackMan export, re-run enrich-trackman, add/swap/retrain a model, debug why Stuff+/xSLG look wrong, change the feature engineering or modelâ†’schema mapping, or understand how src/portal/trackman.py reproduces the Streamlit apps headless. Triggers on "Stuff+", "xSLG", "xWhiff", "decision value", "score the TrackMan file", "the pitcher/hitter models", "rapsodo/trackman csv", or any edit to trackman.py or the app model files. Reach for this before editing the scoring math â€” the feature engineering must match the apps exactly or the numbers drift.
+description: "Maintain TrackMan model scoring and season aggregation for baseball"
 ---
 
 # TrackMan model scoring

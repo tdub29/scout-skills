@@ -1,6 +1,6 @@
 ---
 name: polymarket-arbitrage-trading-bot
-description: Automated dump-and-hedge arbitrage trading bot for Polymarket's 15-minute crypto Up/Down markets, supporting BTC, ETH, SOL, and XRP.
+description: "Automated dump-and-hedge arbitrage trading bot for Polymarket's 15-minute"
 triggers:
   - set up polymarket arbitrage bot
   - configure polymarket trading bot

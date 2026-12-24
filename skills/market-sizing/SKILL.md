@@ -1,6 +1,6 @@
 ---
 name: market-sizing
-description: "Estimate market size using TAM, SAM, and SOM with top-down and bottom-up approaches. Use when sizing a market opportunity, estimating addressable market, preparing for investor pitches, or evaluating market entry."
+description: "Estimate TAM, SAM and SOM using top-down and bottom-up methods"
 ---
 
 # Estimate Market Size (TAM, SAM, SOM)

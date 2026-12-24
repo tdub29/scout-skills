@@ -1,6 +1,6 @@
 ---
 name: slack-workflows
-description: "Slack automation and workflow builder - notifications, standup bots, approval flows, and cross-platform integrations"
+description: "Slack automation and workflow builder - notifications, standup bots"
 version: "1.0.0"
 author: claude-office-skills
 license: MIT

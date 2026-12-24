@@ -1,6 +1,6 @@
 ---
 name: sql-server-2025
-description: SQL Server 2025 and SqlPackage 170.2.70 (October 2025) - Vector databases, AI integration, and latest features
+description: "SQL Server 2025 and SqlPackage 170.2.70 - Vector databases, AI integration"
 ---
 
 ## ðŸš¨ CRITICAL GUIDELINES

@@ -1,6 +1,6 @@
 ---
 name: codex
-description: Run OpenAI's Codex CLI agent in non-interactive mode using `codex exec`. Use when delegating coding tasks to Codex, running Codex in scripts/automation, or when needing a second agent to work on a task in parallel.
+description: "Run OpenAI's Codex CLI agent in non-interactive mode using `codex exec`"
 ---
 
 # Codex CLI (Non-Interactive)

@@ -1,6 +1,6 @@
 ---
 name: article-prompts-to-skills
-description: "Turn an article or prompt pack into new skills"
+description: "Convert an article, tutorial, or prompt pack into focused reusable"
 ---
 
 # Article Prompts to Skills

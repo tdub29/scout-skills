@@ -1,6 +1,6 @@
 ---
 name: hyperframes-cli
-description: "HyperFrames CLI: init, add, check, preview, render, publish, doctor, and build or render failures."
+description: "HyperFrames CLI: init, add, check, preview, render, publish, doctor"
 ---
 
 # HyperFrames CLI

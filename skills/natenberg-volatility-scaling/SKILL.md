@@ -1,6 +1,6 @@
 ---
 name: natenberg-volatility-scaling
-description: Convert an annual volatility into the daily and weekly price moves it actually predicts (divide by 16 for daily, by 7.2 for weekly), then use observed settlement-to-settlement changes to audit whether the volatility input is right. That audit is the only feedback loop available, since volatility is never posted. Includes the one-in-three / one-in-twenty frequency test and the indexed-from-100 transformation that stops interest-rate products (Eurodollars, T-Bills, Short Sterling) from producing absurd answers. Use when asked "what daily move does X% vol imply," "is my vol assumption right," "convert annual vol to daily," "how big a move should I expect today," "why does my vol calc blow up on Eurodollar options," or "how do I sanity-check implied vol against what the market is doing." From Sheldon Natenberg, Option Volatility and Pricing, Chapter 4.
+description: "Convert annual volatility into daily and weekly price moves"
 ---
 
 # Natenberg Volatility Scaling

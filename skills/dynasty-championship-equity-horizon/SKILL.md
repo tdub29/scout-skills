@@ -1,6 +1,6 @@
 ---
 name: dynasty-championship-equity-horizon
-description: Use when scoring or comparing dynasty fantasy football strategies across multiple seasons. Triggers on "should I rebuild or contend", "is this rebuild worth it", "compare these two plans over time", "what is my 3-year outlook", "expected championships over N years", "how many years out should I model", "evaluate this trade across multiple seasons", "what discount rate should I use", "cumulative title odds", "discounted title probability", "is standing pat better", "how long until this pays off", "break-even year". Sets the horizon, the discount, and the terminal value BEFORE any number is computed, so the window cannot pick the winner.
+description: "Scoring or comparing dynasty fantasy football strategies across multiple"
 ---
 
 # Dynasty Championship Equity Horizon

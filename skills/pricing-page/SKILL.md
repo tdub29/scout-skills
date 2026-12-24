@@ -1,6 +1,6 @@
 ---
 name: pricing-page
-description: Use when designing or rewriting a high-converting SaaS pricing page (structure, plan design, copywriting, SEO/AEO, FAQs, layout patterns, experiments). Includes checklists, templates, and common pitfalls.
+description: "Designing or rewriting a high-converting SaaS pricing page (structure"
 ---
 
 # Pricing Page (Highâ€‘Conversion) â€” Web Design Skill

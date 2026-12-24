@@ -1,6 +1,6 @@
 ---
 name: time-series-sports
-description: Engineer and compare time-safe sports form features. Use for rolling windows, EWMA, rest, schedule gaps, early-season handling, and chronological evaluation.
+description: "Engineer and compare time-safe sports form features. Use for rolling windows"
 metadata:
   version: "0.12.0"
 ---

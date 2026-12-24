@@ -1,6 +1,6 @@
 ---
 name: financial-media-intake
-description: Use when the user provides videos, audio, screenshots, or image files for personal-finance, tax, portfolio, mortgage, or financial-advisor context. Extract source context, verify actionable claims, and persist a dated artifact under .agents/artifacts/.
+description: "The user provides videos, audio, screenshots, or image files"
 ---
 
 # Financial Media Intake

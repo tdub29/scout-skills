@@ -1,6 +1,6 @@
 ---
 name: goal-planning
-description: Turn a broad ambition into an outcome, a definition of done, success criteria, milestones, supporting habits, and a concrete next action, then write it into the life KB and tracker together. Use when Trevor says he wants to get better at something, states a goal in vague terms, asks to break a goal down, asks what to do today to move a goal, asks to restructure or reprioritize goals, or when a goal has stalled and needs re-scoping.
+description: "Turn a broad ambition into an outcome, a definition of done, success criteria"
 version: 1.0.0
 tags: [goals, planning, milestones, habits]
 ---

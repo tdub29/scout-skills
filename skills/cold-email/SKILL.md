@@ -1,6 +1,6 @@
 ---
 name: cold-email
-description: "B2B cold outbound: subject lines, sequences, CTAs"
+description: "Write or run B2B cold outbound, or asks whether an opener"
 metadata:
   version: 2.0.0
 ---

@@ -1,6 +1,6 @@
 ---
 name: planning-with-files-es
-description: "Sistema de planificaciÃ³n basado en archivos estilo Manus para organizar y rastrear el progreso de tareas complejas. Crea task_plan.md, findings.md y progress.md. Cuando el usuario solicita planificaciÃ³n, desglose u organizaciÃ³n de proyectos multipaso, tareas de investigaciÃ³n o trabajos que requieren mÃ¡s de 5 llamadas a herramientas. Soporta recuperaciÃ³n automÃ¡tica de sesiÃ³n tras /clear. Palabras clave: planificaciÃ³n de tareas, planificaciÃ³n de proyecto, crear plan de trabajo, analizar tareas, organizar proyecto, seguimiento de progreso, planificaciÃ³n multipaso, ayÃºdame a planificar, desglosar proyecto"
+description: "Organizar y documentar proyectos con archivos de planificacion estilo Manus"
 user-invocable: true
 allowed-tools: "Read Write Edit Bash Glob Grep"
 hooks:

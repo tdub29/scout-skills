@@ -1,6 +1,6 @@
 ---
 name: sales-playbook
-description: "AI Sales Playbook â€” Value-Based Pricing & Deal Upselling. Framework for value-based pricing that moves deals from $10K/mo â†’ $40-100K/mo. Pre-call briefings, tiered package generation, post-call analysis, and a pattern library for training sales teams on proven pricing techniques."
+description: "AI Sales Playbook â€” Value-Based Pricing & Deal Upselling"
 ---
 
 # AI Sales Playbook â€” Value-Based Pricing & Deal Upselling

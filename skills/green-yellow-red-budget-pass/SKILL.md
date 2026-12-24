@@ -1,6 +1,6 @@
 ---
 name: green-yellow-red-budget-pass
-description: Categorize transactions into green (income), yellow (wants/discretionary), and red (needs + investments + non-negotiables), then compute available margin, invest ammo, and surface yellow drift â€” yellow spending that has quietly become recurring. Pulls from Sure (the Rails finance app Trevor uses) or from a CSV export. Saves a markdown report to .agents/artifacts/budget-passes/. Use this whenever the user says "categorize my spending", "budget pass", "where is my money going", "green yellow red", "highlight my transactions", "find subscription drift", or otherwise wants a structured look at where cash is going over the last quarter. Also trigger when the user is preparing for the Wallet pillar of [[whole-wealth-audit]] or before a big financial decision (mortgage signing, offer evaluation).
+description: "Categorize transactions into green (income), yellow (wants/discretionary)"
 ---
 
 # Green / Yellow / Red Budget Pass

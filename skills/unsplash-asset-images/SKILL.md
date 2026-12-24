@@ -1,6 +1,6 @@
 ---
 name: unsplash-asset-images
-description: Use when you need to pick high-quality Unsplash images for product/design assets (avatars, headshots, portraits, large website backgrounds, and abstract wallpapers) and output real Unsplash URLs plus practical instructions for producing the right resolutions and aspect ratios (1:1, 4:5, 3:4, 16:9, 9:16).
+description: "Pick high-quality Unsplash images for product/design assets (avatars"
 ---
 
 # Unsplash Asset Images (Avatars, Portraits, Backgrounds, Wallpapers)

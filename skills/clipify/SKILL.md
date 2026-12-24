@@ -1,6 +1,6 @@
 ---
 name: clipify
-description: Find compelling moments in a video â€” funny dialogue OR repeated impact actions like axe chops, hits, throws, drumbeats â€” cut them as standalone clips, optionally reformat 16:9 â†” 9:16, time-warp pans for tighter reveals, and burn opus-style word-by-word captions. Use when the user mentions "clipify," "cut clips from this video," "make shorts from this," "find funny moments," "action montage," "cut on each chop/hit/punch," "reframe to 9:16," "vertical clips," or pastes a video file path and wants social-ready cuts.
+description: "Find compelling moments in a video - funny dialogue OR repeated impact actions"
 ---
 
 # Clipify

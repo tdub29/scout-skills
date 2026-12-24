@@ -1,6 +1,6 @@
 ---
 name: book-serif-index
-description: "Create an archival book-reader design system with serif-led pages, mono index navigation, aged paper surfaces, margin notes, and a premium catalog frame."
+description: "Create an archival book-reader design system with serif-led pages"
 ---
 
 # Book Serif Index Skill

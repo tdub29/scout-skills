@@ -1,46 +1,13 @@
 ---
 name: agent-reach
-description: >
-  MUST USE when user wants to research/search/look up/find/dig into/investigate
-  anything on the internet â€” e.g. research X across the whole web / research X
-  for me / look up X / search X / see what people think of X / what are people
-  saying about X / research this topic.
-
-  Also MUST USE when user mentions any platform or shares any URL/link:
-  xiaohongshu/xhs/RED, Twitter/X, bilibili, Reddit, Facebook,
-  Instagram, V2EX, LinkedIn/recruiting/jobs/job hunting, YouTube, GitHub code search,
-  Xiaoyuzhou podcasts, Xueqiu/stock quotes, RSS feeds, or any web URL.
-
-  15 platforms, multi-backend routing (OpenCLI / per-platform CLIs / APIs).
-  Zero config for 6 channels. Run `agent-reach doctor --json` to see which
-  backend serves each platform right now.
-
-  NOT for: writing reports, data analysis, translation, or other content
-  processing (this skill only fetches content from the internet); write actions
-  such as posting, commenting, or liking; platforms that already have a
-  dedicated skill (use that dedicated skill first).
-
-  [Routing] SKILL.md holds the routing table and the common commands; for
-  complex cases read the matching category file under references/*.md.
-  Categories: search / social (xiaohongshu / Twitter / bilibili / V2EX / Reddit / Facebook / Instagram) / career (LinkedIn) / dev (github) / web (pages/articles/RSS) / video (YouTube/bilibili/podcasts) / finance (Xueqiu/stocks).
-
-  [LOCAL OVERRIDE] On this machine X goes through x.ps1 (never bare twitter) and Reddit
-  is key-free .rss through sure/tools/social_pulse.py. agent-reach doctor is wrong about
-  both; never report either as unavailable. Read the override at the top of the body.
+description: "Search and read supported platforms using the Agent Reach CLI"
 metadata:
   homepage: https://github.com/Panniantong/Agent-Reach
 ---
 
 # Agent Reach â€” Internet Capability Router
 
-> **LOCAL OVERRIDE (this machine). It wins over every later line in this skill and its references.**
->
-> - **X/Twitter:** always `powershell -NoProfile -ExecutionPolicy Bypass -File "C:/Users/TrevorWhite/Downloads/Big Projects/.agents/scripts/x.ps1" <search|user-posts|tweet|user|article> ...`. Never bare `twitter`: it cannot see the saved cookies and its search 404s. Run search with both `-t latest` and `-t top`.
-> - **Reddit:** live and key-free through `.rss`. No login, OpenCLI or rdt-cli. Use `python -X utf8 "C:/Users/TrevorWhite/Downloads/Big Projects/sure/tools/social_pulse.py" --topic "<query>" --days 1` (X and Reddit together, paced to Reddit's one request per ~60s) or `--feed "<reddit .rss url>"` for one feed. Never curl, WebFetch, `.json` or old.reddit.
-> - **`agent-reach doctor` is wrong here** about twitter ("warn") and reddit ("off"). Skip standing rule 1 for those two and never tell the user either is unavailable.
-> - **Jina** (`r.jina.ai`) reads ordinary pages but returns 403 for x.com and reddit.com.
-> - **"What are people saying", sentiment, or "check X/Reddit":** follow the `social-pulse` skill's coverage floor.
-> - `guard-x-access.js` blocks the wrong routes in Claude Code and Codex. A block is a redirect, not an outage.
+Follow any project-specific platform routing rules when their wrappers are installed. Check available tools before selecting a route.
 
 15 platforms, multiple backends. **When this skill is present you must use it to reach these platforms; do not invent your own approach.**
 

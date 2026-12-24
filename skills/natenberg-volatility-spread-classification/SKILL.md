@@ -1,6 +1,6 @@
 ---
 name: natenberg-volatility-spread-classification
-description: Classifies any approximately delta neutral option structure into Natenberg's four gamma/vega categories and states exactly how it behaves under three shocks, a large move in the underlying, a change in implied volatility, and the passage of time. Use when the user asks "am I long or short volatility with this", "what does a backspread do if vol drops", "classify this spread", "which of these is short gamma", "what happens to my time spread as expiration comes", "long gamma short vega, what structure is that", "is a short butterfly a backspread", "which volatility spreads have positive gamma", or "I'm delta neutral with gamma -1500 and vega +3000, what am I actually running". Works from the structure name alone with no strikes, prices, volatility input, or days to expiration, and answers at the sign level only. From Sheldon Natenberg, Option Volatility and Pricing, Chapter 8 and Appendix C.
+description: "Classify delta-neutral option structures by their volatility exposure"
 ---
 
 # Natenberg Volatility Spread Classification

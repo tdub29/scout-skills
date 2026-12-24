@@ -1,6 +1,6 @@
 ---
 name: root-cause-pareto
-description: Build a decision-grade Pareto for downtime, defects, complaints or delays - with unit-of-measure discipline, category hygiene, exposure normalization and a follow-up metric. Use when the user mentions pareto analysis, kÃ¶k neden, duruÅŸ analizi, downtime, arÄ±za analizi, defect ranking, ÅŸikayet analizi, 80/20 analysis. Differentiator - treats the Pareto as the start of a causal investigation, not a bar chart deliverable.
+description: "Build a decision-grade Pareto for downtime, defects, complaints or delays"
 ---
 
 # Root-Cause Pareto

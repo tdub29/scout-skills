@@ -1,6 +1,6 @@
 ---
 name: natenberg-volatility-skew
-description: Reads an implied-volatility curve across exercise prices, names its shape in Natenberg's own vocabulary, states what distribution the marketplace is implying, and converts that into strike selection, butterfly relative value, and risk estimates under changing conditions. Use when the user says "why are the out of the money puts so expensive", "read this vol skew for me", "is this a smile or a smirk", "which strike is actually cheap", "my model says this option is cheap but everyone is bidding it", "what does a skewed distribution do to option prices", "how do I feed a skew into my pricing model", or "the underlying moved and vol rose, where does my skew sit now". Produces a fitted and normalized skew curve, a per-strike cheap/rich verdict against neighboring strikes, and the adjustment rules for shifting the curve. From Sheldon Natenberg, Option Volatility and Pricing, Chapter 18.
+description: "Reads an implied-volatility curve across exercise prices"
 ---
 
 # Natenberg Volatility Skew

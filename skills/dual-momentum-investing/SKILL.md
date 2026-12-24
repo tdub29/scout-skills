@@ -1,6 +1,6 @@
 ---
 name: dual-momentum-investing
-description: Builds and evaluates a systematic momentum allocation using Gary Antonacci's Global Equities Momentum (GEM), combining absolute (trend) momentum against T-bills with relative (cross-sectional) momentum between US and non-US equities on a monthly rebalance. Use when the user mentions dual momentum, absolute momentum, relative momentum, GEM, Global Equities Momentum, time-series momentum, cross-sectional momentum, trend filter, monthly rebalance, momentum anomaly, drawdown reduction, look-back period, tactical asset allocation, or trend-following equity/bond switching.
+description: "Builds and evaluates a systematic momentum allocation using Gary Antonacci's"
 ---
 
 # Dual Momentum Investing (GEM)

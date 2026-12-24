@@ -1,6 +1,6 @@
 ---
 name: saliba-straddles-strangles
-description: Trade magnitude rather than direction with straddles and strangles â€” long when forecasting a large move either way or rising implied volatility, short when forecasting little movement and seeking time decay and falling IV â€” including why the long straddle starts at-the-money and delta neutral, and the intrinsic-versus-extrinsic paths to profit. Use when asked "how do I trade an earnings move without picking a side," "straddle or strangle," "I think it moves big but don't know which way," "how do I sell volatility," "what's a delta-neutral options trade," or "IV is crushed/elevated, what do I do." From Anthony J. Saliba, Option Spread Strategies, Chapter 4.
+description: "Trade magnitude rather than direction with straddles and strangles â€” long"
 ---
 
 # Saliba Straddles and Strangles

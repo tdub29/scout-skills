@@ -1,6 +1,6 @@
 ---
 name: grimes-pullback
-description: Build a with-trend continuation trade off a pullback (flag/pennant/wedge/ABCD retracement) â€” qualify the trend via impulse-retracement-impulse, classify the pullback as simple, complex/ABCD, or hidden-complex, pick one of two entry triggers (trendline/channel failure-and-reverse, or direct support/resistance test), set a near-vs-far stop with jitter, and stack a three-tier profit target (prior swing / AB=CD measured move / R-multiple). Use whenever the user is trading, backtesting, or reviewing a with-trend pullback, a countertrend retracement inside an established trend, a flag/pennant/wedge continuation setup, buying support or shorting resistance mid-trend, an ABCD or two-legged pullback, a "buying support in a pullback" entry, or asks where to place stops/targets on a pullback trade, whether a pullback is still tradable after multiple tests, or how to size a second attempt after a stopped-out pullback.
+description: "Build a with-trend continuation trade off a pullback (flag/pennant/wedge/ABCD"
 ---
 
 # Grimes Pullback (With-Trend Continuation)

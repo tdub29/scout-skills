@@ -5,7 +5,7 @@
 
 # Basic Information
 name: email-drafter
-description: Draft short, senior-ready work emails the way corporate America actually reads them. Use whenever drafting, replying to, or tightening a one-to-one or team email at work â€” flagging points ahead of a meeting, sending an analysis/attachment, a quick ask, a status flag, a follow-up, a polite decline. Triggers on "draft an email", "reply to this", "write a note to my boss/the team", "send this over", "follow up", "how do I word this email". NOT for multi-email drip/nurture campaigns (use `emails`), cold outreach to strangers (use `cold-email`), or structured status reports/newsletters/incident reports (use `internal-comms`).
+description: "Draft short, senior-ready work emails the way corporate America actually reads"
 version: "2.0.0"
 author: Claude Office Skills Contributors
 license: MIT

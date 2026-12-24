@@ -1,6 +1,6 @@
 ---
 name: light-mode-paper-technical
-description: "Create a light-mode technical design system with warm paper surfaces, dark outer framing, subtle diagonal texture, precise bracketed geometry, and restrained accent signals."
+description: "Create a light-mode technical design system with warm paper surfaces"
 ---
 
 # Light Mode Paper Technical Skill

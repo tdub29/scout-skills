@@ -1,7 +1,6 @@
 ---
 name: detecting-api-enumeration-attacks
-description: Detect and prevent API enumeration attacks including BOLA and IDOR exploitation
-  by monitoring sequential identifier access patterns and authorization failures.
+description: "Detect and prevent API enumeration attacks including BOLA and IDOR"
 domain: cybersecurity
 subdomain: api-security
 tags:

@@ -1,6 +1,6 @@
 ---
 name: color-correct
-description: Grade a video file with your AI agent as the colorist â€” it looks at frames, diagnoses casts/exposure/saturation, authors a readable ffmpeg grade, previews side-by-side, iterates, renders. Non-destructive. Nine named looks (Golden Hour, Honey, Linen, Super 8, Oat Milk, Espresso, Velvet, Popsicle, Terracotta) reverse-engineered from creators with great color, each shipped as a .cube LUT too. Use when the user says "color correct this", "/color-correct", "make this look good", "apply Oat Milk to this clip", "show me all the looks on this video", or "make my footage look like [creator]" (Steal mode via --like). ALWAYS starts by showing the menu â€” a contact sheet of all nine looks on the user's own footage, each look rendered on one or two frames of the footage (two â€” e.g. talking head + differently-lit b-roll â€” whenever scenes vary, so a look that flatters one scene but wrecks another is caught) â€” before applying anything; a requested look or AI recommendation is marked on the sheet for confirmation. Steal mode fits new looks from a reference.
+description: "Grade a video file with your AI agent as the colorist - it looks at frames"
 ---
 
 # Color Correct â€” AI colorist skill

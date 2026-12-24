@@ -1,6 +1,6 @@
 ---
 name: evidence-based-technical-analysis
-description: "Is this backtest signal real? Stats, data-mining bias"
+description: "Aronson test: data-mining bias, Monte Carlo, White Reality Check"
 ---
 
 # Evidence-Based Technical Analysis (Aronson)

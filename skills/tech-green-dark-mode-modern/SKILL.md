@@ -1,6 +1,6 @@
 ---
 name: tech-green-dark-mode-modern
-description: "Create a modern dark-mode technical design system with matte-black surfaces, emerald signal accents, mono system labeling, framed dashboard cards, and restrained glow."
+description: "Create a modern dark-mode technical design system with matte-black surfaces"
 ---
 
 # Tech Green Dark Mode Modern Skill

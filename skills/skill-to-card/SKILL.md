@@ -1,6 +1,6 @@
 ---
 name: skill-to-card
-description: End-to-end workflow that creates a skill from a description and attached files, publishes it to Sundial as a private skill, generates a trading card (front + back with QR code), and sends it to a printer. Use when the user wants to create a skill and get a printed trading card, or says "skill to card", "create and print a skill card", "make me a skill with a card".
+description: "End-to-end workflow that creates a skill from a description and attached"
 ---
 
 # Skill-to-Card Pipeline

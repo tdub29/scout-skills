@@ -83,8 +83,6 @@ xhs feed                    # Recommendations
 
 ## Twitter/X (twitter-cli)
 
-> **LOCAL OVERRIDE:** on this machine every `twitter ...` command below runs as `powershell -NoProfile -ExecutionPolicy Bypass -File "C:/Users/TrevorWhite/Downloads/Big Projects/.agents/scripts/x.ps1" <same args>`, which exports the saved cookies and repairs search. Bare `twitter` is blocked by a hook. Skip the auth setup, retry chain and OpenCLI fallback below; x.ps1 search works.
-
 ### Authentication prerequisites
 
 The cookies `agent-reach configure twitter-cookies` saves through hidden input are only
@@ -226,8 +224,6 @@ user = ch.get_user("Livid")
 > **Node list**: https://www.v2ex.com/planes
 
 ## Reddit (multiple backends, login session required)
-
-> **LOCAL OVERRIDE:** no login is needed here and the backends below are not used. Reddit is read key-free through `.rss`: `python -X utf8 "C:/Users/TrevorWhite/Downloads/Big Projects/sure/tools/social_pulse.py" --topic "<query>" --days 1`, or `--feed "<any reddit .rss url>"`. Reddit allows one anonymous request per ~60s; the script paces and retries. For one thread use the `reddit-thread-analyzer` skill.
 
 **Reddit has no zero-config path**: the anonymous `.json` endpoints are blocked (403), and since 2025-11 the official API's manual review approves almost nothing. Both backends depend on a login session, so first run `agent-reach doctor --json` to see reddit's `active_backend`. Access from mainland China needs a proxy.
 

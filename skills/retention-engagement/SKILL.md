@@ -1,6 +1,6 @@
 ---
 name: retention-engagement
-description: Help users identify the drivers of long-term retention and implement behavioral mechanics that keep customers coming back. This guide focuses on measuring the survival curve of users and optimizing the product environment for high frequency usage.
+description: "Identify the drivers of long-term retention and implement behavioral mechanics"
 ---
 
 # Retention and Engagement Mastery

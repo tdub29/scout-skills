@@ -1,6 +1,6 @@
 ---
 name: decide
-description: "Structured decision workflow that logs the call."
+description: "When you have a decision to make and want a structured workflow that picks"
 metadata:
   version: 0.3.0
 ---

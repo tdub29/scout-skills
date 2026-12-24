@@ -1,6 +1,6 @@
 ---
 name: deep-research
-description: "Multi-source web brief with citations and open gaps"
+description: "Multi-source, multi-step research on a topic"
 metadata:
   version: 0.2.0
 ---

@@ -1,6 +1,6 @@
 ---
 name: natenberg-volatility-forecast
-description: Builds a volatility forecast for a specific option horizon and converts it into a long-volatility, short-volatility, or no-trade call, with a strategy class and a position size attached. Use when the user asks "is implied vol cheap right now", "what vol should I use for a 60 day option", "should I be long or short vol", "build a volatility cone", "is 22% high for this name", "historical or implied, which do I trust", "what percentile is today's realized vol", "should I sell straddles or buy butterflies here", or "why is IV high when realized vol is low". Produces a numeric volatility input, a percentile read of today's implied against the instrument's own history, and a documented trade or stand-aside decision. From Sheldon Natenberg, Option Volatility and Pricing, Chapter 14.
+description: "Forecast volatility for an option horizon and compare it with implied volatility"
 ---
 
 # Natenberg Volatility Forecast

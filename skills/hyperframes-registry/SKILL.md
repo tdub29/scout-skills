@@ -1,6 +1,6 @@
 ---
 name: hyperframes-registry
-description: "HyperFrames registry: search and install ~400 hosted blocks and components; hyperframes add and catalog."
+description: "HyperFrames registry: search and install ~400 hosted blocks and components"
 ---
 
 # HyperFrames Registry

@@ -1,6 +1,6 @@
 ---
 name: hyperframes-creative
-description: "HyperFrames creative direction: design spec, palette, typography, narration, beats, brand."
+description: "HyperFrames creative direction: design spec, palette, typography, narration"
 ---
 
 # HyperFrames Creative

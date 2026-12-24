@@ -1,6 +1,6 @@
 ---
 name: affirmation-studio
-description: Turn a growth area, insecurity, or inner-child block into present-tense, believable, first-person affirmation and manifestation scripts formatted for recording in the user's OWN cloned voice with voicebox (local AI voice studio). Use when the user wants self-recorded affirmations, a manifestation or visualization script, a morning incantation, "I am" identity statements, a confidence/priming track, a self-talk rewrite, or to turn something from growth-areas.md into a daily audio practice. Triggers â€” affirmations, self-affirmation, affirmation script, manifestation, manifest, "I am" statements, incantations, morning routine audio, visualization script, priming, self-talk, "record affirmations in my voice," "clone my voice," voicebox, confidence script, hype track, law of attraction (reframed as intention/priming/visualization), growth-areas.md, "make me a track for X." Pairs with ning-li-inner-child-alchemy (reparenting / self-compassion framing for shame-heavy areas) and trevor-voice (so written lines sound like the user). GUARDRAILS: this is motivational self-reflection, priming, and visualization â€” NOT therapy, medical or mental-health treatment, or a guarantee of outcomes. Use the believability ladder (grandiose affirmations can backfire for people who don't yet believe them). Escalate active crisis, self-harm intent, or ongoing abuse to licensed care. Load references/ before generating.
+description: "Turn a growth area, insecurity, or inner-child block into present-tense"
 ---
 
 # affirmation-studio

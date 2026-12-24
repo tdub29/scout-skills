@@ -1,6 +1,6 @@
 ---
 name: cro
-description: "Page or form, either one. Broad catch-all entry point."
+description: "More conversions from a page or form, or asks why a page isn't converting"
 metadata:
   version: 2.0.0
 ---

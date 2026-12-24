@@ -1,6 +1,6 @@
 ---
 name: document-processing
-description: Use when working with "PDF", "Excel", "Word", "PowerPoint", "XLSX", "DOCX", "PPTX", "spreadsheets", "presentations", "extract text", "merge documents", "convert documents", or asking about "office document manipulation"
+description: "Working with \"PDF\", \"Excel\", \"Word\", \"PowerPoint\", \"XLSX\", \"DOCX\", \"PPTX\""
 version: 1.0.0
 ---
 

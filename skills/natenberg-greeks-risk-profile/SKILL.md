@@ -1,6 +1,6 @@
 ---
 name: natenberg-greeks-risk-profile
-description: Compute the aggregate delta, gamma, theta, vega (kappa) and rho of an arbitrary multi-leg option position, total its theoretical edge, and emit a signed diagnosis of which market changes help the position and which hurt it, plus a forward estimate of the delta after a specified underlying move. Also covers where each sensitivity is largest and how each one shifts with price, time and volatility, including the gamma/theta tradeoff that governs every position. Use when asked "what are the greeks on this position", "am I long or short gamma", "how much does this position lose per day", "what happens to my position if vol drops 2 points", "what will my delta be if the stock moves 5", "is my gamma exposure too big", or "which of these positions has the most theoretical edge". From Sheldon Natenberg, Option Volatility and Pricing, Chapter 6.
+description: "Compute the aggregate delta, gamma, theta, vega (kappa) and rho"
 ---
 
 # Natenberg Greeks Risk Profile

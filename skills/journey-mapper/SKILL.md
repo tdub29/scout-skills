@@ -1,6 +1,6 @@
 ---
 name: journey-mapper
-description: Scans a codebase and generates a self-contained HTML service-design journey map â€” NN/g combined customer journey + service blueprint format. Use when the user wants to map user journeys, create journey maps, build service blueprints, or understand user flows from code. Prompts for codebase path if not supplied. Works with any tech stack.
+description: "Scans a codebase and generates a self-contained HTML service-design journey"
 ---
 
 # Journey Mapper

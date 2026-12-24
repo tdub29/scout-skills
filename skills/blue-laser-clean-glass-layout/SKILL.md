@@ -1,6 +1,6 @@
 ---
 name: blue-laser-clean-glass-layout
-description: "Dark glass shells with thin blue laser lines"
+description: "Create a clean dark glass layout system with a thin blue laser atmosphere"
 ---
 
 # Blue Laser Clean Glass Layout Skill

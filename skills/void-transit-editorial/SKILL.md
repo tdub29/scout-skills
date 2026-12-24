@@ -1,6 +1,6 @@
 ---
 name: void-transit-editorial
-description: "Streetwear/editorial-tech aesthetic â€” warm-paper + near-black ink on a 1px hairline spec-sheet grid, tri-accent (signal red / electric blue / acid), Inter Tight tight-tracked display over DM Mono technical labels, giant outlined numerals as texture, a fixed left rail, and scroll-driven signature interactions (pinned smootherstep hero, horizontal scroll-jacked lookbook, pointer-parallax lerp follower, shared IntersectionObserver entrance engine). Use when the ask is a bold fashion/streetwear/product drop page, a lookbook, an editorial-tech landing page, a scroll-driven campaign site, or anything described as 'Void 03', 'transit shell', 'techwear', 'award-level scroll animation', or 'spec-sheet / blueprint' styling. Ships a worked exemplar (references/void-reference.html) and a reusable AI-image method (references/image-prompts.md)."
+description: "Streetwear/editorial-tech aesthetic â€” warm-paper + near-black ink on a 1px"
 ---
 
 # Void Transit Editorial

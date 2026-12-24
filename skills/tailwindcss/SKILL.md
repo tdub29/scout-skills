@@ -1,6 +1,6 @@
 ---
 name: tailwindcss
-description: Use when designing/implementing UI with Tailwind CSS (layout, typography, responsive, theming, component patterns). Includes quick recipes and conventions for clean, consistent web design.
+description: "Style web interfaces with Tailwind CSS, typography and responsive layouts"
 ---
 
 # Tailwind CSS â€” Utility-first Styling Skill

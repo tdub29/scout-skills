@@ -1,6 +1,6 @@
 ---
 name: commit-splitter
-description: Split large sets of uncommitted changes into logical, well-organized commits. Use when the user has many uncommitted changes and wants structured commits, or proactively suggest when detecting a large diff that would benefit from splitting.
+description: "Split large sets of uncommitted changes into logical, well-organized commits"
 ---
 
 # Structured Git Commits

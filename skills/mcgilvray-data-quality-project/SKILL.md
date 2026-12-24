@@ -1,6 +1,6 @@
 ---
 name: mcgilvray-data-quality-project
-description: Apply McGilvray's Ten Steps data quality discipline: project charter, assessment baseline, root-cause remediation, monitoring control plan. Triggers: data quality project, DQ charter, quality baseline, profiling, root cause, remediation, monitoring controls, Ten Steps. Load the matching reference file when a specific framework is needed.
+description: "McGilvray Ten Steps data quality: POSMAD, dimensions, remediation"
 ---
 
 # mcgilvray-data-quality-project

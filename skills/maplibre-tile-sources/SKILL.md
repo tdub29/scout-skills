@@ -1,6 +1,6 @@
 ---
 name: maplibre-tile-sources
-description: How to choose and configure data sources for MapLibre GL JS â€” rendering your own data without tiles, hosted tile services, serverless PMTiles, self-hosted tile servers, tile schemas, glyphs, and sprites.
+description: "How to choose and configure data sources for MapLibre GL JS"
 ---
 
 # MapLibre Tile Sources

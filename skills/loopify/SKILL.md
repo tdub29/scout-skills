@@ -1,6 +1,6 @@
 ---
 name: loopify
-description: "Schedule recurring Claude Code work. Cron or wake-ups."
+description: "Set up an agent loop, cron-scheduled task, or recurring workflow that runs"
 metadata:
   version: 0.1.0
 ---

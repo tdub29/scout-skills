@@ -1,6 +1,6 @@
 ---
 name: polymarket-wallet-forensics
-description: Decode and analyze Polymarket trader wallets via Polygon on-chain data â€” pull tx history, decode CTF Exchange calldata, reconstruct positions, compute bias and sizing patterns, and identify what makes a "Clawdbot-style" or top-bot wallet profitable. Use this skill whenever the user wants to study, decode, reverse-engineer, or replicate a specific Polymarket wallet's behavior, mentions wallet addresses (e.g., gabagool22, PBbot1, 0x1d00..., k9Q2mX4L8A7ZP3R), asks "how does this trader make money", wants to extract a strategy from on-chain data, or needs to extend the local `decode_polymarket_wallet.py` script. Also trigger for forensic questions about Polymarket: "is this wallet a bot", "what's their bias", "what size do they trade", "when do they enter/exit". This is forensic and historical â€” for live mirroring use `polymarket-copy-trading-bot` instead.
+description: "Decode and analyze Polymarket trader wallets via Polygon on-chain data"
 ---
 
 # Polymarket Wallet Forensics

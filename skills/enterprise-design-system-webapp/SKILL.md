@@ -1,6 +1,6 @@
 ---
 name: enterprise-design-system-webapp
-description: Create and enforce an enterprise-grade web design system for marketing and product routes. Use when defining tokens, typography, component primitives, responsiveness, and accessibility rules.
+description: "Create and enforce an enterprise-grade web design system for marketing"
 ---
 
 Apply tokenized design decisions before page-specific styling.

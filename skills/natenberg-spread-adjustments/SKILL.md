@@ -1,6 +1,6 @@
 ---
 name: natenberg-spread-adjustments
-description: Decides whether to adjust a delta neutral option spread that has drifted, which of the three adjustment routes to take (underlying contracts, selling more options, buying the opposing options), how often to rehedge, and how to submit the order so the market does not take the edge back. Produces an executable order set, the resulting position delta, and a stated adjustment policy with its delta limit. Routes here on "my spread moved against me, what now", "should I adjust or leave it", "how often should I rehedge", "my delta drifted, fix it", "should I leg into this or use a spread order", "I keep getting bigger every time I adjust". From Sheldon Natenberg, Option Volatility and Pricing, Chapters 8 and 9.
+description: "Decides whether to adjust a delta neutral option spread that has drifted"
 ---
 
 # Natenberg Spread Adjustments

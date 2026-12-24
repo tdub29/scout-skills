@@ -1,6 +1,6 @@
 ---
 name: fitschen-trade-like-it-backtests
-description: Run a Build-Rebuild-and-Compare (BRAC) robustness gate on a backtested trading strategy before trading it live. Use when someone says a strategy "looks great in the backtest," asks whether it's curve-fit, wants a pass/fail check before risking real money, wants to estimate curve-fitting without sacrificing data to a holdout, is scoring/ranking setups (bar-scoring), or is about to trust a single chart/anecdote as proof of an edge. Triggers include "will this trade the same live as it backtested," "run a BRAC test," "is this over-optimized," "out-of-sample without wasting data," "pass/fail gate for a backtested edge," "develop a strategy so real-time matches the backtest."
+description: "Fitschen BRAC walk-forward overfitting check before live trading"
 ---
 
 # Trade Like It Back-Tests (BRAC)

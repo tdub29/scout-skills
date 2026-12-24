@@ -1,6 +1,6 @@
 ---
 name: rrg-relative-rotation
-description: Read and build a Relative Rotation Graph â€” plot a universe's members on JdK RS-Ratio (x) versus JdK RS-Momentum (y) around a benchmark anchored at 100,100, identify which of the four quadrants each name sits in, and use the clockwise Leading to Weakening to Lagging to Improving rotation plus tail length and direction to decide overweight, underweight, and (most importantly) what to avoid. Use when asked "which sectors should I overweight," "read this RRG," "is this sector rotation real," "what does the bottom-right quadrant mean," "how do I compare relative strength across a whole universe," "what should I sell/avoid," or when someone asks for "your top five picks" in a universe. From Julius de Kempenaer in Paul Ciana (ed.), New Frontiers in Technical Analysis, Chapter 2.
+description: "Read and build a Relative Rotation Graph â€” plot a universe's members on JdK"
 ---
 
 # Relative Rotation Graphs

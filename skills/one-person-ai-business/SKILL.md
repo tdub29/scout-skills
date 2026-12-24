@@ -1,11 +1,6 @@
 ---
 name: one-person-ai-business
-description: >-
-  Design and run a one-person business as five bounded agent lanes - each agent
-  one job, all reading one shared business brain, with bounded memory, schedules,
-  spend caps, and money/outside-world actions held behind human approval. Use for
-  a one-person business, a solo AI business system, agent lane design, building a
-  business brain, or scaling a solo business with agents.
+description: "Design and run a one-person business as five bounded agent lanes"
 metadata:
   version: 1.0.0
   source: "EXM7777/one-person-ai-business (X article, 2026-07-25, sponsored)"

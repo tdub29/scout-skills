@@ -1,6 +1,6 @@
 ---
 name: project-context
-description: Create and maintain personal project notes in the life KB, and retrieve current project state before planning or executing. Use when Trevor asks "what do we know about this project", "where did I leave off", "what's blocking X", asks to break a project into milestones or next actions, records a decision and its rationale, or when a session is about to act on a personal project and needs its current state rather than a stale summary.
+description: "Create and maintain personal project notes in the life KB"
 version: 1.0.0
 tags: [projects, decisions, milestones, context]
 ---

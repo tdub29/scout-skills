@@ -1,6 +1,6 @@
 ---
 name: rule-writing
-description: Write React Doctor rules from a validated rule contract. Use when implementing oxlint plugin rules, planning AST/scope/control-flow detection, designing adversarial tests, adding utilities, or updating rule registration.
+description: "Write React Doctor rules from a validated rule contract"
 ---
 
 # Rule Writing

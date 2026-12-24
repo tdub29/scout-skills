@@ -2,33 +2,33 @@
 
 Browse by the task you want to do. Each bundle has one primary category for navigation; categories make no authorship or licensing claim.
 
-824 skill bundles across 15 categories. Descriptions come from SKILL.md frontmatter and are shortened for browsing.
+839 skill bundles across 15 categories. Descriptions come from SKILL.md frontmatter and are shortened for browsing.
 
 | Category | Bundles |
 | --- | ---: |
 | [Sports and fantasy](sports-and-fantasy.md) | 23 |
-| [Finance and trading](finance-and-trading.md) | 69 |
-| [Careers and job search](careers-and-job-search.md) | 27 |
-| [Security and compliance](security-and-compliance.md) | 44 |
-| [Animation and web effects](animation-and-web-effects.md) | 56 |
-| [Images, video and audio](images-video-and-audio.md) | 45 |
-| [Design and interfaces](design-and-interfaces.md) | 94 |
-| [Data and analytics](data-and-analytics.md) | 65 |
-| [Marketing and growth](marketing-and-growth.md) | 90 |
-| [Agents, skills and workflows](agents-skills-and-workflows.md) | 72 |
-| [Software engineering](software-engineering.md) | 77 |
-| [Business, product and operations](business-product-and-operations.md) | 49 |
-| [Writing and documents](writing-and-documents.md) | 35 |
-| [Personal health and productivity](personal-health-and-productivity.md) | 12 |
-| [Research and decisions](research-and-decisions.md) | 66 |
+| [Finance and trading](finance-and-trading.md) | 65 |
+| [Careers and job search](careers-and-job-search.md) | 26 |
+| [Security and compliance](security-and-compliance.md) | 43 |
+| [Animation and web effects](animation-and-web-effects.md) | 50 |
+| [Images, video and audio](images-video-and-audio.md) | 44 |
+| [Design and interfaces](design-and-interfaces.md) | 99 |
+| [Data and analytics](data-and-analytics.md) | 66 |
+| [Marketing and growth](marketing-and-growth.md) | 82 |
+| [Agents, skills and workflows](agents-skills-and-workflows.md) | 73 |
+| [Software engineering](software-engineering.md) | 82 |
+| [Business, product and operations](business-product-and-operations.md) | 50 |
+| [Writing and documents](writing-and-documents.md) | 37 |
+| [Personal health and productivity](personal-health-and-productivity.md) | 14 |
+| [Research and decisions](research-and-decisions.md) | 85 |
 
 ## Recorded origins
 
 | Label | Bundles |
 | --- | ---: |
-| Imported; modification history unverified | 542 |
-| Adapted from recorded sources | 114 |
-| Local creation claim; unverified | 120 |
+| Imported; modification history unverified | 543 |
+| Adapted from recorded sources | 120 |
+| Local creation claim; unverified | 128 |
 | Origin unresolved | 48 |
 
 These labels describe recorded provenance, not license clearance or certified original authorship. Each category lists recorded upstream source links and revisions where available. See [provenance](../../PROVENANCE.md), [third-party notices](../../THIRD_PARTY_NOTICES.md), and [how to review and update skills](../UPDATING.md).

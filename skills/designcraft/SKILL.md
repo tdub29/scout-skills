@@ -1,6 +1,6 @@
 ---
 name: designcraft
-description: Drive DesignCraft, the open-source InDesign-style page layout app, from an agent over its CLI, MCP server or JSON control channel. Use when laying out print pages, magazines, flyers, brochures or books with frames, threaded text, paragraph styles, swatches and data merge, or converting IDML, DOCX or CSV into PDF/X-4, PDF/A, PNG or EPUB output.
+description: "Drive DesignCraft, the open-source InDesign-style page layout app"
 ---
 
 # DesignCraft

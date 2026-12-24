@@ -1,6 +1,6 @@
 ---
 name: planning-with-files-de
-description: "Manus-artiges Dateiplanungssystem zur Organisation und Verfolgung des Fortschritts komplexer Aufgaben. Erstellt task_plan.md, findings.md und progress.md. Wird verwendet, wenn der Benutzer plant, zerlegt oder organisiert: mehrstufige Projekte, Forschungsaufgaben oder Arbeiten mit Ã¼ber 5 Tool-Aufrufen. UnterstÃ¼tzt automatische Sitzungswiederherstellung nach /clear. AuslÃ¶ser: Aufgabenplanung, Projektplanung, Arbeitsplan erstellen, Aufgaben analysieren, Projekt organisieren, Fortschritt verfolgen, Mehrstufige Planung, Hilf mir bei der Planung, Projekt zerlegen"
+description: "Manus-artiges Dateiplanungssystem zur Organisation und Verfolgung des"
 user-invocable: true
 allowed-tools: "Read Write Edit Bash Glob Grep"
 hooks:

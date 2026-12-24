@@ -1,6 +1,6 @@
 ---
 name: design
-description: "Brand assets: logos, identity, icons, decks. Not UI."
+description: "UI/UX design intelligence for web, mobile, and desktop"
 argument-hint: "[design-type] [context]"
 license: MIT
 metadata:

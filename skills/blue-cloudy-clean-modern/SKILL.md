@@ -1,6 +1,6 @@
 ---
 name: blue-cloudy-clean-modern
-description: "Create a clean modern design system with a luminous blue sky atmosphere, soft drifting cloud light, minimal white framing, and serene premium typography."
+description: "Create a clean modern design system with a luminous blue sky atmosphere"
 ---
 
 # Blue Cloudy Clean Modern Skill

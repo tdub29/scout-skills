@@ -1,6 +1,6 @@
 ---
 name: trend-hijacking
-description: "When the user wants to grow a product with short-form video by plugging it into entertainment trends that already have millions of views, instead of explaining features. Also use when the user mentions 'trend hijacking,' 'trendjacking,' 'ride a trend,' 'viral trend for my product,' 'TikTok trend marketing,' 'Reels trend,' 'meme marketing,' 'make my product go viral,' 'organic short-form growth,' 'why won't my videos take off,' or 'how do brands blow up on TikTok.' Use to match a trend's emotional engine to the product's core tension, make the product the punchline of the format instead of a pitch, and run one format on repeat until the algorithm rewards it. For the ongoing cadence/automation of this, see marketing-loops. For the content-calendar and platform mechanics, see social."
+description: "Grow a product with short-form video by plugging it into entertainment trends"
 metadata:
   version: 1.0.0
 ---

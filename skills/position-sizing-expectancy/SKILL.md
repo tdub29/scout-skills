@@ -1,6 +1,6 @@
 ---
 name: position-sizing-expectancy
-description: Size trades and grade a system's edge using Van Tharp's R-multiples, expectancy, and position-sizing models. Use for position sizing, expectancy, R-multiple, R multiple, system quality number, SQN, percent risk, fixed fractional, risk per trade, low-risk idea, trade objectives, money management, and bet sizing questions.
+description: "Size trades and grade a system's edge using Van Tharp's R-multiples"
 ---
 
 # Position Sizing and Expectancy

@@ -1,7 +1,7 @@
 ---
 name: powerbi-expert
 version: 1.0.0
-description: Expert-level Power BI, DAX, M language, data modeling, Power Query, report design, and paginated reports
+description: "Expert-level Power BI, DAX, M language, data modeling, Power Query"
 category: data
 author: PCL Team
 license: Apache-2.0

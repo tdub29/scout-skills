@@ -1,6 +1,6 @@
 ---
 name: content-strategy
-description: "Pick which topics to produce, editorial calendar"
+description: "Plan content, or asks which topic or piece to prioritize, what to write about"
 metadata:
   version: 2.1.0
 ---

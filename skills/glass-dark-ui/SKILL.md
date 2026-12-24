@@ -1,6 +1,6 @@
 ---
 name: glass-dark-ui
-description: "Dark glassmorphism. Frosted blur, gradient-border cards."
+description: "Build dark-mode glassmorphism interfaces with readable contrast"
 ---
 
 # Glass Dark UI Skill

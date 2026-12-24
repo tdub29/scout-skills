@@ -1,6 +1,6 @@
 ---
 name: progressive-blur
-description: Create a layered CSS progressive blur (top or bottom) using multiple backdrop-filter masks for depth and softness. Use when asked for â€œprogressive blurâ€, â€œgradient blur overlayâ€, or stepped blur masks that fade from an edge of the viewport.
+description: "Create a layered CSS progressive blur (top or bottom) using multiple"
 ---
 
 # Progressive Blur Skill

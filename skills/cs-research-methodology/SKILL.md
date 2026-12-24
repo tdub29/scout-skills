@@ -1,6 +1,6 @@
 ---
 name: cs-research-methodology
-description: Conduct a literature review and develop a CS research proposal. Use when asked to review a research area, find gaps in existing work, and propose a novel research contribution. The output is a research proposal identifying an assumption to challenge (the "bit flip") and how to validate it.
+description: "Conduct a literature review and develop a CS research proposal"
 ---
 
 # CS Research Methodology

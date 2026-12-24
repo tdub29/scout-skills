@@ -1,6 +1,6 @@
 ---
 name: dynasty-replacement-level
-description: Use before valuing any bench player, backup, or depth piece in a dynasty league, and whenever someone proposes trading FOR depth. Triggers on "what is my QB2 worth", "should I keep a backup QB", "is my bench any good", "do I need a handcuff", "what can I get off waivers", "who is available", "should I stream", "is this player droppable", "am I too deep at TE", "trade my surplus", "what does depth cost me", "replacement level", "waiver wire", "FAAB", "free agent pool". Prices every rostered player against what is FREE, which is the only baseline that makes depth valuation honest.
+description: "Use before valuing any bench player, backup, or depth piece in a dynasty"
 ---
 
 # Replacement level, and the free-agent channel

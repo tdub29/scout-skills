@@ -1,6 +1,6 @@
 ---
 name: dark-blue-contrasting-clean
-description: "Cobalt gradient blocks, framed rails, hard contrast."
+description: "Create a dark-blue clean design system with strong contrast"
 ---
 
 # Dark Blue Contrasting Clean Skill

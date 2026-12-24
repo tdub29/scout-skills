@@ -1,6 +1,6 @@
 ---
 name: project-referee
-description: Critiques ML conference papers with reviewer-style feedback. Use when users want to anticipate reviewer concerns, identify weaknesses, check claim-evidence gaps, or find missing citations.
+description: "Critiques ML conference papers with reviewer-style feedback"
 ---
 
 # Project Referee

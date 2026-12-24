@@ -1,6 +1,6 @@
 ---
 name: webgl-landing-steering
-description: Use when creating or refining WebGL-heavy landing pages and you need to steer toward a specific visual outcome (premium, technical, playful, cinematic) while balancing conversion clarity, performance, and implementation complexity.
+description: "Choose WebGL effects and interactions for a landing page"
 ---
 
 # WebGL Landing Steering Skill

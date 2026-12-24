@@ -1,6 +1,6 @@
 ---
 name: remotion-best-practices
-description: "Remotion video-in-React authoring rules"
+description: "Best practices for Remotion"
 metadata:
   tags: remotion, video, react, animation, composition
 ---

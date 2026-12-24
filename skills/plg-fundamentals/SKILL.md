@@ -1,6 +1,6 @@
 ---
 name: plg-fundamentals
-description: Help users master the transition from sales-led to product-led growth by leveraging the product itself as the primary vehicle for customer education and revenue generation.
+description: "Master the transition from sales-led to product-led growth by leveraging"
 ---
 
 # PLG Fundamentals

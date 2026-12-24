@@ -1,6 +1,6 @@
 ---
 name: find-arbitrage-opps
-description: Find arbitrage opportunities across exchanges by comparing prices for fungible token pairs like BTC/WBTC and USDT/USDC.
+description: "Find arbitrage opportunities across exchanges by comparing prices for fungible"
 metadata:
   author: hummingbot
 ---

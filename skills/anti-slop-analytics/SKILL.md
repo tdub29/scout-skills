@@ -1,9 +1,6 @@
 ---
 name: anti-slop-analytics
-description: >
-  Review sports figures, tables, notebooks, and reports for chartjunk, fake
-  certainty, cropped axes, baseline erasure, metric laundering, and weak
-  reproducibility. Use when asked to clean up or audit analytical presentation.
+description: "Review sports figures, tables, notebooks, and reports for chartjunk"
 license: MIT
 metadata:
   version: "0.12.0"

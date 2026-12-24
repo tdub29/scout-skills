@@ -1,6 +1,6 @@
 ---
 name: co-marketing
-description: "Find partners for joint campaigns and cross-promo"
+description: "Co-marketing partners or joint campaigns, or asks whether a partner fits"
 metadata:
   version: 2.0.0
 ---

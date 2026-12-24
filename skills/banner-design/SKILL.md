@@ -1,6 +1,6 @@
 ---
 name: banner-design
-description: "Social, ad and print banners with AI-made visuals."
+description: "UI/UX design intelligence for web, mobile, and desktop"
 argument-hint: "[platform] [style] [dimensions]"
 license: MIT
 metadata:

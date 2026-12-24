@@ -1,6 +1,6 @@
 ---
 name: optimize-web-animations
-description: "Animation perf: jank, memory leaks, pause offscreen"
+description: "Profile, audit, and optimize frontend page performance with emphasis"
 ---
 
 # Optimize Web Animations

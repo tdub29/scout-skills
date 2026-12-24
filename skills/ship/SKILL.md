@@ -1,6 +1,6 @@
 ---
 name: ship
-description: Take the current branch from done-coding to merge-ready in one pass â€” review the diff against AGENTS.md, deslop, commit and push, open a PR using rule-validate's PR copy, then babysit until mergeable. Use when the user types `/ship` or asks to ship, finalize, or land the current branch.
+description: "Take the current branch from done-coding to merge-ready in one pass â€” review"
 disable-model-invocation: true
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: ingest
-description: When you paste raw human input â€” a call transcript (Grain, Zoom, Granola, Fathom), a text or email from a client/partner/friend, a voice-memo dump, or meeting notes â€” and want it converted into structured work. Extracts decisions, action items (yours vs theirs), bugs/feature requests, and facts worth keeping; files GitHub issues in the right repo, captures to the second-brain vault, and drafts (never sends) the reply. Triggers on "/ingest", "ingest this", "here's my call with X," "here's the transcript," "this is from [person]," "[person] asked me this," "from [person]:", a pasted transcript with speaker labels, or a forwarded client message that clearly expects processing. Personâ†’project routing lives in a private config; unknown senders get asked about once, then remembered.
+description: "When you paste raw human input - a call transcript (Grain, Zoom, Granola"
 metadata:
   version: 0.1.0
 ---

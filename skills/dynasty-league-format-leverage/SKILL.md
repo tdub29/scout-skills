@@ -1,6 +1,6 @@
 ---
 name: dynasty-league-format-leverage
-description: Use BEFORE applying any dynasty heuristic, to recompute title-odds ceiling, seed values, replacement level, and positional scarcity from this league's own slot counts and playoff field. Triggers on "does league size change this", "is the number 1 seed worth chasing", "should I push for a bye", "what are the playoff odds", "how many QBs should I roster", "is my third QB worth anything", "how good do I need to be to win", "what's a realistic title percentage", "does 6 of 10 making playoffs matter", "is this advice right for a 10-team league", "taxi squad value", "how many wins do I need", "what does the format change", "seed value", "replacement level", "positional scarcity", "is 30% title odds realistic", "should I trade for a starter to make the playoffs".
+description: "Use BEFORE applying any dynasty heuristic, to recompute title-odds ceiling"
 ---
 
 # League format leverage

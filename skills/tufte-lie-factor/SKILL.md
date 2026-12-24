@@ -1,6 +1,6 @@
 ---
 name: tufte-lie-factor
-description: Apply Edward Tufte's Lie Factor metric from *The Visual Display of Quantitative Information* to detect and quantify visual distortion in charts â€” the ratio of (size of effect shown in the graphic) to (size of effect in the data), which should land between 0.95 and 1.05 for an honest graphic. Use whenever the user wants a chart audited for misleading scaling, asks "is this graph honest," debates whether a truncated y-axis, 3D effect, area encoding, or aspect-ratio change is fair, says "this looks dramatic but the numbers are barely different," "the bars look 10x taller but it's only a 20% increase," "audit my dashboard for distortion," "did our CEO's earnings chart lie," or wants a publication-readiness check before a chart ships. Also trigger when the user shares a screenshot of a chart from news, social media, an annual report, or a competitor and asks if it's misleading, or when they're worried their *own* chart accidentally distorts. Output is a numerical Lie Factor score per visual element + a flagged list of the specific distortion mechanism (truncated axis, area-amplified linear quantity, perspective tilt, aspect-ratio compression, dual-axis mismatch, etc.) + a corrected redraw spec. Do NOT trigger for chart *type* selection (use a general data-viz skill) or pure aesthetic critique (use a design skill) â€” this skill is exclusively about whether the visual encoding tells the numerical truth.
+description: "Compare the size of a graphical effect with the actual data change"
 ---
 
 # Tufte: Lie Factor

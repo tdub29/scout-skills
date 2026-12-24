@@ -1,6 +1,6 @@
 ---
 name: atmosphere-background
-description: "Create a dark atmospheric background with drifting vertical light folds, screen-blended glow, and a concentrated luminous corner or lower-edge bloom."
+description: "Create a dark atmospheric background with drifting vertical light folds"
 ---
 
 # Atmosphere Background Skill

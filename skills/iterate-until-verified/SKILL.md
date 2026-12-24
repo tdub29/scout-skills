@@ -1,6 +1,6 @@
 ---
 name: iterate-until-verified
-description: Apply a prompt-agnostic execution and verification loop to any substantial task while preserving the original request. Use when the user asks to fan out work, use subagents or independent reviewers, loop until done, benchmark against references, apply a harsh critic, compare candidates blind, improve an existing prompt with verification, or continue until explicit quality gates pass.
+description: "Apply a prompt-agnostic execution and verification loop to any substantial"
 ---
 
 # Iterate Until Verified

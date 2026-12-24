@@ -1,6 +1,6 @@
 ---
 name: cinematic-gsap-lenis-motion-system
-description: "GSAP plus Lenis scroll motion for luxury sites"
+description: "Create premium cinematic web motion systems with GSAP, ScrollTrigger"
 ---
 
 # Cinematic GSAP Lenis Motion System

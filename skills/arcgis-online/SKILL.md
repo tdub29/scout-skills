@@ -1,7 +1,6 @@
 ---
 name: arcgis-online
-description: |
-  ArcGIS Online integration. Manage data, records, and automate workflows. Use when the user wants to interact with ArcGIS Online data.
+description: "ArcGIS Online integration. Manage data, records, and automate workflows"
 compatibility: Requires network access and a valid Membrane account (Free tier supported).
 license: MIT
 homepage: https://getmembrane.com

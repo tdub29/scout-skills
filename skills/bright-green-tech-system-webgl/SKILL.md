@@ -1,6 +1,6 @@
 ---
 name: bright-green-tech-system-webgl
-description: "Create a bright-green technical design system with structured split layouts, hard-framed dark surfaces, mono utility labels, and a prominent WebGL visualization zone."
+description: "Create a bright-green technical design system with structured split layouts"
 ---
 
 # Bright Green Tech System WebGL Skill

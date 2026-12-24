@@ -1,6 +1,6 @@
 ---
 name: polymarket-copy-trading-bot
-description: TypeScript bot that monitors a Polymarket wallet and mirrors BUY trades to your own account via the Polymarket CLOB API on Polygon.
+description: "TypeScript bot that monitors a Polymarket wallet and mirrors BUY trades"
 triggers:
   - set up polymarket copy trading bot
   - mirror polymarket trades automatically

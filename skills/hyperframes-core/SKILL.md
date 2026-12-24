@@ -1,6 +1,6 @@
 ---
 name: hyperframes-core
-description: "HyperFrames composition contract: structure, data-* timing, clip and tracks, deterministic render, validation."
+description: "HyperFrames HTML-to-video contract: data-start timing, tracks, render"
 ---
 
 # HyperFrames Core

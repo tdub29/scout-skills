@@ -1,6 +1,6 @@
 ---
 name: legal-essentials
-description: Understand and handle essential legal matters for a solopreneur business. Use when forming a business entity, protecting intellectual property, writing contracts, understanding liability, or navigating basic legal requirements. Covers business structure selection, contracts and terms of service, IP protection basics, and when to hire a lawyer. Not legal advice â€” consult a lawyer for specific situations. Trigger on "legal", "business entity", "LLC", "contracts", "terms of service", "intellectual property", "liability", "legal protection".
+description: "Understand and handle essential legal matters for a solopreneur business"
 ---
 
 # Legal Essentials

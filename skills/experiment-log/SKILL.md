@@ -1,9 +1,6 @@
 ---
 name: experiment-log
-description: >
-  Record sports-modeling experiments with the hypothesis, data cut, validation
-  charter, metrics, leakage status, decision, commands, and artifacts. Use for
-  trials, model comparisons, and reproducible research history.
+description: "Record sports-modeling experiments with the hypothesis, data cut"
 license: MIT
 metadata:
   version: "0.12.0"

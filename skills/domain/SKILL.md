@@ -1,6 +1,6 @@
 ---
 name: domain
-description: "Brainstorm and check .com domain availability."
+description: "Brainstorm and check available .com domains for a new project - brand naming"
 metadata:
   version: 0.2.0
 ---

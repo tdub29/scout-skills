@@ -1,16 +1,6 @@
 ---
 name: ai-image-prompts-skill
-description: |
-  Recommend curated prompts from a 10,000+ real-world image generation prompt library.
-  Works with ANY AI image model â€” Nano Banana Pro, Nano Banana 2, Seedream 5.0, GPT Image 1.5,
-  Midjourney, DALL-E 3, Flux, Stable Diffusion, and more.
-
-  Use this skill when users want to:
-  - Find proven image generation prompts (any model)
-  - Get prompt inspiration for portraits, products, social media, posters, etc.
-  - Create illustrations for articles, videos, podcasts, or marketing content
-  - Browse categorized prompt templates with sample images
-  - Translate and understand prompt techniques
+description: "Find curated prompts from a collection of 10,000+ real-world image prompts"
 platforms:
   - openclaw
   - claude-code

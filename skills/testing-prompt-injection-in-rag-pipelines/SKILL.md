@@ -1,6 +1,6 @@
 ---
 name: testing-prompt-injection-in-rag-pipelines
-description: Probe RAG applications for prompt injection via poisoned retrieved context and embedding manipulation.
+description: "Probe RAG applications for prompt injection via poisoned retrieved context"
 domain: cybersecurity
 subdomain: ai-security
 tags:

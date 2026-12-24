@@ -1,6 +1,6 @@
 ---
 name: offers
-description: "Design what you sell: bonuses, guarantee, payment."
+description: "Design or improve the offer itself, or asks why it isn't selling or how to add"
 metadata:
   version: 1.0.0
 ---

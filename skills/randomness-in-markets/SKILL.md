@@ -1,6 +1,6 @@
 ---
 name: randomness-in-markets
-description: The luck-versus-skill epistemics layer for evaluating any trading strategy, track record, or claimed edge, distilled from Nassim Taleb's "Fooled by Randomness" (2005). Separates noise from signal in short records, corrects for survivorship bias, tests whether a payoff is skewed so that frequent small wins hide a rare ruin, and applies the problem of induction, alternative-histories thinking, and the asymmetry of rare events. Use before trusting a performance number, sizing a bet, or judging whether someone "was right because they made money." Triggers: randomness, survivorship bias, luck vs skill, noise vs signal, black swan, rare events, track record, alternative histories, ergodicity, problem of induction, skewed payoff, fooled by randomness, sample size, base rate, peso problem, blowup risk, data mining, backtest overfit, is this edge real.
+description: "Statistically separate trading skill from luck in noisy market returns"
 ---
 
 # Randomness in Markets

@@ -1,6 +1,6 @@
 ---
 name: ai-writing-detection
-description: Use when writing or editing resumes, cover letters, LinkedIn, or other job materials to sound human and avoid AI-detection patternsâ€”em dash overuse, clichÃ© openers, filler words, and robotic transitions.
+description: "Writing or editing resumes, cover letters, LinkedIn, or other job materials"
 ---
 
 # AI writing detection (resume and professional writing)

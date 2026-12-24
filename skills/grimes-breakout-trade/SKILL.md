@@ -1,6 +1,6 @@
 ---
 name: grimes-breakout-trade
-description: Judge and trade the transition from trading range to trend around a support/resistance breakout â€” Adam Grimes' breakout-quality screen, breakout-base pre-entry (three trigger options with an adverse-selection tradeoff), two-stage stop, and the failed-breakout ("turkey shoot") read of the first reaction. Use when a market is coiling into a well-tested level and the question is whether a breakout is worth trading before it happens; when deciding whether to bid the base, wait for a spring/upthrust, or just get filled; when a breakout just occurred and the question is where the stop goes; or when the first bar after a breakout reverses hard and you need to read whether it's failing or just a normal pullback. Triggers: breakout trade, breakout base, turkey shoot, failed breakout, spring, upthrust, trading range to trend, is this breakout real, prebreakout accumulation, gap through resistance.
+description: "Grimes breakout setup: resistance levels, failure tests, entry rules"
 ---
 
 # Grimes Breakout Trade: Trading Range to Trend

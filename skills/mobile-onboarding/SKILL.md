@@ -1,10 +1,6 @@
 ---
 name: mobile-onboarding
-description: |
-  A multi-screen mobile onboarding flow rendered as three phone frames
-  side by side â€” splash, value-prop, sign-in. Status bar, swipe dots,
-  primary CTA. Use when the brief mentions "mobile onboarding", "iOS
-  onboarding", "phone signup", or "ç§»åŠ¨ç«¯å¼•å¯¼".
+description: "A multi-screen mobile onboarding flow rendered as three phone frames side"
 triggers:
   - "mobile onboarding"
   - "ios onboarding"

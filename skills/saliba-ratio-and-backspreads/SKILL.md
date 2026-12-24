@@ -1,6 +1,6 @@
 ---
 name: saliba-ratio-and-backspreads
-description: Trade complex views combining direction, implied volatility and timing with ratio spreads (sell more than you buy â€” net short options, short vega, positive theta, for low-magnitude contratrend moves with falling IV or the passage of time) and backspreads (buy more than you sell â€” net long options, long gamma, long vega, negative theta, for high-velocity high-magnitude moves in a short window, ideal for breakouts from low-volatility ranges). Use when asked "how do I trade a bounce that will take time," "how do I position for a breakout from this coiled range," "what's a 1x2 spread," "backspread vs ratio spread," "how do I get long gamma cheaply," or "I'm bullish but only mildly and vol is high." From Anthony J. Saliba, Option Spread Strategies, Chapters 7 and 8.
+description: "Trade complex views combining direction, implied volatility and timing"
 ---
 
 # Saliba Ratio Spreads and Backspreads

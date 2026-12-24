@@ -1,9 +1,6 @@
 ---
 name: eda-sports
-description: >
-  Exploratory data analysis for user-provided sports data: grain, key integrity,
-  coverage, missingness, entity balance, base rates, outliers, structural breaks,
-  and leakage red flags. Use before feature engineering or model fitting.
+description: "Exploratory data analysis for user-provided sports data: grain, key integrity"
 license: MIT
 metadata:
   version: "0.12.0"

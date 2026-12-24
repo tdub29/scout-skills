@@ -1,6 +1,6 @@
 ---
 name: calibration-check
-description: Evaluate whether sports-model probabilities match observed frequencies. Use for Brier score, log loss, reliability bins, ECE, segment checks, and recalibration decisions.
+description: "Check whether sports-model probabilities can be trusted and shown"
 metadata:
   version: "0.12.0"
 ---

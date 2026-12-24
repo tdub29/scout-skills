@@ -1,6 +1,6 @@
 ---
 name: web-technique-to-skill
-description: Turn a visual or interaction technique you already built into a reusable web-design skill, by isolating the one mechanism that makes it work, separating it from the staging it happens to sit in, and packaging it with a demo that proves it. Covers finding the mechanism, anchoring every rule to the failure it prevents, carrying real numbers instead of adjectives, keeping the expensive gotchas, declaring the boundary against neighbouring skills, and browser-verifying before claiming it works. Use when a page, canvas scene, shader, scroll effect, layout system, or hover interaction turned out well and should become a skill rather than staying in one project.
+description: "Package a web technique as a reusable skill"
 ---
 
 # Web Technique to Skill

@@ -1,6 +1,6 @@
 ---
 name: cinematic-scroll-storytelling
-description: "Lenis plus GSAP scroll page: sticky stacks, parallax"
+description: "Create cinematic scroll-driven landing pages with Lenis smooth scrolling"
 ---
 
 # Cinematic Scroll Storytelling

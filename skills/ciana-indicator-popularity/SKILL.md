@@ -1,6 +1,6 @@
 ---
 name: ciana-indicator-popularity
-description: Choose a starter indicator set on evidence of what practitioners actually use (RSI ~44%, MACD ~22%, Bollinger ~12%, Stochastics ~9%, DMI ~5%, Ichimoku ~5%, Volume-at-Time ~3% of terminal usage worldwide) and on the rule that the set should span DIFFERENT objectives â€” one smoothing study, one momentum study, one distribution study â€” rather than three that measure the same thing. Also covers regional chart-type preference (bar vs line vs candle vs log). Use when asked "which indicators should I use," "what indicators do professionals actually use," "is RSI or MACD better," "how many indicators should be on my chart," "why are my indicators all saying the same thing," or when someone is stacking redundant oscillators. From Paul Ciana, New Frontiers in Technical Analysis, Chapter 1.
+description: "Choose a starter indicator set on evidence of what practitioners actually use"
 ---
 
 # Ciana Indicator Popularity

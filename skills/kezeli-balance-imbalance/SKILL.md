@@ -1,6 +1,6 @@
 ---
 name: kezeli-balance-imbalance
-description: Classify what a market is doing right now into one of two mutually exclusive phases â€” horizontal/balanced (moving through time, supply meeting everyone's needs) or vertical/imbalanced (moving through price, favoring buyers or sellers) â€” then into one of only three segments (nontrending, uptrending, downtrending) so the matching tactic can be applied, on the premise that balance leads to imbalance and back again. Use when asked "is this a trend or a range," "should I be fading or following here," "what regime is this market in," "why do my breakout rules lose money in this tape," "how do I make discretionary trading rules-based," or before choosing any strategy that assumes trend or mean reversion. From Andrew Kezeli in Paul Ciana (ed.), New Frontiers in Technical Analysis, Chapter 5.
+description: "Classify what a market is doing right now into one of two mutually exclusive"
 ---
 
 # Kezeli Balance and Imbalance

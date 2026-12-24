@@ -1,6 +1,6 @@
 ---
 name: dynasty-rebuild-clock
-description: Use when running or auditing a dynasty rebuild on a fixed schedule. Triggers on "I'm rebuilding, what now", "who do I sell first", "what order do I sell in", "when do I flip", "is my rebuild working", "am I still rebuilding", "how long will this take", "should I keep selling", "when do I stop tanking", "should I buy or hold during a rebuild", "am I in a perpetual rebuild", "how do I know the rebuild is done", "should I tank this year". Governs sell order, flip triggers, progress gates, and the termination rule. For the horizon math that justifies rebuilding at all, see dynasty-championship-equity-horizon. For whether you should be rebuilding, see dynasty-roster-phase-diagnosis.
+description: "Running or auditing a dynasty rebuild on a fixed schedule"
 ---
 
 # Dynasty rebuild clock

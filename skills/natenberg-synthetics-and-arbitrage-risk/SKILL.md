@@ -1,6 +1,6 @@
 ---
 name: natenberg-synthetics-and-arbitrage-risk
-description: Prices any supposedly locked option relationship (a synthetic, a conversion, a reversal, a box, a jelly roll, a time box) against put-call parity, then audits it against the five named ways the lock fails. Produces a fair value, a cash-flow table, a locked-in profit number, and a go/no-go plus size decision. Routes here on "what is a conversion worth", "is this arbitrage really riskless", "put call parity check", "what can go wrong with a reversal", "price this box", "what is a jelly roll", "am I short the synthetic here", "pin risk", "back out the fair call price from the put", "can I fill this leg synthetically", "why is my futures conversion not delta neutral". Payoff pictures for these structures belong to `options-payoff`; early exercise belongs to `natenberg-early-exercise`. From Sheldon Natenberg, Option Volatility and Pricing, Chapter 11.
+description: "Price synthetic options, conversions, reversals, box spreads, arb risk"
 ---
 # Natenberg Synthetics and Arbitrage Risk
 ## What this decides

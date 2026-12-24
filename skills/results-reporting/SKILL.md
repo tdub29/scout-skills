@@ -1,9 +1,6 @@
 ---
 name: results-reporting
-description: >
-  Report sports analysis and modeling results with the question, data, methods,
-  validation, baselines, metrics, interpretation, limits, figures, and
-  reproduction pointers. Use for research notes, reports, and final answers.
+description: "Report sports analysis and modeling results with the question, data, methods"
 license: MIT
 metadata:
   version: "0.12.0"

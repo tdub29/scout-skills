@@ -1,8 +1,6 @@
 ---
 name: environment-setup
-description: >
-  Create and verify a portable Python environment for sports analysis. Use for
-  machine setup, onboarding, dependency diagnosis, or reproducibility checks.
+description: "Create and verify a portable Python environment for sports analysis"
 license: MIT
 metadata:
   version: "0.12.0"

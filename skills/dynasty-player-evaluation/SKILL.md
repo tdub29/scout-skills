@@ -1,6 +1,6 @@
 ---
 name: dynasty-player-evaluation
-description: Use when the question is about a SPECIFIC player rather than a roster strategy, and whenever you are about to use a draft pick or pick a target off a list. Triggers on "who should I draft", "is X a buy", "what do you think of player Y", "is he a breakout candidate", "should I believe this projection", "who do I take at 1.05", "is this rookie good", "prospect profile", "is he overvalued", "why is he ranked so high", "which of these two", "is the market wrong on him". Separates what this tool can actually measure about a player from what it cannot, so an agent never fabricates scouting it does not have.
+description: "The question is about a SPECIFIC player rather than a roster strategy"
 ---
 
 # Evaluating one player

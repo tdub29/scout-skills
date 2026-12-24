@@ -1,6 +1,6 @@
 ---
 name: corner-lasers
-description: "Create a corner-anchored laser composition with thin beams, a bright emitter node, bloom, and atmospheric glow or fog."
+description: "Create a corner-anchored laser composition with thin beams"
 ---
 
 # Corner Lasers Skill

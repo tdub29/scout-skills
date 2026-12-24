@@ -1,6 +1,6 @@
 ---
 name: funky-purple-container-tech
-description: "Visual style: dark shells, fuchsia, playful 3D"
+description: "Create a dark container-led technical design system with fuchsia-purple"
 ---
 
 # Funky Purple Container Tech Skill

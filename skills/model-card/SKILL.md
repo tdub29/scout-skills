@@ -1,9 +1,6 @@
 ---
 name: model-card
-description: >
-  Write a durable sports model card covering identity, intended use, target,
-  decision time, data, features, baselines, validation, results, limits,
-  maintenance, and kill conditions. Use when freezing or sharing a model.
+description: "Sports model card: target, decision time, data, baseline, kill criteria"
 license: MIT
 metadata:
   version: "0.12.0"

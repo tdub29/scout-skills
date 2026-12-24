@@ -1,6 +1,6 @@
 ---
 name: prose-editing
-description: Apply Zinsser, Clark, Williams/Bizup, and Pinker prose-editing frameworks for wordiness, clutter, clarity, voice, unity, leads/endings, abstraction, nut graf, sentence rhythm, verb strength, characters/actions, cohesion, concision, emphasis, classic style, curse of knowledge, syntax ambiguity, and usage disputes. Triggers: tighten prose, cut clutter, wordy, bureaucratic, corporate, weak opening, flat ending, unfocused, wanders, too abstract, nut graf, gold coins, choppy rhythm, passive, noun-heavy, doesn't flow, buried point, expert prose confusing, split infinitive, usage myth. Load the matching reference file when a specific framework is needed. Do NOT trigger for brand/marketing persuasion (`copywriting`), full documentation structure (`technical-writing`), or owned voice mimicry (`trevor-voice`) when those skills own the task.
+description: "Apply Zinsser, Clark, Williams/Bizup, and Pinker prose-editing frameworks"
 ---
 
 # prose-editing

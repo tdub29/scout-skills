@@ -1,6 +1,6 @@
 ---
 name: williams-position-sizing
-description: Compute how many contracts or shares to trade using Larry Williams' money-management formula â€” (account balance Ã— risk%) / largest historical loss â€” and flag when the chosen risk% is dangerous. Use when sizing a futures/stock position from account balance, a risk percentage, and a system's largest loss; when picking a risk-per-trade percentage by risk personality (Tommy Timid, Normal Norma, Leveraged Larry, Swashbuckling Sam); when asked whether a risk% will blow up an account; or when asked why raw Kelly or Optimal F is unsafe for position sizing. Triggers: "how many contracts should I trade", "size my position", "risk % per trade", "will this risk percent blow up my account", "Kelly formula for trading", "Optimal F", "money management formula", "largest loss position sizing".
+description: "Compute how many contracts or shares to trade using Larry Williams'"
 ---
 
 # Williams Position Sizing

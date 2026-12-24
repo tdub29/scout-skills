@@ -1,6 +1,6 @@
 ---
 name: hyperframes-animation
-description: "HyperFrames motion: animation rules, scene blueprints, transitions, GSAP plus 6 runtime adapters."
+description: "HyperFrames motion: animation rules, scene blueprints, transitions"
 ---
 
 # HyperFrames Animation

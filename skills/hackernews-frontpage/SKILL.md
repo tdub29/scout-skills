@@ -1,6 +1,6 @@
 ---
 name: hackernews-frontpage
-description: Scrape the Hacker News front page (titles, points, comment counts).
+description: "Router for the gstack skill suite. (gstack)"
 host: news.ycombinator.com
 trusted: true
 source: human
